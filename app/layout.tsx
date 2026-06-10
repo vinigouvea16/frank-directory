@@ -1,7 +1,9 @@
-import { Geist, Geist_Mono, DM_Sans, Nunito_Sans } from "next/font/google"
+import { Geist_Mono, DM_Sans, Nunito_Sans } from "next/font/google"
 
 import "./globals.css"
 import { ThemeProvider } from "@/components/theme-provider"
+import { Navigation } from "@/components/shared/Navigation"
+import { Footer } from "@/components/shared/Footer"
 import { cn } from "@/lib/utils";
 
 const nunitoSansHeading = Nunito_Sans({subsets:['latin'],variable:'--font-heading'});
@@ -24,8 +26,12 @@ export default function RootLayout({
       suppressHydrationWarning
       className={cn("antialiased", fontMono.variable, "font-sans", dmSans.variable, nunitoSansHeading.variable)}
     >
-      <body>
-        <ThemeProvider>{children}</ThemeProvider>
+      <body className="flex min-h-screen flex-col">
+        <ThemeProvider>
+          <Navigation />
+          {children}
+          <Footer />
+        </ThemeProvider>
       </body>
     </html>
   )

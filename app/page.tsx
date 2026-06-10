@@ -1,19 +1,30 @@
-import { Button } from "@/components/ui/button"
+import { SearchBar } from "@/components/search/SearchBar"
+import { FoundingMemberCTA } from "@/components/founding/FoundingMemberCTA"
 
-export default function Page() {
+export default function HomePage() {
   return (
-    <div className="flex min-h-svh p-6">
-      <div className="flex max-w-md min-w-0 flex-col gap-4 text-sm leading-loose">
-        <div>
-          <h1 className="font-medium">Project ready!</h1>
-          <p>You may now add components and start building.</p>
-          <p>We&apos;ve already added the button component for you.</p>
-          <Button className="mt-2">Button</Button>
+    <main className="flex min-h-[calc(100vh-9rem)] flex-col items-center justify-center px-4">
+      <div className="flex flex-col items-center gap-6 text-center">
+        <div className="space-y-2">
+          <h1 className="text-6xl font-bold tracking-tighter">frank.</h1>
+          <p className="text-muted-foreground lg:text-xl ">
+            Find California nursing homes you can trust.
+          </p>
         </div>
-        <div className="font-mono text-xs text-muted-foreground">
-          (Press <kbd>d</kbd> to toggle dark mode)
-        </div>
+
+        <SearchBar />
+
+        <p className="text-sm text-muted-foreground max-w-lg">
+          Scores are based on publicly available CMS data.{" "}
+          <a href="/how-we-score" className="underline underline-offset-2 hover:text-foreground">
+            Learn how we score.
+          </a>
+        </p>
       </div>
-    </div>
+
+      <div className="absolute bottom-8">
+        <FoundingMemberCTA />
+      </div>
+    </main>
   )
 }
