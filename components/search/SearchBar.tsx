@@ -34,12 +34,12 @@ export function SearchBar({ defaultZip = "", defaultRadius = 5, className }: Sea
         placeholder="Enter ZIP code"
         value={zip}
         onChange={(e) => setZip(e.target.value.replace(/\D/g, "").slice(0, 5))}
-        className="flex-1"
+        className="flex-1 rounded-none"
         maxLength={5}
         required
       />
       <RadiusSelector value={radius} onChange={setRadius} />
-      <Button type="submit" size="icon" aria-label="Search">
+      <Button type="submit" size="icon" className="rounded-none" aria-label="Search">
         <Search className="h-4 w-4" />
       </Button>
     </form>

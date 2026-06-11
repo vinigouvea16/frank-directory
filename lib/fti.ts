@@ -1,11 +1,11 @@
 import type { FTIBand } from "@/types/facility"
 
-export const FTI_BANDS: Record<FTIBand, { label: string; min: number; max: number; color: string }> = {
-  Platinum:        { label: "Platinum",       min: 85, max: 100, color: "bg-slate-700 text-white" },
-  Gold:            { label: "Gold",           min: 70, max: 84,  color: "bg-yellow-500 text-white" },
-  Silver:          { label: "Silver",         min: 55, max: 69,  color: "bg-slate-400 text-white" },
-  Bronze:          { label: "Bronze",         min: 45, max: 54,  color: "bg-amber-600 text-white" },
-  "Needs Attention": { label: "Needs Attention", min: 0, max: 44, color: "bg-red-100 text-red-800" },
+export const FTI_BANDS: Record<FTIBand, { label: string; min: number; max: number; color: string; hex: string }> = {
+  Platinum:          { label: "Platinum",        min: 85, max: 100, color: "bg-slate-700 text-white",  hex: "#334155" },
+  Gold:              { label: "Gold",            min: 70, max: 84,  color: "bg-yellow-500 text-white", hex: "#EAB308" },
+  Silver:            { label: "Silver",          min: 55, max: 69,  color: "bg-slate-400 text-white",  hex: "#94A3B8" },
+  Bronze:            { label: "Bronze",          min: 45, max: 54,  color: "bg-amber-600 text-white",  hex: "#D97706" },
+  "Needs Attention": { label: "Needs Attention", min: 0,  max: 44,  color: "bg-red-100 text-red-800",  hex: "#FCA5A5" },
 }
 
 export function getBandFromScore(score: number): FTIBand {

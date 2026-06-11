@@ -9,7 +9,7 @@ interface FTIScoreBreakdownProps {
 
 export function FTIScoreBreakdown({ score }: FTIScoreBreakdownProps) {
   return (
-    <div className="space-y-3">
+    <div className="space-y-3 px-2">
       <h2 className="font-heading font-semibold text-lg">Score Breakdown</h2>
       <div className="space-y-2">
         {FTI_FACTORS.map((factor) => {

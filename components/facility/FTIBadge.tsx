@@ -21,7 +21,7 @@ export function FTIBadge({ band, score, size = "md" }: FTIBadgeProps) {
         {credentialed ? config.label : "Needs Attention"}
       </Badge>
       {score != null && (
-        <span className="text-muted-foreground font-mono text-xs">
+        <span className="text-muted-foreground font-mono text-sm">
           {score.toFixed(1)}
         </span>
       )}

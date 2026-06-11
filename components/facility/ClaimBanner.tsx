@@ -45,11 +45,11 @@ export function ClaimBanner({ ccn, facilityName }: ClaimBannerProps) {
 
   return (
     <>
-      <div className="rounded-lg border bg-muted/40 px-4 py-3 flex items-center justify-between gap-4">
+      <div className="rounded-none border bg-muted/40 px-4 py-3 flex items-center justify-between gap-4">
         <p className="text-sm text-muted-foreground">
           Are you the operator of <span className="font-medium text-foreground">{facilityName}</span>?
         </p>
-        <Button variant="outline" size="sm" onClick={() => setOpen(true)}>
+        <Button variant="outline" size="sm" className="rounded-none" onClick={() => setOpen(true)}>
           Claim this profile
         </Button>
       </div>

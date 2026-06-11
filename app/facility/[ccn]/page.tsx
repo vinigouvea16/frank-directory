@@ -6,6 +6,7 @@ import { RedFlags } from "@/components/facility/RedFlags"
 import { ClaimBanner } from "@/components/facility/ClaimBanner"
 import { CareNavigatorCTA } from "@/components/facility/CareNavigatorCTA"
 import { ViewCounter } from "@/components/facility/ViewCounter"
+import { KeyMetrics } from "@/components/facility/KeyMetrics"
 import { Separator } from "@/components/ui/separator"
 
 interface FacilityPageProps {
@@ -44,6 +45,10 @@ export default async function FacilityPage({ params, searchParams }: FacilityPag
       <div className="flex items-center justify-between">
         <ViewCounter ccn={ccn} zipOrigin={zip} />
       </div>
+
+      <KeyMetrics facility={facility} />
+
+      <Separator />
 
       <RedFlags facility={facility} score={score ?? null} />
 

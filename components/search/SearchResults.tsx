@@ -32,7 +32,7 @@ export function SearchResults({ facilities, location }: SearchResultsProps) {
       <div className="mb-4 flex flex-wrap gap-2">
         <button
           onClick={() => setActiveBand(null)}
-          className="text-xs px-3 py-1 rounded-full border transition-colors"
+          className="text-xs px-3 py-1 rounded-sm border transition-colors"
           style={{ background: activeBand === null ? "hsl(var(--foreground))" : "", color: activeBand === null ? "hsl(var(--background))" : "" }}
         >
           All
@@ -44,7 +44,7 @@ export function SearchResults({ facilities, location }: SearchResultsProps) {
             <button
               key={band}
               onClick={() => setActiveBand(activeBand === band ? null : band)}
-              className="text-xs px-3 py-1 rounded-full border transition-colors hover:border-foreground"
+              className="text-xs px-3 py-1 rounded-sm border transition-colors hover:border-foreground"
               style={{ fontWeight: activeBand === band ? 600 : 400 }}
             >
               {band} ({count})
