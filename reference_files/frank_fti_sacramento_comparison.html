@@ -1,0 +1,514 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Frank Trust Index \u2014 Sacramento Area Comparison</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@300;400;500;600&family=Lora:ital,wght@0,400;1,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#1A2744;--navy2:#0F1A30;--teal:#1D9E75;--teal2:#158A62;
+  --gold:#C9A84C;--cream:#FAFAF7;--sand:#F2EFE6;--mid:#6B7280;
+  --light:#C8C5BC;--border:#E2DFD6;
+  --red:#B91C1C;--amber:#D97706;--green:#1D9E75;--blue:#2563EB;
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+body{font-family:"DM Sans",sans-serif;background:#EEEBE2;min-height:100vh;padding-bottom:48px}
+
+/* ── BAR ── */
+.bar{position:sticky;top:0;z-index:200;background:var(--navy2);border-bottom:2px solid var(--teal);padding:0 24px;display:flex;align-items:center;gap:10px;height:58px}
+.bar-logo{font-family:"DM Serif Display",serif;font-size:18px;color:white}
+.bar-logo span{color:var(--teal)}
+.bar-title{font-size:12px;color:#6B7280;letter-spacing:.04em;border-left:1px solid rgba(255,255,255,.1);padding-left:14px}
+
+/* ── WRAP ── */
+.wrap{max-width:920px;margin:0 auto;padding:28px 20px 0}
+
+/* ── AREA HEADER ── */
+.area-head{background:var(--navy);border-radius:12px;padding:22px 26px;margin-bottom:18px}
+.area-eye{font-size:10px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--teal);margin-bottom:6px}
+.area-title{font-family:"DM Serif Display",serif;font-size:22px;color:white;margin-bottom:6px}
+.area-sub{font-size:13px;color:#8892A4;line-height:1.55}
+.chain-alert{display:inline-flex;align-items:center;gap:7px;background:rgba(201,168,76,.15);border:1px solid rgba(201,168,76,.4);border-radius:6px;padding:7px 12px;margin-top:12px;font-size:12.5px;color:#E8C56A;line-height:1.45}
+.chain-alert strong{color:var(--gold);font-weight:600}
+
+/* ── COMPARISON GRID ── */
+.comp-grid{background:white;border-radius:12px;overflow:hidden;box-shadow:0 4px 20px rgba(26,39,68,.1);margin-bottom:20px}
+.comp-head-row{display:grid;grid-template-columns:160px repeat(5,1fr);background:var(--navy)}
+.comp-fac-header{padding:12px 10px;text-align:center;cursor:pointer;border-right:1px solid rgba(255,255,255,.08);transition:background .15s}
+.comp-fac-header:hover{background:rgba(255,255,255,.07)}
+.comp-fac-header.active{background:rgba(29,158,117,.25);border-bottom:3px solid var(--teal)}
+.comp-fac-header:last-child{border-right:none}
+.cfh-name{font-size:11px;font-weight:600;color:white;line-height:1.3;margin-bottom:3px}
+.cfh-addr{font-size:9.5px;color:#6B7280;line-height:1.3}
+.cfh-dist{font-size:9px;color:var(--teal);margin-top:3px;font-weight:500}
+.cfh-chain{font-size:8.5px;padding:1px 5px;border-radius:3px;margin-top:3px;display:inline-block}
+
+.comp-metric-label{padding:0;background:transparent}
+.comp-row{display:grid;grid-template-columns:160px repeat(5,1fr);border-bottom:1px solid var(--border)}
+.comp-row:last-child{border-bottom:none}
+.comp-row:nth-child(even){background:#FAFAF7}
+.comp-label{padding:10px 14px;font-size:12px;font-weight:500;color:var(--mid);display:flex;align-items:center;border-right:1px solid var(--border);background:white}
+.comp-cell{padding:10px 8px;text-align:center;border-right:1px solid var(--border);font-size:12.5px;font-weight:600;display:flex;align-items:center;justify-content:center}
+.comp-cell:last-child{border-right:none}
+.comp-bar-wrap{width:100%;display:flex;flex-direction:column;align-items:center;gap:3px}
+.comp-bar{width:70%;height:4px;background:var(--border);border-radius:2px;overflow:hidden;margin:0 auto}
+.comp-bar-fill{height:100%;border-radius:2px}
+.comp-cell-val{font-size:12px;font-weight:600}
+.score-pill{display:inline-block;padding:4px 10px;border-radius:20px;font-size:11px;font-weight:700;color:white}
+.active-col{background:rgba(29,158,117,.05) !important}
+
+/* ── INSIGHT BOX ── */
+.insight-box{background:linear-gradient(135deg,var(--navy) 0%,#243460 100%);border-radius:10px;padding:16px 20px;margin-bottom:18px;border-left:4px solid var(--gold)}
+.insight-title{font-size:10.5px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--gold);margin-bottom:7px}
+.insight-text{font-size:13px;color:#C8C5BC;line-height:1.65}
+
+/* ── DESIGN C (STORY VIEW) ── */
+.not-cred-notice{display:flex;align-items:center;gap:10px;background:rgba(255,255,255,.45);border:1px solid var(--border);border-radius:8px;padding:10px 14px;margin-bottom:14px}
+.not-cred-icon{width:28px;height:28px;border-radius:50%;background:var(--sand);border:1.5px solid var(--border);display:flex;align-items:center;justify-content:center;flex-shrink:0;font-size:13px}
+.not-cred-text{font-size:12px;color:var(--mid);line-height:1.45}
+.not-cred-text strong{color:var(--navy);font-weight:600}
+.not-cred-link{color:var(--teal);font-weight:500;text-decoration:none}
+
+.C-hero{background:var(--navy2);border-radius:12px 12px 0 0;padding:22px 26px 0;position:relative;overflow:hidden}
+.C-hero::before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse 55% 80% at 85% 0%,rgba(29,158,117,.14) 0%,transparent 55%);pointer-events:none}
+.C-eye{display:flex;align-items:center;gap:8px;margin-bottom:12px}
+.C-logo{font-family:"DM Serif Display",serif;font-size:13px;color:var(--teal)}
+.C-sep{font-size:11px;color:rgba(255,255,255,.3);margin:0 4px}
+.C-doclbl{font-size:10px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:#6B7280}
+.C-name{font-family:"DM Serif Display",serif;font-size:24px;color:white;line-height:1.15;margin-bottom:3px}
+.C-addr{font-size:12px;color:#8892A4;margin-bottom:20px}
+.C-vband{margin:0 -26px;padding:14px 26px 16px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.C-vtext{font-family:"DM Serif Display",serif;font-size:19px;color:white;line-height:1.25;max-width:420px}
+.C-sbadge{flex-shrink:0;text-align:center;padding:12px 16px;border-radius:9px;min-width:80px}
+.C-snum{font-size:34px;font-weight:600;color:white;line-height:1}
+.C-slbl{font-size:9px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:rgba(255,255,255,.6);margin-top:3px}
+.C-ssub{font-size:10px;color:rgba(255,255,255,.45);margin-top:1px}
+.C-body{background:white;padding:22px 26px;border-radius:0 0 12px 12px;box-shadow:0 8px 28px rgba(26,39,68,.1)}
+.C-narr{border-left:3px solid var(--teal);padding:11px 15px;margin-bottom:20px;background:var(--cream);border-radius:0 7px 7px 0}
+.C-narrlbl{font-size:10px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--teal);margin-bottom:6px}
+.C-narrp{font-family:"Lora",serif;font-size:13.5px;color:var(--navy);line-height:1.75}
+.C-wmtitle{font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--mid);margin-bottom:9px}
+.C-drow{display:flex;align-items:center;padding:9px 0;border-bottom:1px solid var(--border)}
+.C-drow:first-of-type{border-top:1px solid var(--border)}
+.C-dlbl{font-size:13px;color:var(--navy);flex:1;line-height:1.3}
+.C-dlbl small{display:block;font-size:11px;color:var(--mid);margin-top:1px}
+.C-dbar{width:80px;height:5px;background:var(--border);border-radius:3px;margin:0 10px;overflow:hidden;flex-shrink:0}
+.C-dbarfill{height:100%;border-radius:3px}
+.C-dval{font-size:13px;font-weight:600;min-width:60px;text-align:right}
+.C-redbox{background:#FEF2F2;border:1px solid #FECACA;border-radius:9px;padding:13px 15px;margin:16px 0 12px}
+.C-rbtitle{font-size:10px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#991B1B;margin-bottom:8px}
+.C-rbitem{font-size:12.5px;color:#7F1D1D;padding:4px 0;line-height:1.5;display:flex;gap:7px}
+.C-rbitem::before{content:"\25B8";color:#EF4444;flex-shrink:0;margin-top:1px}
+.C-grnbox{background:#F0FDF4;border:1px solid #BBF7D0;border-radius:9px;padding:13px 15px;margin-bottom:12px}
+.C-gtitle{font-size:10px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#14532D;margin-bottom:8px}
+.C-gitem{font-size:12.5px;color:#166534;padding:4px 0;line-height:1.5;display:flex;gap:7px}
+.C-gitem::before{content:"\2713";color:#22C55E;flex-shrink:0;font-weight:700}
+.C-qbox{background:var(--navy);border-radius:9px;padding:14px 16px;margin-bottom:18px}
+.C-qtitle{font-size:10px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--teal);margin-bottom:8px}
+.C-qitem{font-size:12.5px;color:#C8C5BC;padding:4px 0;line-height:1.5;display:flex;gap:7px}
+.C-qitem::before{content:"\2192";color:var(--teal);flex-shrink:0}
+
+/* ── DISCLAIMER + CTA ── */
+.disclaimer{margin-top:14px;padding:12px 14px;background:rgba(255,255,255,.5);border:1px solid var(--border);border-radius:8px;font-size:11px;color:var(--mid);line-height:1.65}
+.disclaimer a{color:var(--teal);text-decoration:none;font-weight:500}
+.checklist-cta{margin-top:12px;background:var(--teal);border-radius:9px;padding:13px 17px;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.cta-text{font-size:12.5px;color:rgba(255,255,255,.85);line-height:1.45}
+.cta-text strong{color:white;display:block;margin-bottom:1px}
+.cta-btn{background:white;color:var(--teal);font-size:11.5px;font-weight:700;padding:8px 16px;border-radius:6px;text-decoration:none;white-space:nowrap}
+
+@media(max-width:700px){
+  .comp-head-row,.comp-row{grid-template-columns:100px repeat(5,1fr)}
+  .C-vband{flex-direction:column;text-align:center}
+  .checklist-cta{flex-direction:column;text-align:center}
+}
+</style>
+</head>
+<body>
+
+<div class="bar">
+  <div class="bar-logo">frank<span>.</span></div>
+  <div class="bar-title">Sacramento Area \u00b7 Frank Trust Index Comparison</div>
+</div>
+
+<div class="wrap">
+
+  <div class="area-head">
+    <div class="area-eye">Area Comparison \u00b7 Sacramento, CA</div>
+    <div class="area-title">5 Skilled Nursing Facilities Within 5 Miles of Asbury Park</div>
+    <div class="area-sub">All data sourced from CMS Care Compare and ProPublica Nursing Home Inspect, April 2026. Select any facility in the grid to view its full Frank Trust Index report. Click a column header to switch the detailed view below.</div>
+    <div class="chain-alert">
+      <span>&#9888;</span>
+      <span><strong>Chain ownership alert:</strong> 3 of these 5 facilities \u2014 Asbury Park, Fair Oaks Healthcare, and College Oak \u2014 are all owned by <strong>Cypress Healthcare Group</strong>. Their performance varies significantly. frank. covers this in the individual reports below.</span>
+    </div>
+  </div>
+
+  <div class="comp-grid">
+    <div class="comp-head-row" id="comp-headers"></div>
+    <div id="comp-rows"></div>
+  </div>
+
+  <div class="insight-box">
+    <div class="insight-title">frank.\u2019s area insight</div>
+    <div class="insight-text" id="insight-text"></div>
+  </div>
+
+  <div class="not-cred-notice">
+    <div class="not-cred-icon">&#9675;</div>
+    <div class="not-cred-text"><strong>None of these facilities have been credentialed by frank.</strong> These reports are compiled from publicly available government data. frank. compiles and scores this information to help families understand it \u2014 but has not independently toured or assessed any of these facilities. <a href="https://www.whatsfrank.com/credentialing" class="not-cred-link">Learn what frank. Credentialing means \u2192</a></div>
+  </div>
+
+  <div id="C-card"></div>
+
+  <div class="disclaimer">
+    <strong style="color:var(--navy);font-size:11.5px;display:block;margin-bottom:3px">About this report</strong>
+    All data is sourced from publicly available government records including the Centers for Medicare &amp; Medicaid Services (CMS) Care Compare database and ProPublica Nursing Home Inspect, data as of April 2026. frank. compiles, organizes, and scores this information to make it easier for families to understand \u2014 frank. does not create, alter, or verify the underlying data. This report is a starting point for your research, not a substitute for it. Distances are approximate. We encourage you to tour each facility and consult full CMS inspection reports before making any care decision. <a href="https://www.whatsfrank.com" target="_blank">whatsfrank.com</a>
+  </div>
+  <div class="checklist-cta">
+    <div class="cta-text">
+      <strong>Free: The Ultimate Nursing Home Tour Checklist</strong>
+      Download the checklist families use on every facility visit \u2014 what to look for, what to ask, and what to do when something feels wrong.
+    </div>
+    <a href="https://www.whatsfrank.com/guides" class="cta-btn" target="_blank">Download Free \u2192</a>
+  </div>
+
+</div>
+
+<script>
+var FACILITIES = [
+{
+  id:0, anchor:true,
+  name:"Asbury Park Nursing & Rehab",
+  fullName:"Asbury Park Nursing & Rehabilitation Center",
+  addr:"2257 Fair Oaks Blvd., Sacramento, CA 95825",
+  county:"Sacramento County",
+  dist:"Anchor facility",
+  chain:"Cypress Healthcare Group", chainFlag:true,
+  type:"For-profit \u00b7 LLC",
+  owner:"Cypress Healthcare Group (Matthew Jackson, Robert Jackson, Jack Sanofsky)",
+  beds:139, residents:132, occ:95,
+  nurseHrs:4.28, stateHrs:4.5, nursePct:95,
+  turnover:42.7, stateTurnover:37.4,
+  defTotal:47, defInfection:3,
+  lastDate:"Dec 2024", lastDef:9,
+  fines:0,
+  jSeverity:false,
+  total:55, vcol:"#D97706", vbg:"rgba(217,119,6,.12)",
+  verdict:"Proceed with Caution",
+  verdictLine:"A busy, well-occupied facility with decent staffing. A pattern of 2024 complaints \u2014 including a failure to report suspected abuse \u2014 warrants direct questions before you commit.",
+  narrative:"Asbury Park runs at 95% occupancy \u2014 a sign the Sacramento community actively chooses this facility. Nurse staffing is close to state average. What gives frank. pause is the complaint pattern in 2024: multiple investigations including a failure to timely report suspected abuse (F0609) and an environmental safety citation affecting multiple residents. These aren\u2019t catastrophic findings, but a cluster of complaints in one year is a pattern worth asking about. Asbury Park is part of Cypress Healthcare Group, which also owns Fair Oaks Healthcare and College Oak within 5 miles. Performance across that chain varies significantly \u2014 Fair Oaks Healthcare has dramatically lower turnover, while College Oak had an immediate jeopardy finding in 2025.",
+  redFlags:[
+    "Failure to timely report suspected abuse (F0609) in 2024 \u2014 a compliance failure touching resident safety directly",
+    "Multiple complaint investigations in 2024 \u2014 four separate filings in one calendar year",
+    "Staff turnover 42.7% \u2014 above California state average of 37.4%",
+    "Same ownership group (Cypress Healthcare) operates Fair Oaks Healthcare and College Oak nearby \u2014 ask why performance varies across the portfolio"
+  ],
+  greenFlags:[
+    "95% occupancy \u2014 Sacramento families are consistently choosing this facility",
+    "Nurse hours (4.28/day) close to California state average",
+    "No financial penalties on record",
+    "Low infection-related deficiencies (3)"
+  ],
+  tourQs:[
+    "A 2024 complaint involved failure to report suspected abuse \u2014 what specifically happened and what changed after?",
+    "Cypress Healthcare also owns Fair Oaks Healthcare Center. Why does Fair Oaks have 24.8% nurse turnover while this facility is at 42.7%?",
+    "You had four complaint investigations in 2024 \u2014 is this typical of prior years?",
+    "Who is the direct point of contact for family concerns at this location vs Cypress corporate?"
+  ]
+},
+{
+  id:1, anchor:false,
+  name:"Fair Oaks Healthcare Ctr",
+  fullName:"Fair Oaks Healthcare Center",
+  addr:"11300 Fair Oaks Blvd., Fair Oaks, CA 95628",
+  county:"Sacramento County",
+  dist:"~7 mi NE",
+  chain:"Cypress Healthcare Group", chainFlag:true,
+  type:"For-profit \u00b7 Corporation",
+  owner:"Cypress Healthcare Group (Matthew Jackson, Robert Jackson, Jack Sanofsky)",
+  beds:149, residents:141, occ:95,
+  nurseHrs:4.35, stateHrs:4.5, nursePct:97,
+  turnover:24.8, stateTurnover:37.4,
+  defTotal:53, defInfection:6,
+  lastDate:"Sep 2025", lastDef:7,
+  fines:0,
+  jSeverity:false,
+  total:65, vcol:"#2563EB", vbg:"rgba(37,99,235,.12)",
+  verdict:"Generally Acceptable",
+  verdictLine:"The strongest performer in the Cypress Healthcare Group\u2019s Sacramento portfolio. The 24.8% nurse turnover rate is one of the best frank. has found in the region.",
+  narrative:"Fair Oaks Healthcare Center is owned by the same Cypress Healthcare Group as Asbury Park and College Oak \u2014 yet it performs meaningfully better on the staffing metric that matters most to daily resident experience. A 24.8% nurse turnover rate is exceptional by California standards. Residents see the same faces consistently. Nurse hours are near state average. The 53 total deficiencies are above the ideal, and 6 infection-related citations warrant asking what infection control protocols look like currently. But relative to its chain siblings and the broader Sacramento market, Fair Oaks is the better option among the three Cypress-owned facilities in this comparison.",
+  redFlags:[
+    "53 total deficiencies \u2014 above average even with good staffing retention",
+    "6 infection-related deficiencies \u2014 higher than ideal, warrants asking about current protocols",
+    "Multiple complaint investigations in Sep 2025 including a resident rights grievance violation",
+    "Same ownership group as Asbury Park, which had an abuse reporting failure in 2024 \u2014 ask about corporate-level policy"
+  ],
+  greenFlags:[
+    "24.8% nurse turnover \u2014 among the best frank. has found in the Sacramento region, far below state average of 38.1%",
+    "Nurse hours (4.35/day) near California state average",
+    "95% occupancy \u2014 community confidence is strong",
+    "No financial penalties on record",
+    "Best staffing retention of the three Cypress-owned facilities in this comparison"
+  ],
+  tourQs:[
+    "Your nurse turnover (24.8%) is dramatically lower than your sister facility Asbury Park (42.7%) under the same ownership \u2014 what are you doing differently?",
+    "You had 6 infection-related deficiencies \u2014 what does your current infection control protocol look like?",
+    "The September 2025 complaint involved grievance handling \u2014 what was the outcome and what changed?",
+    "What is the direct management accountability structure between this facility and Cypress corporate?"
+  ]
+},
+{
+  id:2, anchor:false,
+  name:"College Oak Nursing & Rehab",
+  fullName:"College Oak Nursing & Rehabilitation Center",
+  addr:"4635 College Oak Drive, Sacramento, CA 95841",
+  county:"Sacramento County",
+  dist:"~2 mi N",
+  chain:"Cypress Healthcare Group", chainFlag:true,
+  type:"For-profit \u00b7 LLC",
+  owner:"Cypress Healthcare Group (Matthew Jackson, Robert Jackson, Jack Sanofsky) since March 2019",
+  beds:120, residents:109, occ:91,
+  nurseHrs:4.53, stateHrs:4.5, nursePct:101,
+  turnover:45.7, stateTurnover:37.4,
+  defTotal:24, defInfection:3,
+  lastDate:"Feb 2025", lastDef:10,
+  fines:14020,
+  jSeverity:true,
+  total:52, vcol:"#D97706", vbg:"rgba(217,119,6,.12)",
+  verdict:"Proceed with Caution",
+  verdictLine:"Low total deficiencies and good nurse staffing hours. A November 2025 immediate jeopardy finding and a $14,020 fine are the numbers a family cannot ignore.",
+  narrative:"College Oak\u2019s inspection record looks clean at first glance \u2014 only 24 total deficiencies, nurse hours right at state average, 91% occupancy. Then frank. found the November 2025 complaint report: an immediate jeopardy citation (severity J \u2014 the second-highest level, indicating a resident was at risk of serious harm or death) for unsafe patient discharge, accompanied by a $14,020 federal fine. Immediate jeopardy findings are rare. They indicate a facility failed to protect a resident from a serious harm situation. One finding does not define a facility, but it cannot be minimized. This is the third Cypress Healthcare Group facility in this comparison, and its trajectory \u2014 getting a J-level citation in late 2025 \u2014 is moving in the wrong direction.",
+  redFlags:[
+    "IMMEDIATE JEOPARDY (J-severity) finding November 2025 \u2014 failure to ensure safe discharge, resident at risk of serious harm",
+    "$14,020 federal fine associated with the November 2025 citation \u2014 one of the most significant findings in this comparison area",
+    "Staff turnover 45.7% \u2014 above California state average of 38.1%",
+    "Third Cypress Healthcare Group facility in this area \u2014 the J-severity finding raises questions about group-wide management practices"
+  ],
+  greenFlags:[
+    "Nurse hours (4.53/day) at California state average",
+    "24 total deficiencies \u2014 below average for California",
+    "91% occupancy \u2014 strong community usage",
+    "Low infection-related deficiencies (3)"
+  ],
+  tourQs:[
+    "The November 2025 report cited immediate jeopardy for unsafe discharge \u2014 what specifically happened and what protocols changed?",
+    "How has the $14,020 fine been addressed, and has CMS conducted a follow-up inspection?",
+    "Your staff turnover is 45.7% \u2014 what is driving that and how does management address it?",
+    "How do you ensure discharge safety for residents whose family may not be present or reachable?"
+  ]
+},
+{
+  id:3, anchor:false,
+  name:"Mountain Manor Senior Res.",
+  fullName:"Mountain Manor Senior Residence",
+  addr:"6101 Fair Oaks Blvd., Carmichael, CA 95608",
+  county:"Sacramento County",
+  dist:"~3 mi NE",
+  chain:"Independent", chainFlag:false,
+  type:"For-profit \u00b7 Corporation",
+  owner:"James Jordan (100%) \u2014 individually owned since May 2014",
+  beds:47, residents:42, occ:89,
+  nurseHrs:5.15, stateHrs:4.5, nursePct:114,
+  turnover:28.3, stateTurnover:37.4,
+  defTotal:53, defInfection:5,
+  lastDate:"Aug 2025", lastDef:11,
+  fines:0,
+  jSeverity:false,
+  total:68, vcol:"#2563EB", vbg:"rgba(37,99,235,.12)",
+  verdict:"Generally Acceptable",
+  verdictLine:"The best staffing numbers in this comparison. A small, independently owned facility with a human scale that larger chain facilities cannot replicate.",
+  narrative:"Mountain Manor is the smallest facility in this comparison \u2014 47 beds, 42 average residents \u2014 and that scale shows in the numbers that matter most. Nurse hours at 5.15 per resident per day exceed the California state average by 14%. Staff turnover at 28.3% is the second-lowest in this group, far below the state average of 38.1%. James Jordan has owned this facility independently since 2014. In a small facility with stable ownership and high staffing ratios, residents typically know their caregivers by name and vice versa. The 53 total deficiencies are higher than you\u2019d expect given the staffing strength, and the August 2025 inspection produced 11 findings that deserve direct discussion. But the human infrastructure here is strong.",
+  redFlags:[
+    "53 total deficiencies and 5 infection-related citations \u2014 higher than the staffing quality would suggest",
+    "August 2025 standard inspection produced 11 deficiencies \u2014 the highest single-visit count in this comparison",
+    "Small census (42 residents) \u2014 ask about financial stability and census trends",
+    "Ownership recently added three new managers in July 2025 \u2014 ask what prompted the management changes"
+  ],
+  greenFlags:[
+    "5.15 nurse hours/resident/day \u2014 highest in this comparison, 14% above California state average",
+    "28.3% nurse turnover \u2014 second-lowest in the comparison group, well below state average",
+    "No financial penalties on record",
+    "Independent individual ownership since 2014 \u2014 one accountable decision-maker",
+    "Small scale (47 beds) means genuinely person-centered care is possible"
+  ],
+  tourQs:[
+    "Your staffing ratios are the best in this area \u2014 how do you sustain that in a small facility financially?",
+    "The August 2025 inspection produced 11 deficiencies \u2014 can you walk me through each and what was corrected?",
+    "Three new managers were added in July 2025 \u2014 what prompted those changes?",
+    "With only 42 residents, how does the facility handle specialty care needs like memory care or wound care?"
+  ]
+},
+{
+  id:4, anchor:false,
+  name:"Whitney Oaks Care Center",
+  fullName:"Whitney Oaks Care Center",
+  addr:"3529 Walnut Avenue, Carmichael, CA 95608",
+  county:"Sacramento County",
+  dist:"~4 mi NE",
+  chain:"PACS Group", chainFlag:true,
+  type:"For-profit \u00b7 Corporation",
+  owner:"PACS Group Inc. (Capital SNF Holding Company LLC)",
+  beds:126, residents:119, occ:94,
+  nurseHrs:4.01, stateHrs:4.5, nursePct:89,
+  turnover:33.6, stateTurnover:37.4,
+  defTotal:60, defInfection:3,
+  lastDate:"Sep 2025", lastDef:8,
+  fines:0,
+  jSeverity:false,
+  total:57, vcol:"#D97706", vbg:"rgba(217,119,6,.12)",
+  verdict:"Proceed with Caution",
+  verdictLine:"Good turnover rate and strong occupancy. The inspection deficiency count and below-average nurse hours are the numbers to press on.",
+  narrative:"Whitney Oaks Care Center presents a mixed picture. Staff turnover at 33.6% is below the state average \u2014 a genuine positive that indicates some stability in who is providing daily care. Occupancy at 94% is strong. Where the facility falls short is nurse hours: 4.01 per resident per day is 11% below the California state average. In practical terms, that gap means less hands-on care time each day. The 60 total deficiencies are above average for California. Whitney Oaks is owned by PACS Group Inc., a large publicly-traded nursing home company. Chain ownership brings resources but diffuses accountability \u2014 when something goes wrong, there are many layers between a family\u2019s concern and a decision-maker.",
+  redFlags:[
+    "Nurse hours (4.01/day) are 11% below California state average \u2014 less daily care time per resident",
+    "60 total deficiencies \u2014 above California average",
+    "Owned by PACS Group Inc., a large publicly traded nursing home operator \u2014 accountability may be diffuse",
+    "September 2025 complaint involved resident privacy rights and potential abuse reporting"
+  ],
+  greenFlags:[
+    "33.6% nurse turnover \u2014 below California state average of 38.1%",
+    "94% occupancy \u2014 strong community usage",
+    "No financial penalties on record",
+    "Only 3 infection-related deficiencies"
+  ],
+  tourQs:[
+    "Nurse hours are 4.01 vs the California average of 4.5 \u2014 is there a plan to increase staffing?",
+    "The September 2025 complaint involved a resident privacy and abuse reporting issue \u2014 what was the outcome?",
+    "As a PACS Group facility, who is the local point of contact for family concerns vs corporate escalation?",
+    "What is the weekend and overnight staffing ratio compared to weekday daytime?"
+  ]
+}
+];
+
+var curF = 0;
+
+function scoreColor(score){
+  if(score>=75) return "#1D9E75";
+  if(score>=60) return "#2563EB";
+  if(score>=45) return "#D97706";
+  return "#B91C1C";
+}
+function metricColor(val, thresholds, invert){
+  if(invert){
+    if(val<=thresholds[0]) return "#1D9E75";
+    if(val<=thresholds[1]) return "#2563EB";
+    if(val<=thresholds[2]) return "#D97706";
+    return "#B91C1C";
+  } else {
+    if(val>=thresholds[0]) return "#1D9E75";
+    if(val>=thresholds[1]) return "#2563EB";
+    if(val>=thresholds[2]) return "#D97706";
+    return "#B91C1C";
+  }
+}
+
+function buildGrid(){
+  var headRow = document.getElementById("comp-headers");
+  headRow.innerHTML = '<div style="padding:12px 10px;display:flex;align-items:center"><span style="font-size:10px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#6B7280">Metric</span></div>';
+  FACILITIES.forEach(function(f,i){
+    var chainBg = f.chain==="Cypress Healthcare Group" ? "background:rgba(201,168,76,.2);color:#E8C56A" : f.chain==="PACS Group" ? "background:rgba(37,99,235,.2);color:#93C5FD" : "background:rgba(255,255,255,.1);color:#8892A4";
+    var anchorBadge = f.anchor ? '<div style="font-size:8.5px;color:var(--teal);font-weight:600;margin-top:2px">\u25c6 This facility</div>' : "";
+    var div = document.createElement("div");
+    div.className = "comp-fac-header" + (i===curF?" active":"");
+    div.setAttribute("onclick","setF("+i+")");
+    div.innerHTML = '<div class="cfh-name">'+f.name+'</div><div class="cfh-addr">'+f.dist+'</div><span class="cfh-chain" style="'+chainBg+'">'+f.chain+'</span>'+anchorBadge;
+    headRow.appendChild(div);
+  });
+
+  var rows = document.getElementById("comp-rows");
+  var metrics = [
+    {label:"FTI Score", key:"total", fmt:function(f){return '<span class="score-pill" style="background:'+scoreColor(f.total)+'">'+f.total+'</span>';}, bar:false},
+    {label:"Verdict", key:"verdict", fmt:function(f){return '<span style="font-size:10.5px;font-weight:600;color:'+scoreColor(f.total)+'">'+f.verdict+'</span>';}, bar:false},
+    {label:"Nurse hrs/day", key:"nurseHrs", fmt:function(f){var c=metricColor(f.nurseHrs,[4.7,4.4,4.0],false);return '<div class="comp-bar-wrap"><div class="comp-bar"><div class="comp-bar-fill" style="width:'+Math.min(100,(f.nurseHrs/6)*100)+'%;background:'+c+'"></div></div><span class="comp-cell-val" style="color:'+c+'">'+f.nurseHrs+'</span></div>';}, bar:false},
+    {label:"Staff turnover", key:"turnover", fmt:function(f){var c=metricColor(f.turnover,[30,38,45],true);return '<div class="comp-bar-wrap"><div class="comp-bar"><div class="comp-bar-fill" style="width:'+Math.min(100,(f.turnover/70)*100)+'%;background:'+c+'"></div></div><span class="comp-cell-val" style="color:'+c+'">'+f.turnover+'%</span></div>';}, bar:false},
+    {label:"Total deficiencies", key:"defTotal", fmt:function(f){var c=metricColor(f.defTotal,[0,30,50],true);return '<span class="comp-cell-val" style="color:'+c+'">'+f.defTotal+'</span>';}, bar:false},
+    {label:"Infection citations", key:"defInfection", fmt:function(f){var c=metricColor(f.defInfection,[0,2,4],true);return '<span class="comp-cell-val" style="color:'+c+'">'+f.defInfection+'</span>';}, bar:false},
+    {label:"Fines", key:"fines", fmt:function(f){return f.fines>0?'<span style="color:#B91C1C;font-size:12px;font-weight:600">$'+f.fines.toLocaleString()+'</span>':'<span style="color:#1D9E75;font-size:12px;font-weight:600">None</span>';}, bar:false},
+    {label:"Immediate jeopardy", key:"jSeverity", fmt:function(f){return f.jSeverity?'<span style="color:#B91C1C;font-size:12px;font-weight:700">\u26a0 Yes</span>':'<span style="color:#1D9E75;font-size:12px;font-weight:500">No</span>';}, bar:false},
+    {label:"Occupancy", key:"occ", fmt:function(f){var c=metricColor(f.occ,[93,85,75],false);return '<span class="comp-cell-val" style="color:'+c+'">'+f.occ+'%</span>';}, bar:false},
+    {label:"Ownership", key:"chain", fmt:function(f){return '<span style="font-size:10.5px;color:var(--mid);text-align:center;line-height:1.3">'+f.chain+'</span>';}, bar:false},
+  ];
+
+  rows.innerHTML = "";
+  metrics.forEach(function(m,ri){
+    var row = document.createElement("div");
+    row.className = "comp-row";
+    var label = document.createElement("div");
+    label.className = "comp-label";
+    label.textContent = m.label;
+    row.appendChild(label);
+    FACILITIES.forEach(function(f,ci){
+      var cell = document.createElement("div");
+      cell.className = "comp-cell" + (ci===curF?" active-col":"");
+      cell.innerHTML = m.fmt(f);
+      row.appendChild(cell);
+    });
+    rows.appendChild(row);
+  });
+}
+
+function buildInsight(){
+  var insights = [
+    "Asbury Park is the anchor for this comparison. It sits in the middle of the pack \u2014 solid occupancy, near-average staffing, but a 2024 complaint cluster that stands out. It shares ownership with Fair Oaks Healthcare (better) and College Oak (worse) under the same Cypress Healthcare Group. The most important question a family can ask Asbury Park is: why does the sister facility 7 miles away have 24.8% staff turnover while this one is at 42.7%?",
+    "Fair Oaks Healthcare is the best performer among the three Cypress Healthcare Group facilities in this comparison. Its 24.8% nurse turnover rate is the second-lowest in the entire group. The honest question for families: if Cypress can run Fair Oaks this well, why are the other two facilities behind?",
+    "College Oak is the most concerning facility in this group despite having the second-lowest total deficiency count. The November 2025 immediate jeopardy citation \u2014 severity J, the second-highest level CMS assigns \u2014 combined with a $14,020 fine cannot be set aside. Low total deficiencies can be misleading; one serious finding outweighs many minor ones.",
+    "Mountain Manor is the independent outlier in this group \u2014 47 beds, individually owned, and the highest nurse staffing ratio in the comparison at 5.15 hours per resident per day. Small facilities carry risk (financial fragility, limited specialty care options) but the human scale here is real. For the right resident profile, this is the most compelling option in the group.",
+    "Whitney Oaks is a PACS Group facility \u2014 a large publicly-traded nursing home company. Chain resources can be a plus. Chain accountability diffusion is a consistent minus. The 33.6% turnover is genuinely good. The 4.01 nurse hours per day is the gap to press on."
+  ];
+  document.getElementById("insight-text").textContent = insights[curF];
+}
+
+function setF(i){
+  curF = i;
+  buildGrid();
+  buildInsight();
+  renderCard(FACILITIES[i]);
+  document.getElementById("C-card").scrollIntoView({behavior:"smooth",block:"start"});
+}
+
+function renderCard(f){
+  var bhc = f.nursePct<80?"#B91C1C":f.nursePct<90?"#D97706":f.nursePct>108?"#1D9E75":"#2563EB";
+  var btc = f.turnover>50?"#B91C1C":f.turnover>42?"#D97706":f.turnover>35?"#2563EB":"#1D9E75";
+  var bdc = f.defTotal>60?"#B91C1C":f.defTotal>45?"#D97706":f.defTotal>20?"#2563EB":"#1D9E75";
+  var blc = f.lastDef>15?"#B91C1C":f.lastDef>8?"#D97706":f.lastDef>3?"#2563EB":"#1D9E75";
+  var twpct = Math.min(100,(f.turnover/70)*100);
+  var redflags = f.redFlags.map(function(r){return '<div class="C-rbitem">'+r+'</div>';}).join("");
+  var grnflags = f.greenFlags.map(function(g){return '<div class="C-gitem">'+g+'</div>';}).join("");
+  var qs = f.tourQs.map(function(q){return '<div class="C-qitem">'+q+'</div>';}).join("");
+  var fineRow = f.fines>0?'<div class="C-drow"><div class="C-dlbl">Federal fine assessed<small>Most recent penalty on record</small></div><div class="C-dbar"><div class="C-dbarfill" style="width:100%;background:#B91C1C"></div></div><div class="C-dval" style="color:#B91C1C">$'+f.fines.toLocaleString()+'</div></div>':"";
+
+  document.getElementById("C-card").innerHTML =
+    '<div class="C-hero">'+
+      '<div class="C-eye"><div class="C-logo">frank.</div><span class="C-sep">/</span><div class="C-doclbl">Trust Index Report \u00b7 '+f.county+'</div></div>'+
+      '<div class="C-name">'+f.fullName+'</div>'+
+      '<div class="C-addr">'+f.addr+' \u00b7 '+f.dist+'</div>'+
+      '<div class="C-vband" style="background:'+f.vbg+';border-top:1px solid '+f.vcol+'40">'+
+        '<div class="C-vtext">'+f.verdictLine+'</div>'+
+        '<div class="C-sbadge" style="background:'+f.vcol+'">'+
+          '<div class="C-snum">'+f.total+'</div>'+
+          '<div class="C-slbl">FTI Score</div>'+
+          '<div class="C-ssub">out of 100</div>'+
+        '</div>'+
+      '</div>'+
+    '</div>'+
+    '<div class="C-body">'+
+      '<div class="C-narr"><div class="C-narrlbl">frank.\u2019s take \u2014 what this means for your family</div><p class="C-narrp">'+f.narrative+'</p></div>'+
+      '<div class="C-wmtitle">The data behind the score</div>'+
+      '<div class="C-drow"><div class="C-dlbl">Nurse hours per resident per day<small>CA state average: '+f.stateHrs+' hrs \u00b7 Higher is better</small></div><div class="C-dbar"><div class="C-dbarfill" style="width:'+Math.min(100,(f.nurseHrs/6)*100)+'%;background:'+bhc+'"></div></div><div class="C-dval" style="color:'+bhc+'">'+f.nurseHrs+' hrs</div></div>'+
+      '<div class="C-drow"><div class="C-dlbl">Staff turnover rate<small>CA state average: '+f.stateTurnover+'% \u00b7 Lower is better</small></div><div class="C-dbar"><div class="C-dbarfill" style="width:'+twpct+'%;background:'+btc+'"></div></div><div class="C-dval" style="color:'+btc+'">'+f.turnover+'%</div></div>'+
+      '<div class="C-drow"><div class="C-dlbl">Total inspection deficiencies<small>All reports on file \u00b7 Lower is better</small></div><div class="C-dbar"><div class="C-dbarfill" style="width:'+Math.min(100,(f.defTotal/100)*100)+'%;background:'+bdc+'"></div></div><div class="C-dval" style="color:'+bdc+'">'+f.defTotal+'</div></div>'+
+      '<div class="C-drow"><div class="C-dlbl">Deficiencies in most recent inspection<small>'+f.lastDate+' \u00b7 Lower is better</small></div><div class="C-dbar"><div class="C-dbarfill" style="width:'+Math.min(100,(f.lastDef/25)*100)+'%;background:'+blc+'"></div></div><div class="C-dval" style="color:'+blc+'">'+f.lastDef+'</div></div>'+
+      '<div class="C-drow"><div class="C-dlbl">Occupancy rate<small>'+f.beds+' certified beds \u00b7 '+f.residents+' avg residents</small></div><div class="C-dbar"><div class="C-dbarfill" style="width:'+f.occ+'%;background:#1D9E75"></div></div><div class="C-dval" style="color:#1D9E75">'+f.occ+'%</div></div>'+
+      fineRow+
+      '<div class="C-redbox"><div class="C-rbtitle">\u26a0 What frank. flagged</div>'+redflags+'</div>'+
+      '<div class="C-grnbox"><div class="C-gtitle">What\u2019s working</div>'+grnflags+'</div>'+
+      '<div class="C-qbox"><div class="C-qtitle">Questions to ask on your tour</div>'+qs+'</div>'+
+    '</div>';
+}
+
+buildGrid();
+buildInsight();
+renderCard(FACILITIES[0]);
+</script>
+</body>
+</html>
