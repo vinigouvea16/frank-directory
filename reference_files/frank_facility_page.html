@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title id="page-title">frank. \u2014 Facility Report</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@300;400;500;600&family=Lora:ital,wght@0,400;1,400&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#1A2744;--navy2:#0F1A30;--teal:#1D9E75;--teal2:#158A62;--gold:#C9A84C;--cream:#FAFAF7;--sand:#F2EFE6;--mid:#6B7280;--light:#C8C5BC;--border:#E2DFD6;--red:#B91C1C;--amber:#D97706;--green:#1D9E75;--blue:#2563EB;}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+body{font-family:"DM Sans",sans-serif;background:#EEEBE2;min-height:100vh;padding-bottom:48px}
+
+/* ── NAV ── */
+.nav{position:sticky;top:0;z-index:200;background:var(--navy2);border-bottom:2px solid var(--teal);height:54px;display:flex;align-items:center;padding:0 24px;gap:12px}
+.nav-logo{font-family:"DM Serif Display",serif;font-size:20px;color:white;text-decoration:none;flex-shrink:0}
+.nav-logo span{color:var(--teal)}
+.nav-back{display:flex;align-items:center;gap:6px;font-size:12px;color:#6B7280;text-decoration:none;transition:color .15s;border-left:1px solid rgba(255,255,255,.1);padding-left:14px;margin-left:4px}
+.nav-back:hover{color:var(--teal)}
+.nav-back svg{width:14px;height:14px;flex-shrink:0}
+.nav-right{margin-left:auto;display:flex;align-items:center;gap:8px}
+
+/* ── PRINT BUTTON (nav) ── */
+.print-btn-bar{display:flex;align-items:center;gap:6px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);color:white;font-size:12px;font-weight:500;padding:6px 14px;border-radius:6px;cursor:pointer;transition:background .15s;font-family:"DM Sans",sans-serif}
+.print-btn-bar:hover{background:rgba(255,255,255,.18)}
+.print-btn-bar svg{width:14px;height:14px;flex-shrink:0}
+
+/* ── PRINT FAB (floating, visible on scroll) ── */
+.print-fab{position:fixed;bottom:24px;right:24px;z-index:100;display:flex;align-items:center;gap:7px;background:var(--navy);color:white;font-size:13px;font-weight:600;padding:12px 20px;border-radius:50px;box-shadow:0 4px 20px rgba(0,0,0,.3);cursor:pointer;border:none;font-family:"DM Sans",sans-serif;transition:background .15s,transform .15s}
+.print-fab:hover{background:var(--teal);transform:translateY(-2px)}
+.print-fab svg{width:16px;height:16px;flex-shrink:0}
+
+/* ── PRINT-ONLY HEADER (hidden on screen) ── */
+.print-header{display:none;align-items:flex-start;justify-content:space-between;padding-bottom:12pt;border-bottom:2pt solid var(--teal);margin-bottom:14pt}
+.ph-logo{font-family:"DM Serif Display",serif;font-size:22pt;color:var(--navy)}
+.ph-logo span{color:var(--teal)}
+.ph-right{text-align:right;font-size:9pt;color:var(--mid);line-height:1.6}
+.ph-right strong{color:var(--navy);display:block;font-size:10pt;margin-bottom:2pt}
+
+/* ── WRAP ── */
+.wrap{max-width:820px;margin:0 auto;padding:28px 20px 0}
+
+/* ── HERO ── */
+.hero{background:var(--navy2);border-radius:14px 14px 0 0;padding:28px 30px 0;position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse 55% 80% at 85% 0%,rgba(29,158,117,.15) 0%,transparent 55%);pointer-events:none}
+.hero-eye{display:flex;align-items:center;gap:8px;margin-bottom:14px}
+.hero-logo{font-family:"DM Serif Display",serif;font-size:14px;color:var(--teal)}
+.hero-sep{font-size:11px;color:rgba(255,255,255,.3);margin:0 4px}
+.hero-doclbl{font-size:10px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:#6B7280}
+.hero-namewrap{display:flex;align-items:center;flex-wrap:wrap;gap:10px;margin-bottom:4px}
+.hero-name{font-family:"DM Serif Display",serif;font-size:28px;color:white;line-height:1.15}
+.not-cred-tag{display:inline-flex;align-items:center;gap:5px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.15);color:#8892A4;font-size:9.5px;font-weight:600;letter-spacing:.07em;text-transform:uppercase;padding:3px 9px;border-radius:4px}
+.hero-addr{font-size:13px;color:#8892A4;margin-bottom:6px}
+.hero-meta{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:22px}
+.hero-pill{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.1);color:#8892A4;font-size:11px;padding:3px 10px;border-radius:20px}
+.hero-vband{margin:0 -30px;padding:16px 30px 18px;display:flex;align-items:center;justify-content:space-between;gap:14px}
+.hero-vtext{font-family:"DM Serif Display",serif;font-size:21px;color:white;line-height:1.25;max-width:450px}
+.hero-sbadge{flex-shrink:0;text-align:center;padding:14px 18px;border-radius:10px;min-width:90px}
+.hero-snum{font-size:38px;font-weight:600;color:white;line-height:1}
+.hero-slbl{font-size:9.5px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:rgba(255,255,255,.6);margin-top:3px}
+.hero-ssub{font-size:10.5px;color:rgba(255,255,255,.45);margin-top:2px}
+
+/* ── BODY ── */
+.body{background:white;padding:28px 30px;border-radius:0 0 14px 14px;box-shadow:0 8px 32px rgba(26,39,68,.12)}
+.section{margin-bottom:28px}
+.section-title{font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--mid);margin-bottom:12px;padding-bottom:8px;border-bottom:1px solid var(--border)}
+.narr{border-left:3px solid var(--teal);padding:14px 18px;background:var(--cream);border-radius:0 8px 8px 0}
+.narrlbl{font-size:10px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--teal);margin-bottom:8px}
+.narrp{font-family:"Lora",serif;font-size:14.5px;color:var(--navy);line-height:1.78}
+.drow{display:flex;align-items:center;padding:10px 0;border-bottom:1px solid var(--border)}
+.drow:first-of-type{border-top:1px solid var(--border)}
+.dlbl{font-size:13px;color:var(--navy);flex:1;line-height:1.3}
+.dlbl small{display:block;font-size:11px;color:var(--mid);margin-top:1px}
+.dbar{width:100px;height:5px;background:var(--border);border-radius:3px;margin:0 12px;overflow:hidden;flex-shrink:0}
+.dbarfill{height:100%;border-radius:3px}
+.dval{font-size:14px;font-weight:600;min-width:70px;text-align:right}
+.score-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:10px}
+.score-cat{background:var(--cream);border-radius:9px;padding:13px 12px;text-align:center}
+.score-cat-label{font-size:10px;font-weight:600;letter-spacing:.07em;text-transform:uppercase;color:var(--mid);margin-bottom:7px;line-height:1.3}
+.score-cat-bar{height:5px;background:var(--border);border-radius:3px;margin-bottom:6px;overflow:hidden}
+.score-cat-fill{height:100%;border-radius:3px}
+.score-cat-num{font-size:14px;font-weight:600}
+.score-cat-max{font-size:10.5px;color:var(--light)}
+.redbox{background:#FEF2F2;border:1px solid #FECACA;border-radius:10px;padding:16px 18px}
+.rbtitle{font-size:10.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#991B1B;margin-bottom:10px}
+.rbitem{font-size:13px;color:#7F1D1D;padding:5px 0;line-height:1.5;display:flex;gap:8px}
+.rbitem::before{content:"\25B8";color:#EF4444;flex-shrink:0;margin-top:1px}
+.grnbox{background:#F0FDF4;border:1px solid #BBF7D0;border-radius:10px;padding:16px 18px}
+.gtitle{font-size:10.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#14532D;margin-bottom:10px}
+.gitem{font-size:13px;color:#166534;padding:5px 0;line-height:1.5;display:flex;gap:8px}
+.gitem::before{content:"\2713";color:#22C55E;flex-shrink:0;font-weight:700}
+.qbox{background:var(--navy);border-radius:10px;padding:18px 20px}
+.qtitle{font-size:10.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--teal);margin-bottom:10px}
+.qitem{font-size:13px;color:#C8C5BC;padding:5px 0;line-height:1.5;display:flex;gap:8px}
+.qitem::before{content:"\2192";color:var(--teal);flex-shrink:0}
+.owner-box{background:var(--sand);border:1px solid var(--border);border-radius:9px;padding:16px 18px}
+.owner-row{display:flex;justify-content:space-between;align-items:center;padding:6px 0;border-bottom:1px solid var(--border);font-size:13px;color:var(--navy)}
+.owner-row:last-child{border-bottom:none}
+.owner-label{color:var(--mid);font-size:12.5px}
+.disclaimer{padding:14px 16px;background:rgba(255,255,255,.5);border:1px solid var(--border);border-radius:8px;font-size:11.5px;color:var(--mid);line-height:1.65;margin-top:16px}
+.disclaimer a{color:var(--teal);text-decoration:none;font-weight:500}
+.cta-row{margin-top:12px;display:flex;gap:10px;flex-wrap:wrap}
+.cta-a{flex:1;min-width:180px;display:flex;align-items:center;justify-content:center;gap:7px;background:var(--teal);color:white;font-size:13px;font-weight:600;padding:13px 18px;border-radius:8px;text-decoration:none;transition:background .15s;text-align:center}
+.cta-a:hover{background:var(--teal2)}
+.cta-b{flex:1;min-width:180px;display:flex;align-items:center;justify-content:center;gap:7px;background:var(--navy);color:white;font-size:13px;font-weight:600;padding:13px 18px;border-radius:8px;text-decoration:none;transition:background .15s;text-align:center}
+.cta-b:hover{background:#243460}
+
+
+/* ═══════════════════════════════════════════
+   PRINT STYLES
+   Forces colors, hides UI chrome, adds header
+═══════════════════════════════════════════ */
+@media print {
+  @page {
+    margin: 0.6in 0.65in;
+    size: letter;
+  }
+
+  /* Force background colors and images to print */
+  *, *::before, *::after {
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+    color-adjust: exact !important;
+  }
+
+  /* Clean up body */
+  body {
+    background: white !important;
+    padding: 0 !important;
+    font-size: 11pt;
+  }
+
+  .wrap {
+    padding: 0 !important;
+    max-width: 100% !important;
+  }
+
+  /* Hide all screen-only chrome */
+  .nav,
+  .print-fab,
+  .print-btn-bar,
+  .cta-row,
+  .config-notice,
+  .checklist-cta,
+  .not-cred-notice { display: none !important; }
+
+  /* Show print-only header */
+  .print-header { display: flex !important; }
+
+  /* Remove screen decorations */
+  .hero {
+    border-radius: 0 !important;
+    padding: 18pt 0 0 !important;
+    background: var(--navy2) !important;
+  }
+  .body {
+    border-radius: 0 !important;
+    box-shadow: none !important;
+    padding: 18pt 0 !important;
+  }
+
+  /* Page break rules */
+  .hero               { page-break-after: avoid; }
+  .section            { page-break-inside: avoid; }
+  .redbox, .grnbox    { page-break-inside: avoid; }
+  .qbox               { page-break-inside: avoid; }
+  .score-grid         { page-break-inside: avoid; }
+  .owner-box          { page-break-inside: avoid; }
+  .narr               { page-break-inside: avoid; }
+  .disclaimer         { page-break-inside: avoid; page-break-before: avoid; }
+
+  /* Ensure links don't show href */
+  a[href]::after { content: none !important; }
+}
+
+
+@media(max-width:600px){.score-grid{grid-template-columns:repeat(3,1fr)}.hero-vband{flex-direction:column;text-align:center}}
+</style>
+</head>
+<body>
+
+<nav class="nav">
+  <a href="frank_comparison_app.html" class="nav-logo">frank<span>.</span></a>
+  <a href="javascript:history.back()" class="nav-back">
+    <svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7"/></svg>
+    Back to comparison
+  </a>
+  <div class="nav-right">
+    <button class="print-btn-bar" onclick="window.print()">
+      <svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M17 17h2a2 2 0 002-2v-4a2 2 0 00-2-2H5a2 2 0 00-2 2v4a2 2 0 002 2h2m2 4h6a2 2 0 002-2v-4a2 2 0 00-2-2H9a2 2 0 00-2 2v4a2 2 0 002 2zm8-12V5a2 2 0 00-2-2H9a2 2 0 00-2 2v4"/></svg>
+      Print / Save PDF
+    </button>
+  </div>
+</nav>
+
+<!-- Floating print button (visible on scroll) -->
+<button class="print-fab" onclick="window.print()" title="Print or save as PDF">
+  <svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M17 17h2a2 2 0 002-2v-4a2 2 0 00-2-2H5a2 2 0 00-2 2v4a2 2 0 002 2h2m2 4h6a2 2 0 002-2v-4a2 2 0 00-2-2H9a2 2 0 00-2 2v4a2 2 0 002 2zm8-12V5a2 2 0 00-2-2H9a2 2 0 00-2 2v4"/></svg>
+  Print / Save PDF
+</button>
+
+<div class="wrap" id="pageContent">
+  <div style="text-align:center;padding:80px 20px;color:var(--mid)">
+    <div style="font-family:'DM Serif Display',serif;font-size:22px;color:var(--navy);margin-bottom:8px">Loading facility report...</div>
+    <div style="font-size:13px">Retrieving data from frank. Trust Index</div>
+  </div>
+</div>
+
+<script>
+var SUPABASE_URL = "YOUR_SUPABASE_URL";
+var SUPABASE_ANON_KEY = "YOUR_SUPABASE_ANON_KEY";
+
+var DEMO_DATA = {
+  "555673":{id:"555673",fullName:"Asbury Park Nursing & Rehabilitation Center",addr:"2257 Fair Oaks Blvd., Sacramento, CA 95825",county:"Sacramento County",type:"For-profit \u00b7 LLC",chain:"Cypress Healthcare Group",owner:"Cypress Healthcare Group LLC (Matthew Jackson 33%, Robert Jackson 33%, Jack Sanofsky 33%)",ownerSince:"March 2019",beds:139,residents:132,occ:95,nurseHrs:4.28,stateHrs:4.5,nursePct:95,turnover:42.7,stateTurnover:37.4,defTotal:47,defInfection:3,lastDate:"Dec 2024",lastDef:9,fines:0,jSeverity:false,total:55,staffScore:14,inspScore:16,qualScore:12,ownScore:7,frankScore:6,vcol:"#D97706",vbg:"rgba(217,119,6,.12)",verdict:"Proceed with Caution",verdictLine:"A busy, well-occupied facility. A 2024 complaint cluster \u2014 including a failure to report suspected abuse \u2014 warrants direct questions before you commit.",narrative:"Asbury Park runs at 95% occupancy, a sign the Sacramento community actively chooses this facility. Nurse staffing is close to state average. What gives frank. pause is the complaint pattern in 2024: multiple investigations including a failure to timely report suspected abuse (F0609). Asbury Park shares ownership with Fair Oaks Healthcare and College Oak under Cypress Healthcare Group \u2014 the same owners who produced dramatically different results just miles away.",redFlags:["Failure to timely report suspected abuse (F0609) in 2024 \u2014 a compliance failure touching resident safety directly","Multiple complaint investigations in 2024 \u2014 four separate filings in one calendar year","Staff turnover 42.7% \u2014 above California state average of 37.4%","Same ownership as College Oak, which received an immediate jeopardy citation in November 2025"],greenFlags:["95% occupancy \u2014 Sacramento families are consistently choosing this facility","Nurse hours (4.28/day) close to California state average","No financial penalties on record","Low infection-related deficiencies (3)"],tourQs:["A 2024 complaint involved failure to report suspected abuse \u2014 what specifically happened and what changed?","Cypress Healthcare also owns Fair Oaks Healthcare at 24.8% turnover \u2014 why is this facility at 42.7%?","You had four complaint investigations in 2024 \u2014 is this typical year over year?","Who is the direct point of contact for family concerns here vs Cypress corporate?","What is your current RN staffing ratio on evening and overnight shifts?"]},
+  "555153":{id:"555153",fullName:"Fair Oaks Healthcare Center",addr:"11300 Fair Oaks Blvd., Fair Oaks, CA 95628",county:"Sacramento County",type:"For-profit \u00b7 Corporation",chain:"Cypress Healthcare Group",owner:"Cypress Healthcare Group LLC (Matthew Jackson 33%, Robert Jackson 33%, Jack Sanofsky 33%)",ownerSince:"September 2023",beds:149,residents:141,occ:95,nurseHrs:4.35,stateHrs:4.5,nursePct:97,turnover:24.8,stateTurnover:37.4,defTotal:53,defInfection:6,lastDate:"Sep 2025",lastDef:7,fines:0,jSeverity:false,total:65,staffScore:20,inspScore:15,qualScore:14,ownScore:9,frankScore:7,vcol:"#2563EB",vbg:"rgba(37,99,235,.12)",verdict:"Generally Acceptable",verdictLine:"The strongest performer among Cypress Healthcare\u2019s Sacramento facilities. The 24.8% nurse turnover is one of the best frank. has found in this region.",narrative:"Fair Oaks Healthcare Center is owned by the same Cypress Healthcare Group as Asbury Park and College Oak, yet it performs meaningfully better on the metric that matters most to daily resident experience. A 24.8% nurse turnover rate is exceptional by California standards. The 53 total deficiencies and 6 infection citations are above ideal but offset by the staffing stability. The honest question for families: if Cypress can run this facility this well, why are the other two behind?",redFlags:["53 total deficiencies \u2014 above average despite good staffing","6 infection-related deficiencies \u2014 warrants asking about current protocols","Same ownership group that produced a J-severity finding at College Oak in 2025"],greenFlags:["24.8% nurse turnover \u2014 exceptional by California standards","Nurse hours (4.35/day) near state average","95% occupancy","No financial penalties"],tourQs:["Your turnover (24.8%) is dramatically better than your sister facility Asbury Park \u2014 what are you doing differently?","You had 6 infection deficiencies \u2014 what does your infection control protocol look like now?","What is the direct management accountability between this facility and Cypress corporate?"]},
+  "056158":{id:"056158",fullName:"College Oak Nursing & Rehabilitation Center",addr:"4635 College Oak Drive, Sacramento, CA 95841",county:"Sacramento County",type:"For-profit \u00b7 LLC",chain:"Cypress Healthcare Group",owner:"Cypress Healthcare Group LLC (Matthew Jackson 33%, Robert Jackson 33%, Jack Sanofsky 33%)",ownerSince:"March 2019",beds:120,residents:109,occ:91,nurseHrs:4.53,stateHrs:4.5,nursePct:101,turnover:45.7,stateTurnover:37.4,defTotal:24,defInfection:3,lastDate:"Feb 2025",lastDef:10,fines:14020,jSeverity:true,total:52,staffScore:13,inspScore:18,qualScore:10,ownScore:7,frankScore:4,vcol:"#D97706",vbg:"rgba(217,119,6,.12)",verdict:"Proceed with Caution",verdictLine:"Low total deficiencies and good staffing hours. A November 2025 immediate jeopardy citation and $14,020 fine cannot be set aside.",narrative:"College Oak\u2019s inspection record looks clean at first glance. Then frank. found the November 2025 complaint report: an immediate jeopardy citation for unsafe patient discharge, with a $14,020 federal fine. Immediate jeopardy findings indicate a resident was at risk of serious harm or death. One finding does not define a facility \u2014 but it cannot be minimized.",redFlags:["IMMEDIATE JEOPARDY (J-severity) citation November 2025 \u2014 unsafe discharge, resident at risk of serious harm","$14,020 federal fine associated with the November 2025 citation","Staff turnover 45.7% \u2014 above California state average"],greenFlags:["Nurse hours (4.53/day) at California state average","24 total deficiencies \u2014 below average for California","91% occupancy"],tourQs:["The November 2025 immediate jeopardy finding \u2014 what specifically happened and what changed?","Has CMS conducted a follow-up inspection after the $14,020 fine?","How does the facility verify discharge safety for residents whose family may not be present?"]},
+  "555889":{id:"555889",fullName:"Mountain Manor Senior Residence",addr:"6101 Fair Oaks Blvd., Carmichael, CA 95608",county:"Sacramento County",type:"For-profit \u00b7 Corporation",chain:"Independent",owner:"James Jordan (100%) \u2014 individually owned",ownerSince:"May 2014",beds:47,residents:42,occ:89,nurseHrs:5.15,stateHrs:4.5,nursePct:114,turnover:28.3,stateTurnover:37.4,defTotal:53,defInfection:5,lastDate:"Aug 2025",lastDef:11,fines:0,jSeverity:false,total:68,staffScore:21,inspScore:15,qualScore:15,ownScore:10,frankScore:7,vcol:"#2563EB",vbg:"rgba(37,99,235,.12)",verdict:"Generally Acceptable",verdictLine:"The best staffing numbers in this comparison. Small, independent, and the highest nurse-to-resident ratio in the group.",narrative:"Mountain Manor is the smallest facility in this comparison \u2014 47 beds, 42 average residents. Nurse hours at 5.15 per resident per day exceed California\u2019s state average by 14%. Staff turnover at 28.3% is well below the state average. James Jordan has owned this independently since 2014. Small scale with stable ownership and high staffing ratios means residents typically know their caregivers by name.",redFlags:["53 total deficiencies \u2014 higher than staffing quality would predict","August 2025 inspection produced 11 deficiencies","Small census (42) \u2014 ask about financial stability"],greenFlags:["5.15 nurse hours/day \u2014 highest in this comparison, 14% above state average","28.3% staff turnover \u2014 well below state average","Independent ownership since 2014","No financial penalties"],tourQs:["Your staffing ratios are the best in this area \u2014 how do you sustain that financially?","The August 2025 inspection produced 11 deficiencies \u2014 what was corrected?","With 42 residents, how do you handle specialty care needs?"]},
+  "056410":{id:"056410",fullName:"Whitney Oaks Care Center",addr:"3529 Walnut Avenue, Carmichael, CA 95608",county:"Sacramento County",type:"For-profit \u00b7 Corporation",chain:"PACS Group",owner:"PACS Group Inc. (Capital SNF Holding Company LLC 100%)",ownerSince:"Not disclosed",beds:126,residents:119,occ:94,nurseHrs:4.01,stateHrs:4.5,nursePct:89,turnover:33.6,stateTurnover:37.4,defTotal:60,defInfection:3,lastDate:"Sep 2025",lastDef:8,fines:0,jSeverity:false,total:57,staffScore:15,inspScore:14,qualScore:13,ownScore:8,frankScore:7,vcol:"#D97706",vbg:"rgba(217,119,6,.12)",verdict:"Proceed with Caution",verdictLine:"Good turnover and strong occupancy. Below-average nurse hours and 60 total deficiencies are the numbers to press on.",narrative:"Whitney Oaks presents a mixed picture. Staff turnover at 33.6% is below state average \u2014 genuine stability in daily care. Occupancy at 94% is strong. Nurse hours at 4.01 per resident per day are 11% below California\u2019s state average. Whitney Oaks is owned by PACS Group Inc., a large publicly-traded nursing home company. Chain resources can be a plus; diffuse accountability is a consistent minus.",redFlags:["Nurse hours (4.01/day) are 11% below California state average","60 total deficiencies \u2014 above California average","PACS Group ownership \u2014 accountability may be diffuse across a large portfolio"],greenFlags:["33.6% staff turnover \u2014 below state average","94% occupancy","No financial penalties","Only 3 infection-related deficiencies"],tourQs:["Nurse hours are 4.01 vs state average 4.5 \u2014 is there a plan to increase staffing?","As a PACS Group facility, who is the local point of contact for family concerns?","What is your weekend and overnight staffing ratio?"]}
+};
+
+function scoreColor(s){return s>=75?"#1D9E75":s>=60?"#2563EB":s>=45?"#D97706":"#B91C1C";}
+function metricColor(v,th,inv){
+  if(inv){return v<=th[0]?"#1D9E75":v<=th[1]?"#2563EB":v<=th[2]?"#D97706":"#B91C1C";}
+  return v>=th[0]?"#1D9E75":v>=th[1]?"#2563EB":v>=th[2]?"#D97706":"#B91C1C";
+}
+
+function getParams(){
+  var p=new URLSearchParams(window.location.search);
+  return {id:p.get("id")||"555673"};
+}
+
+function printedDate(){
+  var d=new Date();
+  return d.toLocaleDateString("en-US",{year:"numeric",month:"long",day:"numeric"});
+}
+
+async function loadFacility(id){
+  return DEMO_DATA[id]||DEMO_DATA["555673"];
+}
+
+function renderPage(f){
+  document.getElementById("page-title").textContent="frank. \u2014 "+f.fullName;
+
+  var bhc=f.nursePct<80?"#B91C1C":f.nursePct<90?"#D97706":f.nursePct>108?"#1D9E75":"#2563EB";
+  var btc=f.turnover>50?"#B91C1C":f.turnover>42?"#D97706":f.turnover>35?"#2563EB":"#1D9E75";
+  var bdc=f.defTotal>60?"#B91C1C":f.defTotal>45?"#D97706":f.defTotal>20?"#2563EB":"#1D9E75";
+  var blc=f.lastDef>15?"#B91C1C":f.lastDef>8?"#D97706":f.lastDef>3?"#2563EB":"#1D9E75";
+
+  var cats=[
+    {lbl:"Staffing",score:f.staffScore,max:25,col:scoreColor(Math.round((f.staffScore/25)*100))},
+    {lbl:"Inspections",score:f.inspScore,max:30,col:scoreColor(Math.round((f.inspScore/30)*100))},
+    {lbl:"Quality",score:f.qualScore,max:20,col:scoreColor(Math.round((f.qualScore/20)*100))},
+    {lbl:"Ownership",score:f.ownScore,max:15,col:scoreColor(Math.round((f.ownScore/15)*100))},
+    {lbl:"frank.\u2019s Take",score:f.frankScore,max:10,col:scoreColor(Math.round((f.frankScore/10)*100))}
+  ];
+
+  var redHtml=f.redFlags.map(function(r){return "<div class='rbitem'>"+r+"</div>";}).join("");
+  var grnHtml=f.greenFlags.map(function(g){return "<div class='gitem'>"+g+"</div>";}).join("");
+  var qHtml=f.tourQs.map(function(q){return "<div class='qitem'>"+q+"</div>";}).join("");
+  var fineRow=f.fines>0?"<div class='drow'><div class='dlbl'>Federal fine assessed<small>Most recent penalty</small></div><div class='dbar'><div class='dbarfill' style='width:100%;background:#B91C1C'></div></div><div class='dval' style='color:#B91C1C'>$"+f.fines.toLocaleString()+"</div></div>":"";
+  var jRow=f.jSeverity?"<div class='drow'><div class='dlbl'>Immediate jeopardy on record<small>Severity J \u2014 resident at risk of serious harm or death</small></div><div class='dbar'><div class='dbarfill' style='width:100%;background:#B91C1C'></div></div><div class='dval' style='color:#B91C1C'>\u26A0 Yes</div></div>":"";
+
+  document.getElementById("pageContent").innerHTML=
+    /* ── PRINT HEADER (screen: hidden, print: visible) ── */
+    "<div class='print-header'>"
+      +"<div class='ph-logo'>frank<span>.</span></div>"
+      +"<div class='ph-right'><strong>Frank Trust Index Report</strong>"+f.fullName+"<br>"+f.addr+"<br>Printed "+printedDate()+"<br>Source: CMS Care Compare / ProPublica, April 2026<br>whatsfrank.com</div>"
+    +"</div>"
+    /* ── HERO ── */
+    +"<div class='hero'>"
+      +"<div class='hero-eye'><div class='hero-logo'>frank.</div><span class='hero-sep'>/</span><div class='hero-doclbl'>Full Trust Index Report \u00b7 "+f.county+"</div></div>"
+      +"<div class='hero-namewrap'><span class='hero-name'>"+f.fullName+"</span><span class='not-cred-tag'>\u25cb Not credentialed by frank.</span></div>"
+      +"<div class='hero-addr'>"+f.addr+"</div>"
+      +"<div class='hero-meta'><span class='hero-pill'>"+f.type+"</span><span class='hero-pill'>"+f.chain+"</span><span class='hero-pill'>"+f.beds+" certified beds</span><span class='hero-pill'>"+f.occ+"% occupancy</span></div>"
+      +"<div class='hero-vband' style='background:"+f.vbg+";border-top:1px solid "+f.vcol+"40'>"
+        +"<div class='hero-vtext'>"+f.verdictLine+"</div>"
+        +"<div class='hero-sbadge' style='background:"+f.vcol+"'><div class='hero-snum'>"+f.total+"</div><div class='hero-slbl'>FTI Score</div><div class='hero-ssub'>out of 100</div></div>"
+      +"</div>"
+    +"</div>"
+    /* ── BODY ── */
+    +"<div class='body'>"
+      +"<div class='section'><div class='section-title'>frank.\u2019s take</div><div class='narr'><div class='narrlbl'>What this means for your family</div><p class='narrp'>"+f.narrative+"</p></div></div>"
+      +"<div class='section'><div class='section-title'>Score breakdown</div><div class='score-grid'>"+cats.map(function(c){var pct=Math.round((c.score/c.max)*100);return "<div class='score-cat'><div class='score-cat-label'>"+c.lbl+"</div><div class='score-cat-bar'><div class='score-cat-fill' style='width:"+pct+"%;background:"+c.col+"'></div></div><div class='score-cat-num' style='color:"+c.col+"'>"+c.score+"<span class='score-cat-max'> / "+c.max+"</span></div></div>";}).join("")+"</div></div>"
+      +"<div class='section'><div class='section-title'>Key metrics</div>"
+        +"<div class='drow'><div class='dlbl'>Nurse hours per resident per day<small>CA state average: "+f.stateHrs+" hrs \u00b7 Higher is better</small></div><div class='dbar'><div class='dbarfill' style='width:"+Math.min(100,(f.nurseHrs/6)*100)+"%;background:"+bhc+"'></div></div><div class='dval' style='color:"+bhc+"'>"+f.nurseHrs+" hrs</div></div>"
+        +"<div class='drow'><div class='dlbl'>Staff turnover rate<small>CA state average: "+f.stateTurnover+"% \u00b7 Lower is better</small></div><div class='dbar'><div class='dbarfill' style='width:"+Math.min(100,(f.turnover/70)*100)+"%;background:"+btc+"'></div></div><div class='dval' style='color:"+btc+"'>"+f.turnover+"%</div></div>"
+        +"<div class='drow'><div class='dlbl'>Total inspection deficiencies<small>All reports on file \u00b7 Lower is better</small></div><div class='dbar'><div class='dbarfill' style='width:"+Math.min(100,(f.defTotal/100)*100)+"%;background:"+bdc+"'></div></div><div class='dval' style='color:"+bdc+"'>"+f.defTotal+"</div></div>"
+        +"<div class='drow'><div class='dlbl'>Infection-related deficiencies<small>Lower is better</small></div><div class='dbar'><div class='dbarfill' style='width:"+Math.min(100,(f.defInfection/15)*100)+"%;background:"+metricColor(f.defInfection,[0,2,5],true)+"'></div></div><div class='dval' style='color:"+metricColor(f.defInfection,[0,2,5],true)+"'>"+f.defInfection+"</div></div>"
+        +"<div class='drow'><div class='dlbl'>Deficiencies in most recent inspection<small>"+f.lastDate+"</small></div><div class='dbar'><div class='dbarfill' style='width:"+Math.min(100,(f.lastDef/25)*100)+"%;background:"+blc+"'></div></div><div class='dval' style='color:"+blc+"'>"+f.lastDef+"</div></div>"
+        +"<div class='drow'><div class='dlbl'>Occupancy rate<small>"+f.beds+" certified beds \u00b7 "+f.residents+" avg residents</small></div><div class='dbar'><div class='dbarfill' style='width:"+f.occ+"%;background:#1D9E75'></div></div><div class='dval' style='color:#1D9E75'>"+f.occ+"%</div></div>"
+        +fineRow+jRow
+      +"</div>"
+      +"<div class='section'><div class='section-title'>Ownership</div><div class='owner-box'>"
+        +"<div class='owner-row'><span class='owner-label'>Ownership group</span><span>"+f.chain+"</span></div>"
+        +"<div class='owner-row'><span class='owner-label'>Owner(s)</span><span style='font-size:12.5px;text-align:right;max-width:60%'>"+f.owner+"</span></div>"
+        +"<div class='owner-row'><span class='owner-label'>Current owner since</span><span>"+f.ownerSince+"</span></div>"
+        +"<div class='owner-row'><span class='owner-label'>Ownership type</span><span>"+f.type+"</span></div>"
+      +"</div></div>"
+      +(f.redFlags.length?"<div class='section'><div class='section-title'>What frank. flagged</div><div class='redbox'><div class='rbtitle'>\u26A0 Red flags and concerns</div>"+redHtml+"</div></div>":"")
+      +(f.greenFlags.length?"<div class='section'><div class='section-title'>What\u2019s working</div><div class='grnbox'><div class='gtitle'>Positives in the data</div>"+grnHtml+"</div></div>":"")
+      +"<div class='section'><div class='section-title'>Questions to ask on your tour</div><div class='qbox'><div class='qtitle'>Bring these to every visit</div>"+qHtml+"</div></div>"
+      +"<div class='disclaimer'><strong style='color:var(--navy);font-size:12px;display:block;margin-bottom:3px'>About this report</strong>All data sourced from publicly available government records: Centers for Medicare &amp; Medicaid Services (CMS) Care Compare and ProPublica Nursing Home Inspect, April 2026. frank. compiles and scores this information to make it easier for families to understand \u2014 frank. does not create, alter, or verify the underlying data. This report is a starting point, not a substitute for a facility tour and direct conversation. For the free tour checklist: <a href='https://www.whatsfrank.com/guides' target='_blank'>whatsfrank.com/guides</a></div>"
+      +"<div class='cta-row'>"
+        +"<a href='frank_comparison_app.html' class='cta-a'><svg width='15' height='15' fill='none' viewBox='0 0 24 24' stroke='currentColor' stroke-width='2.5'><path stroke-linecap='round' stroke-linejoin='round' d='M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z'/></svg> Compare nearby facilities</a>"
+        +"<a href='https://www.whatsfrank.com/guides' target='_blank' class='cta-b'><svg width='15' height='15' fill='none' viewBox='0 0 24 24' stroke='currentColor' stroke-width='2.5'><path stroke-linecap='round' stroke-linejoin='round' d='M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4'/></svg> Download free tour checklist</a>"
+      +"</div>"
+    +"</div>";
+}
+
+(async function init(){
+  var params=getParams();
+  var facility=await loadFacility(params.id);
+  renderPage(facility);
+})();
+</script>
+</body>
+</html>

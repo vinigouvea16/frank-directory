@@ -1,0 +1,747 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>frank. Member Portal — Frank Trust Index B2B</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@300;400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#1A2744;--navy2:#0F1A30;--navy3:#243460;
+  --teal:#1D9E75;--teal2:#158A62;--teal3:#0D5C45;
+  --gold:#C9A84C;--gold2:#E8C56A;
+  --cream:#FAFAF7;--sand:#F2EFE6;--mid:#6B7280;--light:#C8C5BC;
+  --border:#E2DFD6;
+  --red:#B91C1C;--red2:#FEF2F2;--red3:#FECACA;
+  --amber:#D97706;--amber2:#FFFBEB;--amber3:#FDE68A;
+  --green:#1D9E75;--green2:#F0FDF4;--green3:#BBF7D0;
+  --blue:#2563EB;--blue2:#EFF6FF;--blue3:#BFDBFE;
+  --sidebar:240px;
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:"DM Sans",sans-serif;background:#F0EDE4;display:flex;min-height:100vh}
+
+/* ══════════════════════════════
+   SIDEBAR
+══════════════════════════════ */
+.sidebar{
+  width:var(--sidebar);flex-shrink:0;
+  background:var(--navy2);
+  position:fixed;top:0;left:0;height:100vh;
+  display:flex;flex-direction:column;
+  border-right:1px solid rgba(255,255,255,.07);
+  z-index:100;overflow-y:auto;
+}
+.sb-top{padding:20px 18px 16px;border-bottom:1px solid rgba(255,255,255,.07)}
+.sb-logo{font-family:"DM Serif Display",serif;font-size:22px;color:white;margin-bottom:3px}
+.sb-logo span{color:var(--teal)}
+.sb-tagline{font-size:9.5px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:#6B7280}
+.sb-facility{padding:14px 18px 12px;border-bottom:1px solid rgba(255,255,255,.07)}
+.sb-badge{display:inline-flex;align-items:center;gap:5px;background:rgba(201,168,76,.15);border:1px solid rgba(201,168,76,.3);color:var(--gold);font-size:9px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding:3px 8px;border-radius:3px;margin-bottom:8px}
+.sb-fname{font-size:12px;font-weight:600;color:white;line-height:1.35;margin-bottom:3px}
+.sb-faddr{font-size:11px;color:#6B7280;line-height:1.4}
+.sb-score-block{padding:14px 18px;border-bottom:1px solid rgba(255,255,255,.07)}
+.sb-score-label{font-size:9.5px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:#6B7280;margin-bottom:6px}
+.sb-score-num{font-size:42px;font-weight:700;line-height:1;margin-bottom:2px}
+.sb-score-verdict{font-size:10.5px;font-weight:600;padding:3px 9px;border-radius:3px;display:inline-block}
+.sb-score-trend{font-size:11px;color:#6B7280;margin-top:6px;display:flex;align-items:center;gap:4px}
+.sb-nav{padding:10px 0;flex:1}
+.sb-nav-label{font-size:9.5px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:#3D4E68;padding:6px 18px;margin-top:4px}
+.sb-link{display:flex;align-items:center;gap:9px;padding:9px 18px;font-size:12.5px;font-weight:500;color:#8892A4;text-decoration:none;transition:all .15s;cursor:pointer;border-left:2px solid transparent}
+.sb-link:hover{color:white;background:rgba(255,255,255,.05)}
+.sb-link.active{color:white;background:rgba(29,158,117,.12);border-left-color:var(--teal)}
+.sb-link svg{width:15px;height:15px;flex-shrink:0;opacity:.6}
+.sb-link.active svg{opacity:1;color:var(--teal)}
+.sb-bottom{padding:14px 18px;border-top:1px solid rgba(255,255,255,.07)}
+.sb-updated{font-size:10px;color:#3D4E68;line-height:1.5}
+.sb-updated strong{color:#6B7280;display:block;margin-bottom:1px}
+
+/* ══════════════════════════════
+   MAIN CONTENT
+══════════════════════════════ */
+.main{margin-left:var(--sidebar);flex:1;padding:0;min-width:0}
+.topbar{background:white;border-bottom:1px solid var(--border);padding:0 32px;height:52px;display:flex;align-items:center;justify-content:space-between;position:sticky;top:0;z-index:50}
+.topbar-title{font-size:13px;font-weight:600;color:var(--navy)}
+.topbar-right{display:flex;align-items:center;gap:10px}
+.print-btn{display:flex;align-items:center;gap:6px;background:var(--sand);border:1px solid var(--border);color:var(--mid);font-size:12px;font-weight:500;padding:6px 14px;border-radius:6px;cursor:pointer;font-family:"DM Sans",sans-serif;transition:all .15s}
+.print-btn:hover{background:var(--border);color:var(--navy)}
+.print-btn svg{width:13px;height:13px}
+.pub-preview-btn{display:flex;align-items:center;gap:6px;background:var(--teal);color:white;font-size:12px;font-weight:600;padding:6px 14px;border-radius:6px;cursor:pointer;border:none;font-family:"DM Sans",sans-serif;transition:background .15s}
+.pub-preview-btn:hover{background:var(--teal2)}
+.content{padding:28px 32px 48px}
+
+/* ── TABS ── */
+.tabs{display:flex;gap:2px;background:var(--sand);border-radius:8px;padding:3px;margin-bottom:24px;width:fit-content}
+.tab{padding:7px 16px;border-radius:6px;font-size:12.5px;font-weight:500;color:var(--mid);cursor:pointer;transition:all .15s;border:none;background:transparent;font-family:"DM Sans",sans-serif}
+.tab.active{background:white;color:var(--navy);box-shadow:0 1px 4px rgba(0,0,0,.1)}
+.panel{display:none}.panel.active{display:block}
+
+/* ── FRANK ALERT ── */
+.frank-alert{background:var(--navy);border-radius:10px;padding:16px 20px;margin-bottom:22px;border-left:4px solid var(--teal)}
+.fa-label{font-size:9.5px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--teal);margin-bottom:7px}
+.fa-text{font-size:13.5px;color:#C8C5BC;line-height:1.7}
+.fa-text strong{color:white;font-weight:600}
+
+/* ── STAT CARDS ── */
+.stat-row{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:20px}
+.stat-card{background:white;border:1px solid var(--border);border-radius:10px;padding:14px 16px}
+.stat-label{font-size:10.5px;font-weight:600;letter-spacing:.07em;text-transform:uppercase;color:var(--mid);margin-bottom:6px}
+.stat-val{font-size:26px;font-weight:600;line-height:1;margin-bottom:2px}
+.stat-sub{font-size:11px;color:var(--mid)}
+.stat-trend{display:flex;align-items:center;gap:4px;font-size:11px;margin-top:4px;font-weight:500}
+.t-up{color:var(--green)}.t-down{color:var(--red)}.t-flat{color:var(--mid)}
+
+/* ── SCORE CATEGORIES ── */
+.cat-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;margin-bottom:20px}
+.cat-card{background:white;border:1px solid var(--border);border-radius:10px;padding:14px 12px}
+.cat-label{font-size:10px;font-weight:600;letter-spacing:.07em;text-transform:uppercase;color:var(--mid);margin-bottom:8px;line-height:1.3}
+.cat-bar{height:6px;background:var(--border);border-radius:3px;margin-bottom:7px;overflow:hidden}
+.cat-fill{height:100%;border-radius:3px}
+.cat-nums{display:flex;justify-content:space-between;align-items:baseline}
+.cat-score{font-size:18px;font-weight:600}
+.cat-max{font-size:11px;color:var(--light)}
+.cat-gap{font-size:10.5px;font-weight:600;padding:2px 6px;border-radius:3px;background:var(--amber2);color:var(--amber)}
+
+/* ── BENCHMARK ── */
+.bench-card{background:white;border:1px solid var(--border);border-radius:10px;padding:18px 20px;margin-bottom:16px}
+.bench-title{font-size:12px;font-weight:600;color:var(--navy);margin-bottom:14px}
+.bench-row{display:flex;align-items:center;gap:10px;padding:8px 0;border-bottom:1px solid var(--border)}
+.bench-row:last-child{border-bottom:none}
+.bench-name{font-size:12.5px;color:var(--navy);width:160px;flex-shrink:0;font-weight:500}
+.bench-bar-wrap{flex:1;display:flex;align-items:center;gap:8px}
+.bench-bar{flex:1;height:8px;background:var(--border);border-radius:4px;overflow:hidden;position:relative}
+.bench-fill{height:100%;border-radius:4px}
+.bench-val{font-size:12.5px;font-weight:600;min-width:36px;text-align:right}
+.bench-badge{font-size:10px;font-weight:600;padding:2px 7px;border-radius:3px;white-space:nowrap}
+.bb-you{background:rgba(29,158,117,.15);color:var(--teal)}
+.bb-avg{background:var(--sand);color:var(--mid)}
+.bb-top{background:rgba(37,99,235,.12);color:var(--blue)}
+
+/* ── ROADMAP ── */
+.roadmap-section{margin-bottom:20px}
+.roadmap-header{display:flex;align-items:center;justify-content:space-between;margin-bottom:10px}
+.roadmap-label{display:flex;align-items:center;gap:8px}
+.priority-badge{font-size:10px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;padding:4px 10px;border-radius:4px}
+.pb-quick{background:#F0FDF4;color:#14532D;border:1px solid #BBF7D0}
+.pb-medium{background:#FFFBEB;color:#92400E;border:1px solid #FDE68A}
+.pb-longterm{background:#EFF6FF;color:#1E40AF;border:1px solid #BFDBFE}
+.impact-label{font-size:11px;color:var(--mid)}
+.impact-label strong{color:var(--navy);font-weight:600}
+
+.action-card{background:white;border:1px solid var(--border);border-radius:10px;padding:16px 18px;margin-bottom:10px;transition:border-color .15s}
+.action-card:hover{border-color:var(--teal)}
+.ac-head{display:flex;align-items:flex-start;justify-content:space-between;gap:12px;margin-bottom:8px}
+.ac-title{font-size:13.5px;font-weight:600;color:var(--navy);line-height:1.3}
+.ac-points{flex-shrink:0;text-align:right}
+.ac-pts-num{font-size:18px;font-weight:700;color:var(--teal);line-height:1}
+.ac-pts-label{font-size:9px;color:var(--mid);font-weight:500}
+.ac-body{font-size:12.5px;color:var(--mid);line-height:1.6;margin-bottom:10px}
+.ac-meta{display:flex;gap:10px;flex-wrap:wrap}
+.ac-tag{font-size:11px;padding:3px 9px;border-radius:3px;font-weight:500}
+.at-time{background:var(--sand);color:var(--mid)}
+.at-cat{background:var(--blue2);color:var(--blue)}
+.at-reg{background:var(--amber2);color:var(--amber)}
+.at-cms{background:rgba(29,158,117,.1);color:var(--teal)}
+.ac-step{font-size:12px;color:var(--navy);padding:4px 0;display:flex;gap:8px;line-height:1.5}
+.ac-step::before{content:counter(step-counter)".";counter-increment:step-counter;color:var(--teal);font-weight:700;flex-shrink:0;min-width:16px}
+.ac-steps{counter-reset:step-counter;margin-top:8px;padding-top:8px;border-top:1px solid var(--border)}
+
+/* ── CITATION TABLE ── */
+.citation-table{width:100%;border-collapse:collapse}
+.citation-table th{text-align:left;font-size:10.5px;font-weight:600;letter-spacing:.07em;text-transform:uppercase;color:var(--mid);padding:8px 12px;border-bottom:2px solid var(--border);background:var(--sand)}
+.citation-table td{padding:10px 12px;border-bottom:1px solid var(--border);font-size:12.5px;color:var(--navy);vertical-align:top}
+.citation-table tr:last-child td{border-bottom:none}
+.citation-table tr:hover td{background:#FAFAF7}
+.sev-badge{display:inline-block;font-size:10px;font-weight:700;width:22px;height:22px;border-radius:4px;display:inline-flex;align-items:center;justify-content:center;color:white}
+.sev-d{background:#D97706}.sev-e{background:#EA580C}.sev-f{background:#DC2626}.sev-j{background:#7F1D1D}
+.impact-dot{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:4px}
+
+/* ── PUBLIC VIEW PREVIEW ── */
+.pub-preview-wrap{border:2px dashed var(--border);border-radius:12px;padding:16px;background:var(--sand)}
+.pub-preview-label{font-size:10px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--mid);margin-bottom:12px;display:flex;align-items:center;gap:8px}
+.pub-preview-label::after{content:"";flex:1;height:1px;background:var(--border)}
+.consumer-card{background:white;border-radius:10px;overflow:hidden;box-shadow:0 2px 12px rgba(26,39,68,.08)}
+.cc-hero{background:var(--navy2);padding:18px 20px 0}
+.cc-eye{font-size:9.5px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--teal);margin-bottom:8px}
+.cc-name{font-family:"DM Serif Display",serif;font-size:18px;color:white;margin-bottom:2px}
+.cc-addr{font-size:11px;color:#8892A4;margin-bottom:14px}
+.cc-vband{margin:0 -20px;padding:12px 20px 13px;display:flex;align-items:center;justify-content:space-between}
+.cc-vtext{font-family:"DM Serif Display",serif;font-size:14px;color:white;line-height:1.3;max-width:300px}
+.cc-badge{text-align:center;padding:10px 14px;border-radius:8px;min-width:68px}
+.cc-score{font-size:28px;font-weight:700;color:white;line-height:1}
+.cc-slabel{font-size:8px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:rgba(255,255,255,.6);margin-top:2px}
+.cc-body{padding:14px 20px}
+.cc-flags{font-size:11.5px;color:var(--red);line-height:1.55;margin-bottom:8px}
+.cc-flags-item{display:flex;gap:7px;padding:2px 0}
+.cc-flags-item::before{content:"\25B8";flex-shrink:0;color:#EF4444}
+.cc-q{font-size:11px;color:var(--mid);border-top:1px solid var(--border);padding-top:8px;margin-top:6px}
+.cc-qlabel{font-size:9.5px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--mid);margin-bottom:5px}
+.cc-qitem{display:flex;gap:6px;padding:2px 0;line-height:1.45}
+.cc-qitem::before{content:"\2192";color:var(--teal);flex-shrink:0}
+
+/* ── SECTION LABEL ── */
+.section-label{font-size:11px;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--mid);margin-bottom:12px;display:flex;align-items:center;gap:8px}
+.section-label::after{content:"";flex:1;height:1px;background:var(--border)}
+
+/* ── CARD ── */
+.card{background:white;border:1px solid var(--border);border-radius:10px;padding:18px 20px;margin-bottom:14px}
+
+/* ── PRINT ── */
+@media print {
+  @page{margin:.5in .6in;size:letter portrait}
+  *{-webkit-print-color-adjust:exact !important;print-color-adjust:exact !important}
+  .sidebar,.topbar,.tabs,.print-btn,.pub-preview-btn{display:none !important}
+  .main{margin-left:0 !important}
+  .panel{display:block !important}
+  .content{padding:0 !important}
+  .card,.bench-card,.action-card,.stat-card,.cat-card{page-break-inside:avoid}
+  .frank-alert{page-break-inside:avoid}
+}
+
+@media(max-width:900px){
+  .sidebar{display:none}
+  .main{margin-left:0}
+  .stat-row{grid-template-columns:1fr 1fr}
+  .cat-grid{grid-template-columns:1fr 1fr}
+}
+</style>
+</head>
+<body>
+
+<!-- ══ SIDEBAR ══════════════════════════════════════════ -->
+<div class="sidebar">
+  <div class="sb-top">
+    <div class="sb-logo">frank<span>.</span></div>
+    <div class="sb-tagline">Member Portal · B2B</div>
+  </div>
+
+  <div class="sb-facility">
+    <div class="sb-badge">✪ frank. Member</div>
+    <div class="sb-fname">Asbury Park Nursing & Rehabilitation Center</div>
+    <div class="sb-faddr">2257 Fair Oaks Blvd.<br>Sacramento, CA 95825</div>
+  </div>
+
+  <div class="sb-score-block">
+    <div class="sb-score-label">Current FTI Score</div>
+    <div class="sb-score-num" style="color:#D97706">55</div>
+    <div class="sb-score-verdict" style="background:rgba(217,119,6,.15);color:#D97706">Proceed with Caution</div>
+    <div class="sb-score-trend"><span style="color:#D97706">&#8595;</span> Down 3 pts from last assessment (Oct 2024)</div>
+  </div>
+
+  <nav class="sb-nav">
+    <div class="sb-nav-label">Assessment</div>
+    <a class="sb-link active" onclick="showTab('overview')">
+      <svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>
+      Overview
+    </a>
+    <a class="sb-link" onclick="showTab('roadmap')">
+      <svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-6 9l2 2 4-4"/></svg>
+      Improvement Roadmap
+    </a>
+    <a class="sb-link" onclick="showTab('benchmarks')">
+      <svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"/></svg>
+      Benchmarks
+    </a>
+    <a class="sb-link" onclick="showTab('citations')">
+      <svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>
+      Citation Analysis
+    </a>
+    <a class="sb-link" onclick="showTab('publicview')">
+      <svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/><path stroke-linecap="round" stroke-linejoin="round" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z"/></svg>
+      Public Profile View
+    </a>
+  </nav>
+
+  <div class="sb-bottom">
+    <div class="sb-updated"><strong>Last scored</strong>April 2026 · CMS data<br>Next update: July 2026</div>
+  </div>
+</div>
+
+<!-- ══ MAIN ════════════════════════════════════════════ -->
+<div class="main">
+  <div class="topbar">
+    <div class="topbar-title" id="topbar-title">Overview — Asbury Park Nursing & Rehabilitation Center</div>
+    <div class="topbar-right">
+      <button class="print-btn" onclick="window.print()">
+        <svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M17 17h2a2 2 0 002-2v-4a2 2 0 00-2-2H5a2 2 0 00-2 2v4a2 2 0 002 2h2m2 4h6a2 2 0 002-2v-4a2 2 0 00-2-2H9a2 2 0 00-2 2v4a2 2 0 002 2zm8-12V5a2 2 0 00-2-2H9a2 2 0 00-2 2v4"/></svg>
+        Print / Save PDF
+      </button>
+      <button class="pub-preview-btn" onclick="showTab('publicview')">
+        <svg width="13" height="13" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/><path stroke-linecap="round" stroke-linejoin="round" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z"/></svg>
+        See Consumer View
+      </button>
+    </div>
+  </div>
+
+  <div class="content">
+
+    <!-- ══ TAB BAR ══ -->
+    <div class="tabs">
+      <button class="tab active" onclick="showTab('overview')">Overview</button>
+      <button class="tab" onclick="showTab('roadmap')">Improvement Roadmap</button>
+      <button class="tab" onclick="showTab('benchmarks')">Benchmarks</button>
+      <button class="tab" onclick="showTab('citations')">Citation Analysis</button>
+      <button class="tab" onclick="showTab('publicview')">Public Profile View</button>
+    </div>
+
+    <!-- ══════════════════════════════════
+         PANEL: OVERVIEW
+    ══════════════════════════════════ -->
+    <div class="panel active" id="panel-overview">
+
+      <div class="frank-alert">
+        <div class="fa-label">frank.’s assessment of where you stand</div>
+        <div class="fa-text">Your score dropped 3 points since the October 2024 assessment. The cause is specific and fixable: a cluster of four complaint investigations in 2024 — including a failure to timely report suspected abuse — has materially impacted your Inspections score. Your staffing retention metric (42.7% turnover) is also costing you points against your own sister facility Fair Oaks Healthcare, which runs at 24.8% under the same ownership. <strong>The gap between your score and a “Generally Acceptable” designation (60 points) is 5 points.</strong> That is achievable in one assessment cycle if the complaint pattern is resolved and turnover begins trending down.</div>
+      </div>
+
+      <!-- STAT CARDS -->
+      <div class="stat-row">
+        <div class="stat-card">
+          <div class="stat-label">FTI Score</div>
+          <div class="stat-val" style="color:#D97706">55</div>
+          <div class="stat-sub">out of 100</div>
+          <div class="stat-trend t-down"><span>&#8595;</span> −3 from Oct 2024</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-label">Points to next tier</div>
+          <div class="stat-val" style="color:#2563EB">5</div>
+          <div class="stat-sub">to “Generally Acceptable”</div>
+          <div class="stat-trend t-flat">Target: 60 pts</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-label">Nurse turnover</div>
+          <div class="stat-val" style="color:#D97706">42.7%</div>
+          <div class="stat-sub">CA state avg: 37.4%</div>
+          <div class="stat-trend t-down"><span>&#8595;</span> Above state average</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-label">Active complaint history</div>
+          <div class="stat-val" style="color:#B91C1C">4</div>
+          <div class="stat-sub">filings in 2024</div>
+          <div class="stat-trend t-down"><span>&#8593;</span> Up from 1 in 2023</div>
+        </div>
+      </div>
+
+      <!-- SCORE CATEGORIES -->
+      <div class="section-label">Score by category</div>
+      <div class="cat-grid">
+        <div class="cat-card">
+          <div class="cat-label">Staffing</div>
+          <div class="cat-bar"><div class="cat-fill" style="width:56%;background:#D97706"></div></div>
+          <div class="cat-nums">
+            <span class="cat-score" style="color:#D97706">14</span>
+            <span class="cat-max">/ 25</span>
+            <span class="cat-gap">-11</span>
+          </div>
+        </div>
+        <div class="cat-card">
+          <div class="cat-label">Inspections</div>
+          <div class="cat-bar"><div class="cat-fill" style="width:53%;background:#D97706"></div></div>
+          <div class="cat-nums">
+            <span class="cat-score" style="color:#D97706">16</span>
+            <span class="cat-max">/ 30</span>
+            <span class="cat-gap">-14</span>
+          </div>
+        </div>
+        <div class="cat-card">
+          <div class="cat-label">Quality</div>
+          <div class="cat-bar"><div class="cat-fill" style="width:60%;background:#2563EB"></div></div>
+          <div class="cat-nums">
+            <span class="cat-score" style="color:#2563EB">12</span>
+            <span class="cat-max">/ 20</span>
+            <span class="cat-gap">-8</span>
+          </div>
+        </div>
+        <div class="cat-card">
+          <div class="cat-label">Ownership</div>
+          <div class="cat-bar"><div class="cat-fill" style="width:47%;background:#D97706"></div></div>
+          <div class="cat-nums">
+            <span class="cat-score" style="color:#D97706">7</span>
+            <span class="cat-max">/ 15</span>
+            <span class="cat-gap">-8</span>
+          </div>
+        </div>
+        <div class="cat-card">
+          <div class="cat-label">frank.’s Take</div>
+          <div class="cat-bar"><div class="cat-fill" style="width:60%;background:#2563EB"></div></div>
+          <div class="cat-nums">
+            <span class="cat-score" style="color:#2563EB">6</span>
+            <span class="cat-max">/ 10</span>
+            <span class="cat-gap">-4</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- WHAT CONSUMERS SEE -->
+      <div class="section-label">What families are bringing to your front door</div>
+      <div class="card">
+        <div style="font-size:12.5px;color:var(--mid);line-height:1.65;margin-bottom:14px">These are the specific questions families arrive with after reading your frank. profile. Your team should be prepared to answer all of them directly and without deflection. Hesitation or redirection on any of these signals to a family that the concern is real.</div>
+        <div style="display:flex;flex-direction:column;gap:8px">
+          <div style="display:flex;gap:10px;align-items:flex-start;padding:9px 12px;background:var(--sand);border-radius:7px;font-size:13px;color:var(--navy)">
+            <span style="color:var(--teal);font-weight:700;flex-shrink:0">→</span>
+            <div><span style="font-weight:600">The 2024 abuse reporting complaint</span> — Families are asking: “A 2024 complaint involved failure to report suspected abuse. What specifically happened and what changed after?”</div>
+          </div>
+          <div style="display:flex;gap:10px;align-items:flex-start;padding:9px 12px;background:var(--sand);border-radius:7px;font-size:13px;color:var(--navy)">
+            <span style="color:var(--teal);font-weight:700;flex-shrink:0">→</span>
+            <div><span style="font-weight:600">The chain ownership comparison</span> — “Cypress Healthcare also owns Fair Oaks Healthcare with 24.8% turnover. Why is this facility at 42.7%?”</div>
+          </div>
+          <div style="display:flex;gap:10px;align-items:flex-start;padding:9px 12px;background:var(--sand);border-radius:7px;font-size:13px;color:var(--navy)">
+            <span style="color:var(--teal);font-weight:700;flex-shrink:0">→</span>
+            <div><span style="font-weight:600">Complaint frequency</span> — “You had four complaint investigations in 2024. Is this typical, and what changed year over year?”</div>
+          </div>
+          <div style="display:flex;gap:10px;align-items:flex-start;padding:9px 12px;background:var(--sand);border-radius:7px;font-size:13px;color:var(--navy)">
+            <span style="color:var(--teal);font-weight:700;flex-shrink:0">→</span>
+            <div><span style="font-weight:600">Accountability</span> — “Who is the direct point of contact for family concerns here vs Cypress corporate?”</div>
+          </div>
+        </div>
+      </div>
+
+    </div><!-- /overview -->
+
+    <!-- ══════════════════════════════════
+         PANEL: IMPROVEMENT ROADMAP
+    ══════════════════════════════════ -->
+    <div class="panel" id="panel-roadmap">
+
+      <div class="frank-alert">
+        <div class="fa-label">frank.’s roadmap assessment</div>
+        <div class="fa-text">You are 5 points from “Generally Acceptable” and 20 points from “Recommended.” Neither is out of reach. The roadmap below is sequenced by point impact and operational feasibility. <strong>Items 1 and 2 alone will move you 6–8 points</strong> — enough to cross the next tier threshold — and neither requires capital investment. They require management discipline and documentation.</div>
+      </div>
+
+      <!-- QUICK WINS -->
+      <div class="roadmap-section">
+        <div class="roadmap-header">
+          <div class="roadmap-label">
+            <span class="priority-badge pb-quick">⚡ Quick Wins</span>
+            <span class="impact-label">Achievable within <strong>0–6 months</strong> · High point impact</span>
+          </div>
+        </div>
+
+        <div class="action-card">
+          <div class="ac-head">
+            <div class="ac-title">Resolve and document the 2024 abuse reporting complaint (F0609)</div>
+            <div class="ac-points"><div class="ac-pts-num">+4</div><div class="ac-pts-label">est. pts</div></div>
+          </div>
+          <div class="ac-body">The failure to timely report suspected abuse is the single most damaging item on your record. Not because of the severity level (it was a D) — but because families reading your profile assign enormous weight to any abuse-related citation. It is also lowering your Inspections and frank.’s Take scores simultaneously. A formal corrective action plan filed with CMS and documented internally will begin shifting both scores at the next assessment.</div>
+          <div class="ac-steps">
+            <div class="ac-step">File a Plan of Correction with CMS if not already complete. Obtain written confirmation of acceptance.</div>
+            <div class="ac-step">Update your internal abuse reporting protocol with specific timelines (e.g. report within 2 hours, not 24).</div>
+            <div class="ac-step">Conduct documented staff training on the updated protocol — sign-off sheets retained in personnel files.</div>
+            <div class="ac-step">Document a 90-day follow-up review showing zero subsequent reporting failures.</div>
+          </div>
+          <div class="ac-meta" style="margin-top:10px">
+            <span class="ac-tag at-time">⏱ 0–3 months</span>
+            <span class="ac-tag at-cat">Inspections category</span>
+            <span class="ac-tag at-reg">CMS F0609</span>
+            <span class="ac-tag at-cms">CMS score impact: direct</span>
+          </div>
+        </div>
+
+        <div class="action-card">
+          <div class="ac-head">
+            <div class="ac-title">Reduce complaint investigation frequency below 2 per year</div>
+            <div class="ac-points"><div class="ac-pts-num">+3</div><div class="ac-pts-label">est. pts</div></div>
+          </div>
+          <div class="ac-body">Four complaint investigations in 2024 — up from one in 2023 — is a pattern flag. frank.’s scoring weights complaint frequency as an indicator of management responsiveness, not just compliance. The goal is not zero complaints (residents have rights and should use them) — it is demonstrating that internal grievance resolution is catching issues before they escalate to CMS.</div>
+          <div class="ac-steps">
+            <div class="ac-step">Audit all four 2024 complaints: were any internally flagged before reaching CMS? If not, why not?</div>
+            <div class="ac-step">Implement a weekly resident/family check-in protocol where concerns are logged and actioned within 48 hours.</div>
+            <div class="ac-step">Establish a Resident Council meeting cadence — documented minutes showing action items resolved.</div>
+            <div class="ac-step">Track complaint-to-resolution time as a KPI for the Director of Nursing monthly report.</div>
+          </div>
+          <div class="ac-meta" style="margin-top:10px">
+            <span class="ac-tag at-time">⏱ 1–6 months</span>
+            <span class="ac-tag at-cat">Inspections + frank.’s Take</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- MEDIUM TERM -->
+      <div class="roadmap-section">
+        <div class="roadmap-header">
+          <div class="roadmap-label">
+            <span class="priority-badge pb-medium">▲ Medium Term</span>
+            <span class="impact-label">Achievable within <strong>6–18 months</strong> · Highest total point potential</span>
+          </div>
+        </div>
+
+        <div class="action-card">
+          <div class="ac-head">
+            <div class="ac-title">Close the nurse turnover gap vs. Fair Oaks Healthcare (42.7% → target 35%)</div>
+            <div class="ac-points"><div class="ac-pts-num">+5</div><div class="ac-pts-label">est. pts</div></div>
+          </div>
+          <div class="ac-body">Your sister facility under the same ownership group runs at 24.8% turnover. You are at 42.7%. That 18-point gap is not explainable by geography or market — both facilities are in the Sacramento metro. It reflects a management culture and retention practice difference. Frank. weighs this gap directly: when the same ownership group demonstrates dramatically different retention results across facilities, the higher-turnover location is penalized for not adopting what demonstrably works. A target of 35% (still above Fair Oaks but a meaningful improvement) would add approximately 5 points to your Staffing score.</div>
+          <div class="ac-steps">
+            <div class="ac-step">Interview Fair Oaks Healthcare’s Director of Nursing. Document specifically what retention practices differ.</div>
+            <div class="ac-step">Conduct exit interviews for all CNA/LPN departures over the past 6 months. Identify the top 3 stated reasons.</div>
+            <div class="ac-step">Implement a 90-day onboarding buddy system — the highest-turnover period is within the first 90 days.</div>
+            <div class="ac-step">Benchmark compensation against local market. If you are below market, a $1–$2/hour adjustment often costs less than constant recruitment.</div>
+          </div>
+          <div class="ac-meta" style="margin-top:10px">
+            <span class="ac-tag at-time">⏱ 6–12 months</span>
+            <span class="ac-tag at-cat">Staffing category</span>
+            <span class="ac-tag at-cms">CMS staffing star impact</span>
+          </div>
+        </div>
+
+        <div class="action-card">
+          <div class="ac-head">
+            <div class="ac-title">Increase nurse hours from 4.28 to 4.5+ (California state average)</div>
+            <div class="ac-points"><div class="ac-pts-num">+3</div><div class="ac-pts-label">est. pts</div></div>
+          </div>
+          <div class="ac-body">You are currently 5% below the California state average for nurse hours per resident per day. Crossing the state average threshold moves you from the “below average” bracket to “at average” in frank.’s Staffing scoring, adding approximately 3 points. At your current census (132 residents), closing this gap requires approximately 28.6 additional nurse hours per day — roughly 2 additional FTE nursing staff across shifts.</div>
+          <div class="ac-steps">
+            <div class="ac-step">Calculate your current staffing hours by shift using the CMS staffing data submission records.</div>
+            <div class="ac-step">Identify the shift with the largest gap vs. target (typically overnight or weekend).</div>
+            <div class="ac-step">Evaluate whether per-diem or agency staff can bridge the gap while permanent hiring proceeds.</div>
+            <div class="ac-step">Submit accurate staffing data to CMS Payroll-Based Journal (PBJ) system monthly.</div>
+          </div>
+          <div class="ac-meta" style="margin-top:10px">
+            <span class="ac-tag at-time">⏱ 3–12 months</span>
+            <span class="ac-tag at-cat">Staffing category</span>
+            <span class="ac-tag at-cms">CMS staffing star impact: direct</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- LONG TERM -->
+      <div class="roadmap-section">
+        <div class="roadmap-header">
+          <div class="roadmap-label">
+            <span class="priority-badge pb-longterm">● Long Term</span>
+            <span class="impact-label">12–24 months · Highest total score potential · Credentialing pathway</span>
+          </div>
+        </div>
+
+        <div class="action-card">
+          <div class="ac-head">
+            <div class="ac-title">Achieve frank. Credentialing designation</div>
+            <div class="ac-points"><div class="ac-pts-num">+15</div><div class="ac-pts-label">est. pts</div></div>
+          </div>
+          <div class="ac-body">frank. Credentialing is the highest designation a facility can earn. Credentialed facilities receive a gold banner and badge on their public profile, are ranked above non-credentialed facilities in search results, and are specifically recommended to families by name. To qualify, a facility must meet minimum thresholds across all five scoring categories — no single category below 60% of its maximum. At your current scores, Inspections (53%) and Staffing (56%) are the two categories below threshold. The roadmap items above directly address both. A credentialed score of 75+ is achievable within 18–24 months if the roadmap is executed consistently.</div>
+          <div class="ac-steps">
+            <div class="ac-step">Complete all Quick Win roadmap items (estimated 6–8 pts).</div>
+            <div class="ac-step">Reduce turnover to below 36% and increase nurse hours to 4.5+ (estimated 8 pts).</div>
+            <div class="ac-step">Request a frank. pre-credentialing assessment at the 12-month mark.</div>
+            <div class="ac-step">Complete the frank. Transparency Addendum — a voluntary disclosure document that adds 2 pts to Ownership score.</div>
+          </div>
+          <div class="ac-meta" style="margin-top:10px">
+            <span class="ac-tag at-time">⏱ 18–24 months</span>
+            <span class="ac-tag" style="background:rgba(201,168,76,.15);color:var(--gold);border:1px solid rgba(201,168,76,.3)">✪ frank. Credentialing</span>
+          </div>
+        </div>
+      </div>
+
+    </div><!-- /roadmap -->
+
+    <!-- ══════════════════════════════════
+         PANEL: BENCHMARKS
+    ══════════════════════════════════ -->
+    <div class="panel" id="panel-benchmarks">
+
+      <div class="frank-alert">
+        <div class="fa-label">frank.’s benchmark context</div>
+        <div class="fa-text">You rank in the <strong>lower middle tier</strong> of Sacramento County facilities and in the <strong>bottom third</strong> of Cypress Healthcare Group’s California portfolio. The most telling comparison is not against state averages — it is against Fair Oaks Healthcare, which operates under identical ownership and achieves a dramatically better result. That gap is the most actionable benchmark you have.</div>
+      </div>
+
+      <div class="bench-card">
+        <div class="bench-title">Overall FTI Score</div>
+        <div class="bench-row"><div class="bench-name">This facility <span class="bench-badge bb-you">You</span></div><div class="bench-bar-wrap"><div class="bench-bar"><div class="bench-fill" style="width:55%;background:#D97706"></div></div><div class="bench-val" style="color:#D97706">55</div></div></div>
+        <div class="bench-row"><div class="bench-name">Fair Oaks Healthcare (same owner)</div><div class="bench-bar-wrap"><div class="bench-bar"><div class="bench-fill" style="width:65%;background:#2563EB"></div></div><div class="bench-val" style="color:#2563EB">65</div></div></div>
+        <div class="bench-row"><div class="bench-name">Sacramento County avg <span class="bench-badge bb-avg">Avg</span></div><div class="bench-bar-wrap"><div class="bench-bar"><div class="bench-fill" style="width:58%;background:#9CA3AF"></div></div><div class="bench-val" style="color:#6B7280">58</div></div></div>
+        <div class="bench-row"><div class="bench-name">California state avg</div><div class="bench-bar-wrap"><div class="bench-bar"><div class="bench-fill" style="width:57%;background:#9CA3AF"></div></div><div class="bench-val" style="color:#6B7280">57</div></div></div>
+        <div class="bench-row"><div class="bench-name">Top quartile CA <span class="bench-badge bb-top">Top 25%</span></div><div class="bench-bar-wrap"><div class="bench-bar"><div class="bench-fill" style="width:75%;background:#2563EB"></div></div><div class="bench-val" style="color:#2563EB">75</div></div></div>
+        <div class="bench-row"><div class="bench-name">frank. Credentialed avg</div><div class="bench-bar-wrap"><div class="bench-bar"><div class="bench-fill" style="width:85%;background:#1D9E75"></div></div><div class="bench-val" style="color:#1D9E75">85</div></div></div>
+      </div>
+
+      <div class="bench-card">
+        <div class="bench-title">Nurse Hours per Resident per Day</div>
+        <div class="bench-row"><div class="bench-name">This facility <span class="bench-badge bb-you">You</span></div><div class="bench-bar-wrap"><div class="bench-bar"><div class="bench-fill" style="width:71%;background:#D97706"></div></div><div class="bench-val" style="color:#D97706">4.28</div></div></div>
+        <div class="bench-row"><div class="bench-name">Fair Oaks Healthcare (same owner)</div><div class="bench-bar-wrap"><div class="bench-bar"><div class="bench-fill" style="width:72%;background:#2563EB"></div></div><div class="bench-val" style="color:#2563EB">4.35</div></div></div>
+        <div class="bench-row"><div class="bench-name">California state avg <span class="bench-badge bb-avg">Avg</span></div><div class="bench-bar-wrap"><div class="bench-bar"><div class="bench-fill" style="width:75%;background:#9CA3AF"></div></div><div class="bench-val" style="color:#6B7280">4.50</div></div></div>
+        <div class="bench-row"><div class="bench-name">Mountain Manor (nearby, independent)</div><div class="bench-bar-wrap"><div class="bench-bar"><div class="bench-fill" style="width:86%;background:#1D9E75"></div></div><div class="bench-val" style="color:#1D9E75">5.15</div></div></div>
+      </div>
+
+      <div class="bench-card">
+        <div class="bench-title">Staff Turnover Rate (lower is better)</div>
+        <div class="bench-row"><div class="bench-name">This facility <span class="bench-badge bb-you">You</span></div><div class="bench-bar-wrap"><div class="bench-bar"><div class="bench-fill" style="width:61%;background:#D97706"></div></div><div class="bench-val" style="color:#D97706">42.7%</div></div></div>
+        <div class="bench-row"><div class="bench-name">California state avg <span class="bench-badge bb-avg">Avg</span></div><div class="bench-bar-wrap"><div class="bench-bar"><div class="bench-fill" style="width:53%;background:#9CA3AF"></div></div><div class="bench-val" style="color:#6B7280">37.4%</div></div></div>
+        <div class="bench-row"><div class="bench-name">Fair Oaks Healthcare (same owner)</div><div class="bench-bar-wrap"><div class="bench-bar"><div class="bench-fill" style="width:35%;background:#1D9E75"></div></div><div class="bench-val" style="color:#1D9E75">24.8%</div></div></div>
+        <div class="bench-row"><div class="bench-name">frank. Credentialed avg</div><div class="bench-bar-wrap"><div class="bench-bar"><div class="bench-fill" style="width:32%;background:#2563EB"></div></div><div class="bench-val" style="color:#2563EB">22.4%</div></div></div>
+      </div>
+
+      <div class="bench-card">
+        <div class="bench-title">Total Inspection Deficiencies</div>
+        <div class="bench-row"><div class="bench-name">This facility <span class="bench-badge bb-you">You</span></div><div class="bench-bar-wrap"><div class="bench-bar"><div class="bench-fill" style="width:47%;background:#D97706"></div></div><div class="bench-val" style="color:#D97706">47</div></div></div>
+        <div class="bench-row"><div class="bench-name">Sacramento County avg <span class="bench-badge bb-avg">Avg</span></div><div class="bench-bar-wrap"><div class="bench-bar"><div class="bench-fill" style="width:52%;background:#9CA3AF"></div></div><div class="bench-val" style="color:#6B7280">52</div></div></div>
+        <div class="bench-row"><div class="bench-name">College Oak (same owner)</div><div class="bench-bar-wrap"><div class="bench-bar"><div class="bench-fill" style="width:24%;background:#1D9E75"></div></div><div class="bench-val" style="color:#1D9E75">24</div></div></div>
+        <div class="bench-row"><div class="bench-name">frank. Credentialed avg</div><div class="bench-bar-wrap"><div class="bench-bar"><div class="bench-fill" style="width:10%;background:#1D9E75"></div></div><div class="bench-val" style="color:#1D9E75">10</div></div></div>
+      </div>
+
+    </div><!-- /benchmarks -->
+
+    <!-- ══════════════════════════════════
+         PANEL: CITATION ANALYSIS
+    ══════════════════════════════════ -->
+    <div class="panel" id="panel-citations">
+
+      <div class="frank-alert">
+        <div class="fa-label">frank.’s citation assessment</div>
+        <div class="fa-text">You have 47 total deficiencies on record and 3 infection-related citations. None reached immediate jeopardy. <strong>The pattern, not the severity, is the problem.</strong> Four complaint investigations in a single calendar year signals to frank.’s scoring engine — and to families reading your profile — that internal resolution systems are not catching issues before they escalate externally. The F0609 abuse reporting failure is the citation with the highest consumer impact regardless of its D-level regulatory severity.</div>
+      </div>
+
+      <div class="card">
+        <div class="section-label">High-impact citations — 2024</div>
+        <table class="citation-table">
+          <thead><tr><th>Tag</th><th>Category</th><th>Severity</th><th>Consumer Impact</th><th>FTI Point Cost</th><th>Status</th></tr></thead>
+          <tbody>
+            <tr>
+              <td><code style="font-family:'IBM Plex Mono',monospace;font-size:12px;background:var(--sand);padding:2px 5px;border-radius:3px">F0609</code></td>
+              <td style="font-size:12px">Failure to timely report suspected abuse</td>
+              <td><span class="sev-badge sev-d">D</span></td>
+              <td><span style="font-size:12px;color:var(--red);font-weight:600">Very High</span><br><span style="font-size:11px;color:var(--mid)">Abuse keyword triggers elevated family concern regardless of severity level</span></td>
+              <td style="font-weight:700;color:var(--red);font-size:14px">−3.5</td>
+              <td><span style="font-size:11px;background:#FEF2F2;color:var(--red);padding:3px 7px;border-radius:3px;font-weight:600">Needs POC</span></td>
+            </tr>
+            <tr>
+              <td><code style="font-family:'IBM Plex Mono',monospace;font-size:12px;background:var(--sand);padding:2px 5px;border-radius:3px">F0921</code></td>
+              <td style="font-size:12px">Environmental safety deficiency</td>
+              <td><span class="sev-badge sev-e">E</span></td>
+              <td><span style="font-size:12px;color:var(--amber);font-weight:600">Moderate</span><br><span style="font-size:11px;color:var(--mid)">Some people affected — signals maintenance standards to families</span></td>
+              <td style="font-weight:700;color:var(--amber);font-size:14px">−1.5</td>
+              <td><span style="font-size:11px;background:#F0FDF4;color:var(--green);padding:3px 7px;border-radius:3px;font-weight:600">Resolved</span></td>
+            </tr>
+            <tr>
+              <td><code style="font-family:'IBM Plex Mono',monospace;font-size:12px;background:var(--sand);padding:2px 5px;border-radius:3px">F0604</code></td>
+              <td style="font-size:12px">Physical restraints improperly used</td>
+              <td><span class="sev-badge sev-d">D</span></td>
+              <td><span style="font-size:12px;color:var(--amber);font-weight:600">High</span><br><span style="font-size:11px;color:var(--mid)">Resident rights violation — families specifically look for restraint citations</span></td>
+              <td style="font-weight:700;color:var(--amber);font-size:14px">−1.5</td>
+              <td><span style="font-size:11px;background:#FEF2F2;color:var(--red);padding:3px 7px;border-radius:3px;font-weight:600">Review needed</span></td>
+            </tr>
+            <tr>
+              <td><code style="font-family:'IBM Plex Mono',monospace;font-size:12px;background:var(--sand);padding:2px 5px;border-radius:3px">F0558</code></td>
+              <td style="font-size:12px">Failure to accommodate resident needs/preferences</td>
+              <td><span class="sev-badge sev-d">D</span></td>
+              <td><span style="font-size:12px;color:var(--mid);font-weight:600">Lower</span><br><span style="font-size:11px;color:var(--mid)">Few people affected — process deficiency, lower family impact</span></td>
+              <td style="font-weight:700;color:var(--mid);font-size:14px">−0.5</td>
+              <td><span style="font-size:11px;background:#F0FDF4;color:var(--green);padding:3px 7px;border-radius:3px;font-weight:600">Resolved</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="card">
+        <div class="section-label">How severity levels map to consumer concern</div>
+        <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:10px">
+          <div style="padding:12px;background:var(--sand);border-radius:8px;text-align:center">
+            <div style="font-size:11px;font-weight:700;color:var(--mid);margin-bottom:6px">SEVERITY D</div>
+            <div style="font-size:12px;color:var(--navy);line-height:1.5">No actual harm, potential for more than minimal harm. Few people affected. <strong>Standard citation.</strong></div>
+          </div>
+          <div style="padding:12px;background:#FFF7ED;border-radius:8px;text-align:center;border:1px solid #FDE68A">
+            <div style="font-size:11px;font-weight:700;color:var(--amber);margin-bottom:6px">SEVERITY E</div>
+            <div style="font-size:12px;color:var(--navy);line-height:1.5">No actual harm, potential for more than minimal harm. <strong>Some people affected.</strong> Pattern concern.</div>
+          </div>
+          <div style="padding:12px;background:#FEF2F2;border-radius:8px;text-align:center;border:1px solid var(--red3)">
+            <div style="font-size:11px;font-weight:700;color:var(--red);margin-bottom:6px">SEVERITY F</div>
+            <div style="font-size:12px;color:var(--navy);line-height:1.5">No actual harm, potential for more than minimal harm. <strong>Many or all residents affected.</strong> Widespread.</div>
+          </div>
+          <div style="padding:12px;background:#450A0A;border-radius:8px;text-align:center">
+            <div style="font-size:11px;font-weight:700;color:#FCA5A5;margin-bottom:6px">SEVERITY J/K/L</div>
+            <div style="font-size:12px;color:#FCA5A5;line-height:1.5"><strong>Immediate jeopardy.</strong> Resident at risk of serious harm, impairment, or death. Highest FTI impact.</div>
+          </div>
+        </div>
+      </div>
+
+    </div><!-- /citations -->
+
+    <!-- ══════════════════════════════════
+         PANEL: PUBLIC PROFILE VIEW
+    ══════════════════════════════════ -->
+    <div class="panel" id="panel-publicview">
+
+      <div class="frank-alert">
+        <div class="fa-label">This is exactly what families see when they search for your facility</div>
+        <div class="fa-text">This is a live render of your current public frank. profile. Every family who searches for nursing homes in Sacramento will see this. The red flags listed below are the specific concerns families arrive at your door having already read. The tour questions are exactly what informed families are asking your admissions team right now. <strong>There is no version of this report that a family does not read before making a decision.</strong></div>
+      </div>
+
+      <div class="pub-preview-wrap">
+        <div class="pub-preview-label">Consumer profile — what families see at whatsfrank.com</div>
+        <div class="consumer-card">
+          <div class="cc-hero">
+            <div class="cc-eye">frank. Trust Index Report · Sacramento County</div>
+            <div class="cc-name">Asbury Park Nursing & Rehabilitation Center</div>
+            <div class="cc-addr">2257 Fair Oaks Blvd., Sacramento, CA 95825 · For-profit · Cypress Healthcare Group</div>
+            <div class="cc-vband" style="background:rgba(217,119,6,.15);border-top:1px solid rgba(217,119,6,.3)">
+              <div class="cc-vtext">A busy, well-occupied facility. A 2024 complaint cluster — including a failure to report suspected abuse — warrants direct questions before you commit.</div>
+              <div class="cc-badge" style="background:#D97706"><div class="cc-score">55</div><div class="cc-slabel">FTI Score</div></div>
+            </div>
+          </div>
+          <div class="cc-body">
+            <div class="cc-flags">
+              <div style="font-size:10px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#991B1B;margin-bottom:6px">⚠ What frank. flagged</div>
+              <div class="cc-flags-item">Failure to timely report suspected abuse (F0609) in 2024 — a compliance failure touching resident safety directly</div>
+              <div class="cc-flags-item">Multiple complaint investigations in 2024 — four separate filings in one calendar year</div>
+              <div class="cc-flags-item">Staff turnover 42.7% — above California state average of 37.4%</div>
+              <div class="cc-flags-item">Same ownership as College Oak, which received an immediate jeopardy citation in November 2025</div>
+            </div>
+            <div class="cc-q">
+              <div class="cc-qlabel">Questions families bring to your tour</div>
+              <div class="cc-qitem">A 2024 complaint involved failure to report suspected abuse — what specifically happened and what changed?</div>
+              <div class="cc-qitem">Cypress Healthcare also owns Fair Oaks Healthcare at 24.8% turnover — why is this facility at 42.7%?</div>
+              <div class="cc-qitem">You had four complaint investigations in 2024 — is this typical year over year?</div>
+              <div class="cc-qitem">Who is the direct point of contact for family concerns here vs Cypress corporate?</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card" style="margin-top:16px">
+        <div class="section-label">What a Credentialed profile looks like</div>
+        <div style="font-size:12.5px;color:var(--mid);line-height:1.6;margin-bottom:14px">This is what families see for a frank. Credentialed facility. The gold banner, the absence of a red flags section, and the frank. credential badge change the family’s first impression fundamentally. Credentialed facilities receive priority placement in search results and a direct recommendation from frank. in the comparison tool.</div>
+        <div style="background:linear-gradient(135deg,var(--gold) 0%,#E8C56A 50%,var(--gold) 100%);border-radius:8px;padding:12px 16px;display:flex;align-items:center;gap:12px;margin-bottom:10px">
+          <div style="width:44px;height:44px;background:var(--navy2);border-radius:50%;display:flex;align-items:center;justify-content:center;flex-shrink:0;border:2px solid rgba(255,255,255,.3)">
+            <span style="font-family:'DM Serif Display',serif;font-size:16px;color:var(--gold)">f.</span>
+          </div>
+          <div>
+            <div style="font-size:13px;font-weight:600;color:var(--navy2)">✪ frank. Credentialed Facility — 2026</div>
+            <div style="font-size:11.5px;color:rgba(26,39,68,.7)">This facility has met all frank. standards for staffing, inspection record, quality, transparency, and resident rights. Reviewed annually.</div>
+          </div>
+        </div>
+        <div style="font-size:12.5px;color:var(--mid);padding:10px 14px;background:var(--sand);border-radius:7px;border-left:3px solid var(--teal)">To earn this designation: complete the improvement roadmap, achieve a score of 75+, pass all category minimums, and request a frank. credentialing review. See the Roadmap tab for your specific path.</div>
+      </div>
+
+    </div><!-- /publicview -->
+
+  </div><!-- /content -->
+</div><!-- /main -->
+
+<script>
+var TABS = ["overview","roadmap","benchmarks","citations","publicview"];
+var TITLES = {
+  overview:"Overview — Asbury Park Nursing & Rehabilitation Center",
+  roadmap:"Improvement Roadmap — Asbury Park Nursing & Rehabilitation Center",
+  benchmarks:"Benchmarks — Sacramento Area Comparison",
+  citations:"Citation Analysis — 2024 Deficiency Record",
+  publicview:"Public Profile View — What Families See"
+};
+
+function showTab(t){
+  TABS.forEach(function(id){
+    document.getElementById("panel-"+id).classList.remove("active");
+    document.querySelectorAll(".tab").forEach(function(btn,i){
+      if(TABS[i]===id) btn.classList.remove("active");
+    });
+    document.querySelectorAll(".sb-link").forEach(function(link,i){
+      if(TABS[i]===id) link.classList.remove("active");
+    });
+  });
+  document.getElementById("panel-"+t).classList.add("active");
+  document.querySelectorAll(".tab")[TABS.indexOf(t)].classList.add("active");
+  document.querySelectorAll(".sb-link")[TABS.indexOf(t)].classList.add("active");
+  document.getElementById("topbar-title").textContent = TITLES[t];
+}
+</script>
+</body>
+</html>

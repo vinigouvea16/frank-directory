@@ -1,0 +1,945 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>frank. — The Frank Trust Index: Two Scores. One System.</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,900;1,400;1,700&family=Source+Sans+3:ital,wght@0,300;0,400;0,600;0,700;1,300;1,400&display=swap');
+
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+
+:root{
+  --navy:#1A2744; --navy-d:#0F1829; --navy-l:#253660;
+  --gold:#B8860B; --gold-l:#D4A820; --gold-x:#F0C840;
+  --teal:#0D7377; --green:#276749; --red:#B33020; --amber:#C07010;
+  --silver:#888; --white:#fff; --off:#F8F7F3; --card:#F2F1ED;
+  --mid:#505050; --light:#888; --rule:#DCDBD6;
+  --ff-serif:'Playfair Display',Georgia,serif;
+  --ff-sans:'Source Sans 3',system-ui,sans-serif;
+}
+
+html{scroll-behavior:smooth}
+body{font-family:var(--ff-sans);background:var(--off);color:var(--navy);line-height:1.6}
+
+/* ─── UTILITIES ─────────────────────────────── */
+.container{max-width:1100px;margin:0 auto;padding:0 32px}
+.label{font-size:9.5px;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:var(--gold);margin-bottom:10px}
+.rule-gold{height:2px;background:var(--gold);border:none;margin:32px 0}
+.rule-light{height:1px;background:var(--rule);border:none;margin:24px 0}
+.italic{font-style:italic}
+.serif{font-family:var(--ff-serif)}
+
+/* ─── HERO ──────────────────────────────────── */
+.hero{
+  background:var(--navy);
+  padding:80px 0 72px;
+  position:relative;
+  overflow:hidden;
+}
+.hero::before{
+  content:'';position:absolute;top:-60px;right:-80px;
+  width:420px;height:420px;border-radius:50%;
+  border:1px solid rgba(184,134,11,.15);
+}
+.hero::after{
+  content:'';position:absolute;bottom:-80px;right:60px;
+  width:260px;height:260px;border-radius:50%;
+  border:1px solid rgba(184,134,11,.10);
+}
+.hero-inner{position:relative;z-index:1}
+.hero-label{font-size:10px;font-weight:700;letter-spacing:3.5px;text-transform:uppercase;color:var(--gold);margin-bottom:16px}
+.hero-title{font-family:var(--ff-serif);font-size:clamp(38px,6vw,68px);font-weight:900;color:var(--white);line-height:1.05;letter-spacing:-1.5px;margin-bottom:20px}
+.hero-title span{color:var(--gold-x)}
+.hero-sub{font-size:16px;color:rgba(255,255,255,.65);max-width:600px;line-height:1.6;margin-bottom:36px}
+.hero-meta{display:flex;gap:32px;align-items:center}
+.hero-tag{font-size:10.5px;font-weight:600;color:rgba(255,255,255,.4);letter-spacing:1.5px;text-transform:uppercase}
+
+/* ─── OVERVIEW STRIP ─────────────────────────── */
+.overview{padding:56px 0;background:var(--white);border-bottom:2px solid var(--rule)}
+.overview-grid{display:grid;grid-template-columns:1fr auto 1fr;gap:0;align-items:stretch}
+.ov-card{padding:36px 40px}
+.ov-card.baseline{background:var(--card);border-right:1px solid var(--rule)}
+.ov-card.credentialed{background:var(--navy)}
+.ov-divider{display:flex;align-items:center;justify-content:center;padding:0 24px;background:var(--white);border-left:1px solid var(--rule);border-right:1px solid var(--rule)}
+.ov-arrow{font-family:var(--ff-serif);font-size:32px;color:var(--light);writing-mode:horizontal-tb}
+.ov-label{font-size:9px;font-weight:700;letter-spacing:3px;text-transform:uppercase;margin-bottom:8px}
+.ov-card.baseline .ov-label{color:var(--light)}
+.ov-card.credentialed .ov-label{color:var(--gold-x)}
+.ov-heading{font-family:var(--ff-serif);font-size:26px;font-weight:700;line-height:1.15;margin-bottom:16px}
+.ov-card.baseline .ov-heading{color:var(--navy)}
+.ov-card.credentialed .ov-heading{color:var(--white)}
+.ov-item{display:flex;gap:10px;margin-bottom:10px;font-size:13px}
+.ov-card.baseline .ov-item{color:var(--mid)}
+.ov-card.credentialed .ov-item{color:rgba(255,255,255,.75)}
+.ov-dash{color:var(--gold);font-weight:700;flex-shrink:0}
+.ov-tag{display:inline-block;margin-top:16px;font-size:10px;font-weight:600;padding:4px 12px;border-radius:2px}
+.ov-tag.unverified{background:rgba(192,112,16,.12);color:var(--amber);border:1px solid rgba(192,112,16,.25)}
+.ov-tag.verified{background:rgba(39,103,73,.12);color:var(--green);border:1px solid rgba(39,103,73,.28)}
+
+/* ─── SECTION WRAPPERS ───────────────────────── */
+.section{padding:64px 0}
+.section.alt{background:var(--white)}
+.section.dark{background:var(--navy);color:var(--white)}
+
+.section-hdr{margin-bottom:40px}
+.part-label{font-size:9px;font-weight:700;letter-spacing:4px;text-transform:uppercase;color:var(--gold);margin-bottom:8px}
+.section-title{font-family:var(--ff-serif);font-size:clamp(26px,4vw,38px);font-weight:700;color:var(--navy);line-height:1.15;margin-bottom:12px}
+.section.dark .section-title{color:var(--white)}
+.section-intro{font-size:15px;color:var(--mid);max-width:720px;line-height:1.65}
+.section.dark .section-intro{color:rgba(255,255,255,.65)}
+
+/* ─── CALLOUT ─────────────────────────────────── */
+.callout{display:flex;gap:0;border-radius:3px;margin:28px 0;overflow:hidden}
+.callout-bar{width:5px;background:var(--navy);flex-shrink:0}
+.callout-bar.gold{background:var(--gold)}
+.callout-bar.teal{background:var(--teal)}
+.callout-bar.red{background:var(--red)}
+.callout-body{background:var(--card);padding:18px 22px;font-size:13.5px;color:var(--mid);font-style:italic;line-height:1.6;flex:1}
+.callout.dark .callout-body{background:rgba(255,255,255,.06);color:rgba(255,255,255,.7)}
+.callout-body strong{font-style:normal;font-weight:700;color:var(--navy)}
+.section.dark .callout-body strong{color:var(--white)}
+
+/* ─── FACTOR CARD ─────────────────────────────── */
+.factor-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin:28px 0}
+.factor-card{background:var(--white);border-radius:3px;overflow:hidden;box-shadow:0 1px 8px rgba(0,0,0,.07)}
+.factor-card-hdr{display:flex;align-items:center;gap:14px;padding:16px 20px;border-bottom:1px solid var(--rule)}
+.f-pct{font-family:var(--ff-serif);font-size:26px;font-weight:900;color:var(--gold);line-height:1;flex-shrink:0}
+.f-name{font-size:13px;font-weight:700;color:var(--navy)}
+.f-sub{font-size:11px;color:var(--light);margin-top:2px}
+.factor-card-body{padding:14px 20px}
+.factor-card-body p{font-size:12.5px;color:var(--mid);line-height:1.55}
+
+/* Baseline vs credentialed factor comparison */
+.factor-compare{display:grid;grid-template-columns:1fr 1fr;margin:28px 0;border-radius:3px;overflow:hidden;box-shadow:0 1px 10px rgba(0,0,0,.08)}
+.fc-side{padding:20px 24px}
+.fc-side.base{background:var(--card);border-right:1px solid var(--rule)}
+.fc-side.cred{background:var(--navy-l)}
+.fc-side-label{font-size:9px;font-weight:700;letter-spacing:2.5px;text-transform:uppercase;margin-bottom:12px}
+.fc-side.base .fc-side-label{color:var(--light)}
+.fc-side.cred .fc-side-label{color:var(--gold-x);opacity:.8}
+.fc-item{display:flex;gap:8px;margin-bottom:9px;font-size:12px;align-items:flex-start}
+.fc-side.base .fc-item{color:var(--mid)}
+.fc-side.cred .fc-item{color:rgba(255,255,255,.75)}
+.fc-arrow{font-size:10px;flex-shrink:0;margin-top:2px}
+.fc-arrow.up{color:var(--green)}
+.fc-arrow.down{color:var(--red)}
+.fc-arrow.same{color:var(--light)}
+
+/* ─── TABLES ─────────────────────────────────── */
+.tbl-wrap{margin:24px 0;overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:12.5px}
+thead tr{background:var(--navy)}
+thead th{padding:11px 14px;text-align:left;font-size:9.5px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--gold-x)}
+tbody tr:nth-child(odd){background:var(--card)}
+tbody tr:nth-child(even){background:var(--white)}
+tbody td{padding:11px 14px;color:var(--mid);vertical-align:top;line-height:1.5}
+tbody td:first-child{color:var(--navy);font-weight:600}
+.tbl-cap{font-size:10.5px;color:var(--light);font-style:italic;margin-top:8px;padding:0 2px}
+
+.warn-row td{background:#FFF5F5!important;color:var(--red)!important;font-weight:600}
+.warn-row td:first-child{color:var(--red)!important}
+
+/* ─── MANDATORY CAP BADGE ────────────────────── */
+.cap-badge{display:inline-flex;align-items:center;gap:6px;background:#FFF5F5;border:1.5px solid rgba(179,48,32,.3);color:var(--red);padding:6px 14px;border-radius:2px;font-size:11.5px;font-weight:700;margin:16px 0}
+
+/* ─── TIER BANDS ─────────────────────────────── */
+.tier-bands{margin:24px 0;display:flex;flex-direction:column;gap:8px}
+.tier-band{display:grid;grid-template-columns:100px 120px 1fr;gap:0;border-radius:3px;overflow:hidden}
+.tb-score{padding:16px 20px;display:flex;align-items:center;justify-content:center;font-family:var(--ff-serif);font-size:24px;font-weight:900;line-height:1}
+.tb-name{padding:12px 18px;display:flex;flex-direction:column;justify-content:center;font-size:10px;font-weight:700;letter-spacing:2px;text-transform:uppercase}
+.tb-desc{padding:12px 20px;font-size:12.5px;display:flex;align-items:center;line-height:1.5}
+.tb-platinum .tb-score{background:var(--navy);color:var(--gold-x)}
+.tb-platinum .tb-name{background:rgba(0,0,0,.15);color:var(--gold);background:color-mix(in srgb,var(--navy) 85%,black)}
+.tb-platinum .tb-desc{background:color-mix(in srgb,var(--navy) 92%,black);color:rgba(255,255,255,.75)}
+.tb-gold .tb-score{background:var(--gold);color:var(--navy-d)}
+.tb-gold .tb-name{background:color-mix(in srgb,var(--gold) 80%,var(--navy-d));color:var(--navy-d)}
+.tb-gold .tb-desc{background:color-mix(in srgb,var(--gold) 15%,white);color:var(--mid)}
+.tb-silver .tb-score{background:#999;color:#fff}
+.tb-silver .tb-name{background:#ccc;color:#333}
+.tb-silver .tb-desc{background:var(--card);color:var(--mid)}
+.tb-nc .tb-score{background:var(--rule);color:var(--light)}
+.tb-nc .tb-name{background:var(--card);color:var(--light)}
+.tb-nc .tb-desc{background:var(--off);color:var(--light)}
+
+/* ─── WHO SEES WHAT ──────────────────────────── */
+.audience-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:28px 0}
+.aud-card{border-radius:3px;overflow:hidden;box-shadow:0 1px 8px rgba(0,0,0,.06)}
+.aud-hdr{padding:12px 18px;background:var(--navy)}
+.aud-title{font-size:12px;font-weight:700;color:var(--white)}
+.aud-body{padding:14px 18px;background:var(--white)}
+.aud-item{font-size:12px;color:var(--mid);margin-bottom:6px;line-height:1.5;display:flex;gap:8px}
+.aud-icon{color:var(--gold);flex-shrink:0}
+.aud-card.facility .aud-hdr{background:var(--teal)}
+.aud-card.facility .aud-body{background:rgba(13,115,119,.04);border:1px solid rgba(13,115,119,.15);border-top:none}
+
+/* ─── PORTAL SECTION ─────────────────────────── */
+.portal-sections{display:flex;flex-direction:column;gap:0}
+.portal-item{display:grid;grid-template-columns:48px 1fr;margin:0 0 2px 0}
+.portal-num{background:var(--navy);display:flex;align-items:flex-start;justify-content:center;padding-top:22px;font-family:var(--ff-serif);font-size:20px;font-weight:900;color:var(--gold)}
+.portal-content{background:var(--white);padding:22px 28px;border-left:3px solid var(--rule)}
+.portal-item:nth-child(1) .portal-content{border-color:var(--gold)}
+.portal-item:nth-child(2) .portal-content{border-color:var(--teal)}
+.portal-item:nth-child(3) .portal-content{border-color:var(--green)}
+.portal-item:nth-child(4) .portal-content{border-color:var(--navy)}
+.portal-content h4{font-size:13px;font-weight:700;color:var(--navy);margin-bottom:8px;letter-spacing:.3px}
+.portal-content p{font-size:12.5px;color:var(--mid);line-height:1.55;margin-bottom:8px}
+.portal-content ul{list-style:none;margin:8px 0}
+.portal-content ul li{font-size:12px;color:var(--mid);padding:5px 0;padding-left:14px;position:relative;line-height:1.5}
+.portal-content ul li::before{content:'—';position:absolute;left:0;color:var(--gold);font-weight:700}
+
+/* ─── ═══ SCORECARD SECTION ══════════════════ ─── */
+.scorecard-section{padding:72px 0;background:linear-gradient(180deg,#E5E3DC 0%,#DEDAD2 100%)}
+.sc-facility{margin-bottom:36px;background:var(--white);border-radius:3px;padding:20px 28px;display:flex;justify-content:space-between;align-items:center;box-shadow:0 1px 12px rgba(0,0,0,.08)}
+.sc-fac-name{font-family:var(--ff-serif);font-size:22px;font-weight:700;color:var(--navy)}
+.sc-fac-meta{font-size:12px;color:var(--light);margin-top:4px}
+.sc-fac-note{font-size:11px;color:var(--amber);font-style:italic;background:rgba(192,112,16,.08);padding:6px 14px;border-radius:2px;border:1px solid rgba(192,112,16,.2)}
+
+.cards-wrap{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+
+/* Scorecard card */
+.sc-card{border-radius:3px;overflow:hidden;box-shadow:0 4px 28px rgba(0,0,0,.12),0 0 0 1px rgba(0,0,0,.07)}
+
+/* Card header */
+.sc-hdr{padding:24px 26px 20px;position:relative}
+.sc-hdr.base{background:var(--card);border-bottom:1px solid var(--rule)}
+.sc-hdr.cred{background:var(--navy)}
+.sc-hdr-label{font-size:9px;font-weight:700;letter-spacing:3px;text-transform:uppercase;margin-bottom:6px}
+.sc-hdr.base .sc-hdr-label{color:var(--light)}
+.sc-hdr.cred .sc-hdr-label{color:var(--gold-x)}
+.sc-hdr-type{font-size:11.5px;margin-bottom:14px}
+.sc-hdr.base .sc-hdr-type{color:var(--mid)}
+.sc-hdr.cred .sc-hdr-type{color:rgba(255,255,255,.55)}
+.sc-score-row{display:flex;align-items:baseline;gap:8px;margin-bottom:12px}
+.sc-num{font-family:var(--ff-serif);font-size:80px;font-weight:900;line-height:1;letter-spacing:-3px}
+.sc-hdr.base .sc-num{color:var(--navy)}
+.sc-hdr.cred .sc-num{color:var(--gold-x)}
+.sc-denom{font-size:18px}
+.sc-hdr.base .sc-denom{color:var(--light)}
+.sc-hdr.cred .sc-denom{color:rgba(255,255,255,.3)}
+.sc-tier-row{display:flex;align-items:center;gap:10px}
+.sc-badge{display:inline-flex;align-items:center;gap:6px;padding:5px 13px;border-radius:2px;font-size:10.5px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase}
+.sc-badge.silver{background:rgba(136,136,136,.12);border:1.5px solid var(--silver);color:var(--silver)}
+.sc-badge.gold{background:rgba(184,134,11,.15);border:1.5px solid var(--gold-l);color:var(--gold-l)}
+.sc-badge .dot{width:6px;height:6px;border-radius:50%;background:currentColor}
+.sc-status{font-size:10px;font-weight:600;padding:3px 9px;border-radius:2px}
+.sc-status.unver{background:rgba(192,112,16,.1);color:var(--amber);border:1px solid rgba(192,112,16,.25)}
+.sc-status.ver{background:rgba(39,103,73,.12);color:var(--green);border:1px solid rgba(39,103,73,.25)}
+.frank-badge{position:absolute;top:20px;right:22px;width:50px;height:50px;background:linear-gradient(135deg,var(--gold-l),var(--gold));border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center;box-shadow:0 2px 10px rgba(0,0,0,.22)}
+.frank-badge .bf{font-family:var(--ff-serif);font-size:18px;font-weight:900;color:var(--navy-d);line-height:1}
+.frank-badge .bs{font-size:7px;color:var(--navy-d)}
+
+/* Flags / verifications */
+.sc-flags{padding:14px 26px;background:#FFFBF4;border-bottom:1px solid rgba(192,112,16,.15)}
+.sc-ver{padding:14px 26px;background:rgba(255,255,255,.04);border-bottom:1px solid rgba(255,255,255,.07)}
+.sc-flags-lbl{font-size:9px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--amber);margin-bottom:10px}
+.sc-ver-lbl{font-size:9px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:rgba(255,255,255,.35);margin-bottom:10px}
+.sc-flag-item,.sc-ver-item{display:flex;gap:8px;font-size:11px;margin-bottom:6px;line-height:1.45}
+.sc-flag-item{color:var(--mid)}
+.sc-ver-item{color:rgba(255,255,255,.72)}
+.fi-icon{color:var(--amber);flex-shrink:0;margin-top:1px}
+.vi-icon{color:#5BD890;flex-shrink:0;margin-top:1px}
+
+/* Factor rows on scorecard */
+.sc-factors{padding:18px 26px}
+.sc-fac-lbl{font-size:9px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--light);margin-bottom:14px}
+.sc-fac-lbl.dark{color:rgba(255,255,255,.35)}
+.sc-fac-row{margin-bottom:12px}
+.sc-fac-top{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:4px}
+.sc-fac-name{font-size:11.5px;font-weight:600;color:var(--navy)}
+.sc-fac-name.dark{color:rgba(255,255,255,.85)}
+.sc-fac-pts{font-size:11.5px;font-weight:700;color:var(--navy)}
+.sc-fac-pts.dark{color:var(--gold-x)}
+.pts-max{font-weight:400;font-size:10px;color:var(--light)}
+.pts-max.dark{color:rgba(255,255,255,.3)}
+.delta{display:inline-flex;align-items:center;font-size:10px;font-weight:700;padding:1px 6px;border-radius:2px;margin-left:5px}
+.delta.up{background:rgba(39,103,73,.12);color:var(--green)}
+.delta.same{background:rgba(136,136,136,.10);color:var(--light)}
+.bar-track{height:5px;background:var(--rule);border-radius:3px;overflow:hidden}
+.bar-track.dark{background:rgba(255,255,255,.08)}
+.bar{height:100%;border-radius:3px}
+.bar.h{background:linear-gradient(90deg,var(--green),#3A9060)}
+.bar.m{background:linear-gradient(90deg,var(--gold),var(--gold-l))}
+.bar.l{background:linear-gradient(90deg,var(--amber),#D4901A)}
+.sc-fac-note{font-size:10px;margin-top:3px;font-style:italic}
+.sc-fac-note.prov{color:var(--amber)}
+.sc-fac-note.imp{color:var(--teal)}
+.sc-fac-note.same{color:var(--light)}
+.sc-fac-note.dark{color:rgba(255,255,255,.38)}
+.sc-fac-divider{height:1px;background:var(--rule);margin:10px 0}
+.sc-fac-divider.dark{background:rgba(255,255,255,.07)}
+
+/* Card footer */
+.sc-foot{padding:12px 26px;display:flex;justify-content:space-between;align-items:center}
+.sc-foot.base{background:var(--card)}
+.sc-foot.cred{background:var(--navy-d)}
+.sc-foot-stamp{font-size:9.5px;font-style:italic}
+.sc-foot.base .sc-foot-stamp{color:var(--light)}
+.sc-foot.cred .sc-foot-stamp{color:rgba(255,255,255,.3)}
+.sc-foot-date{font-size:9.5px;font-weight:700}
+.sc-foot.base .sc-foot-date{color:var(--mid)}
+.sc-foot.cred .sc-foot-date{color:var(--gold)}
+
+/* ─── BOTTOM BAR ─────────────────────────────── */
+.bottom-bar{background:var(--navy);border-radius:3px;padding:28px 32px;display:grid;grid-template-columns:80px 1fr 120px;gap:28px;align-items:center;margin-top:28px}
+.bb-arrow{display:flex;flex-direction:column;align-items:center}
+.bb-before{font-family:var(--ff-serif);font-size:26px;font-weight:900;color:var(--silver)}
+.bb-line{width:2px;height:20px;background:linear-gradient(to bottom,var(--silver),var(--gold-x));margin:4px auto}
+.bb-after{font-family:var(--ff-serif);font-size:36px;font-weight:900;color:var(--gold-x)}
+.bb-text{font-size:13.5px;color:rgba(255,255,255,.75);line-height:1.6}
+.bb-text strong{color:var(--white);font-weight:700}
+.bb-delta{text-align:center}
+.bb-num{font-family:var(--ff-serif);font-size:52px;font-weight:900;color:var(--gold-x);line-height:1;letter-spacing:-2px}
+.bb-lbl{font-size:9.5px;font-weight:700;letter-spacing:2.5px;text-transform:uppercase;color:var(--gold);margin-top:4px}
+.bb-tier{font-size:10px;color:rgba(255,255,255,.4);margin-top:5px}
+
+/* ─── APPENDIX ────────────────────────────────── */
+.app-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin:28px 0}
+
+/* ─── FOOTER ──────────────────────────────────── */
+.site-foot{background:var(--navy-d);padding:32px 0;text-align:center}
+.site-foot p{font-size:11px;color:rgba(255,255,255,.3);line-height:1.7}
+.site-foot strong{color:rgba(255,255,255,.6)}
+
+/* ─── RESPONSIVE ──────────────────────────────── */
+@media(max-width:820px){
+  .overview-grid,.cards-wrap,.factor-grid,.factor-compare,.audience-grid,.app-grid{grid-template-columns:1fr}
+  .ov-divider{display:none}
+  .ov-card.baseline{border-right:none;border-bottom:1px solid var(--rule)}
+  .tier-band{grid-template-columns:80px 100px 1fr}
+  .hero-title{font-size:36px}
+  .sc-num{font-size:64px}
+  .bottom-bar{grid-template-columns:1fr;text-align:center}
+  .bb-arrow{flex-direction:row;justify-content:center;gap:16px}
+  .bb-line{width:40px;height:2px;background:linear-gradient(to right,var(--silver),var(--gold-x));margin:auto 0}
+}
+</style>
+</head>
+<body>
+
+<!-- ══════════════════════════════════════════════════ -->
+<!-- HERO                                               -->
+<!-- ══════════════════════════════════════════════════ -->
+<section class="hero">
+  <div class="container hero-inner">
+    <div class="hero-label">The Frank Trust Index</div>
+    <h1 class="hero-title">Two Scores.<br><span>One System.</span></h1>
+    <p class="hero-sub">A complete guide to how frank. calculates and publishes the public baseline FTI score for every certified facility in the United States — and how the full credentialed score works for member facilities that choose to be independently verified.</p>
+    <div class="hero-meta">
+      <span class="hero-tag">frank. · whatsfrank.com</span>
+      <span class="hero-tag">Version 2.0 · 2026</span>
+      <span class="hero-tag">Confidential</span>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════════════ -->
+<!-- OVERVIEW: TWO-COLUMN SUMMARY                       -->
+<!-- ══════════════════════════════════════════════════ -->
+<section class="overview">
+  <div class="container">
+    <div class="overview-grid">
+      <div class="ov-card baseline">
+        <div class="ov-label">Score One · Phase 1 Public Launch</div>
+        <div class="ov-heading">The Baseline<br>Public Score</div>
+        <div class="ov-item"><span class="ov-dash">—</span><span>Derived entirely from public government data</span></div>
+        <div class="ov-item"><span class="ov-dash">—</span><span>Published for all 14,742 certified facilities</span></div>
+        <div class="ov-item"><span class="ov-dash">—</span><span>No facility consent required — no opt-out</span></div>
+        <div class="ov-item"><span class="ov-dash">—</span><span>Available on whatsfrank.com from Day 1</span></div>
+        <div class="ov-item"><span class="ov-dash">—</span><span>Updated monthly as CMS data refreshes</span></div>
+        <div><span class="ov-tag unverified">⚠ Unverified — Badge Not Displayed</span></div>
+      </div>
+      <div class="ov-divider"><div class="ov-arrow">→</div></div>
+      <div class="ov-card credentialed">
+        <div class="ov-label">Score Two · Member Credentialing</div>
+        <div class="ov-heading" style="color:var(--white)">The Full<br>Credentialed Score</div>
+        <div class="ov-item"><span class="ov-dash">—</span><span>Earned through four-tier human verification</span></div>
+        <div class="ov-item"><span class="ov-dash">—</span><span>Requires a member application and annual fee</span></div>
+        <div class="ov-item"><span class="ov-dash">—</span><span>Replaces the public baseline on the member's profile</span></div>
+        <div class="ov-item"><span class="ov-dash">—</span><span>Can raise or lower the baseline — based on what verification reveals</span></div>
+        <div class="ov-item"><span class="ov-dash">—</span><span>Annual requalification required to maintain</span></div>
+        <div><span class="ov-tag verified">✓ frank. Badge Displayed</span></div>
+      </div>
+    </div>
+    <div class="callout" style="margin-top:28px">
+      <div class="callout-bar gold"></div>
+      <div class="callout-body">The baseline score is public by design. A facility's CMS record is public information — frank. organizes and scores it so families can read it clearly. The credentialed score is earned by choice. It requires the facility to invite independent human verification and pass. <strong>These are not competing scores. The credentialed score is the complete version of the baseline.</strong></div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════════════ -->
+<!-- PART I: BASELINE PUBLIC SCORE                      -->
+<!-- ══════════════════════════════════════════════════ -->
+<section class="section alt" id="part1">
+  <div class="container">
+    <div class="section-hdr">
+      <div class="part-label">Part I</div>
+      <h2 class="section-title">The Baseline Public FTI Score</h2>
+      <p class="section-intro">What every facility already has — whether they know it or not. Frank. calculates a baseline Frank Trust Index score for every Medicare/Medicaid-certified nursing facility in the United States. These scores are derived entirely from publicly available government data.</p>
+    </div>
+
+    <h3 style="font-size:16px;font-weight:700;color:var(--navy);margin-bottom:16px">Data sources</h3>
+    <div class="tbl-wrap">
+      <table>
+        <thead><tr><th>Data Source</th><th>What It Provides</th><th>Update Frequency</th></tr></thead>
+        <tbody>
+          <tr><td>CMS Care Compare</td><td>Five-Star ratings (health inspection, staffing, QM), deficiency history, all three rating cycles</td><td>Monthly</td></tr>
+          <tr><td>CMS Provider Data Portal</td><td>Staffing hours per resident per day, Payroll-Based Journal data, ownership through PECOS</td><td>Monthly</td></tr>
+          <tr><td>CMS Penalty Database</td><td>Civil monetary penalties — total dollar amount, number of fines, payment denials</td><td>Monthly</td></tr>
+          <tr><td>OIG LEIE</td><td>Exclusion status for all owners, officers, and entity names associated with the facility</td><td>Monthly</td></tr>
+          <tr><td>SAM.gov</td><td>Federal debarment status for all affiliated entities</td><td>Real-time</td></tr>
+          <tr><td>CMS Special Focus Facility List</td><td>SFF designation and SFF Candidate status — triggers mandatory score caps</td><td>Monthly</td></tr>
+          <tr><td>PECOS</td><td>Ownership chain data — all individuals and entities with reported ownership or control interest</td><td>Quarterly</td></tr>
+          <tr><td>CMS HCRIS Cost Reports</td><td>Direct care ratio, management fee data, financial structure signals</td><td>Annual</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <hr class="rule-light">
+    <h3 style="font-size:16px;font-weight:700;color:var(--navy);margin:28px 0 20px">The six factors — baseline scoring</h3>
+
+    <div class="factor-grid">
+      <!-- Factor 1 -->
+      <div class="factor-card">
+        <div class="factor-card-hdr">
+          <div class="f-pct">20</div>
+          <div><div class="f-name">Sector Tenure &amp; Track Record</div><div class="f-sub">20 points maximum</div></div>
+        </div>
+        <div class="factor-card-body">
+          <p style="margin-bottom:10px">Years certified under current ownership, CMS rating trend across all three survey cycles, affiliated facility performance via PECOS, ownership change history.</p>
+          <table><thead><tr><th>Years Under Current Ownership</th><th>Base Points</th></tr></thead>
+          <tbody>
+            <tr><td>15+ years, consistent ≥3-star</td><td>18–20 pts</td></tr>
+            <tr><td>10–14 years</td><td>14–17 pts</td></tr>
+            <tr><td>5–9 years</td><td>10–13 pts</td></tr>
+            <tr><td>Under 2 years or recent ownership change</td><td>0–5 pts</td></tr>
+          </tbody></table>
+          <div class="cap-badge">⚠ Cap: 2+ affiliated 1-star facilities → Factor 1 capped at 10 pts</div>
+        </div>
+      </div>
+      <!-- Factor 2 -->
+      <div class="factor-card">
+        <div class="factor-card-hdr">
+          <div class="f-pct">25</div>
+          <div><div class="f-name">Regulatory Standing</div><div class="f-sub">25 points maximum · Critical Factor</div></div>
+        </div>
+        <div class="factor-card-body">
+          <p style="margin-bottom:10px">CMS Care Compare all three rating cycles, deficiency history, penalty record, SFF designation, OIG LEIE exclusions, SAM.gov debarment.</p>
+          <table><thead><tr><th>Regulatory Status</th><th>Points</th></tr></thead>
+          <tbody>
+            <tr><td>Clean record, no penalties in 3+ years</td><td>22–25 pts</td></tr>
+            <tr><td>1–3 minor deficiencies, fully resolved</td><td>16–21 pts</td></tr>
+            <tr><td>Multiple deficiencies or resolved IJ</td><td>10–15 pts</td></tr>
+            <tr><td>IJ within 24 months, resolved</td><td>5–9 pts</td></tr>
+            <tr class="warn-row"><td>Active enforcement / unresolved CMPs</td><td>0 / AUTO DECLINE</td></tr>
+          </tbody></table>
+          <div class="cap-badge" style="color:var(--red);background:#FFF0F0;border-color:rgba(179,48,32,.3)">🚫 Auto Decline: Active OIG LEIE exclusion or CMS payment suspension</div>
+        </div>
+      </div>
+      <!-- Factor 3 -->
+      <div class="factor-card">
+        <div class="factor-card-hdr">
+          <div class="f-pct">20</div>
+          <div><div class="f-name">Human-Verified References</div><div class="f-sub">20 points · Provisional in baseline</div></div>
+        </div>
+        <div class="factor-card-body">
+          <p style="margin-bottom:10px">No interviews in baseline. Frank. applies provisional points from CMS complaint proxy data only. This is the factor that changes most during credentialing.</p>
+          <table><thead><tr><th>Public Proxy Signal</th><th>Provisional Pts</th></tr></thead>
+          <tbody>
+            <tr><td>No ombudsman complaints, QM ≥3 stars</td><td>12–14 (prov.)</td></tr>
+            <tr><td>1–2 resolved complaints, QM 2–3 stars</td><td>8–11 (prov.)</td></tr>
+            <tr><td>Multiple unresolved complaints or QM &lt;2 stars</td><td>4–7 (prov.)</td></tr>
+          </tbody></table>
+          <div class="callout" style="margin-top:12px"><div class="callout-bar gold"></div><div class="callout-body" style="font-size:11.5px">All Factor 3 points in the baseline are provisional. Replaced — often significantly, in either direction — when actual reference interviews are conducted.</div></div>
+        </div>
+      </div>
+      <!-- Factor 4 -->
+      <div class="factor-card">
+        <div class="factor-card-hdr">
+          <div class="f-pct">15</div>
+          <div><div class="f-name">Financial Transparency</div><div class="f-sub">15 points maximum</div></div>
+        </div>
+        <div class="factor-card-body">
+          <p style="margin-bottom:10px">Direct care ratio from HCRIS cost reports, related-party transaction flags, ownership chain completeness via PECOS, affiliated bankruptcy history.</p>
+          <table><thead><tr><th>Financial Signal</th><th>Points</th></tr></thead>
+          <tbody>
+            <tr><td>DCR ≥70%, clean structure, clear ownership</td><td>12–15 pts</td></tr>
+            <tr><td>DCR 60–69%, no material flags</td><td>8–11 pts</td></tr>
+            <tr><td>DCR 50–59%, some opacity in ownership</td><td>4–7 pts</td></tr>
+            <tr class="warn-row"><td>DCR below 50% or unexplained transactions</td><td>0–3 pts</td></tr>
+          </tbody></table>
+          <div class="cap-badge">⚠ Cap: DCR &lt;50% → Factor 4 capped at 6 pts</div>
+        </div>
+      </div>
+      <!-- Factor 5 -->
+      <div class="factor-card">
+        <div class="factor-card-hdr">
+          <div class="f-pct">10</div>
+          <div><div class="f-name">Engagement Recency</div><div class="f-sub">10 points maximum</div></div>
+        </div>
+        <div class="factor-card-body">
+          <p>Active CMS certification status, most recent survey date within normal cycle, active Medicare/Medicaid billing, current Payroll-Based Journal submissions.</p>
+          <table style="margin-top:12px"><thead><tr><th>Activity Signal</th><th>Points</th></tr></thead>
+          <tbody>
+            <tr><td>Active cert, current survey, current PBJ</td><td>9–10 pts</td></tr>
+            <tr><td>Active, survey slightly overdue</td><td>6–8 pts</td></tr>
+            <tr><td>Irregular PBJ or extended survey gap</td><td>3–5 pts</td></tr>
+            <tr class="warn-row"><td>Survey gap 24+ months or suspended cert</td><td>0–2 pts</td></tr>
+          </tbody></table>
+        </div>
+      </div>
+      <!-- Factor 6 -->
+      <div class="factor-card">
+        <div class="factor-card-hdr">
+          <div class="f-pct">10</div>
+          <div><div class="f-name">Requalification History</div><div class="f-sub">10 points · Provisional full credit in baseline</div></div>
+        </div>
+        <div class="factor-card-body">
+          <p style="margin-bottom:12px">Tracks consistency of annual re-credentialing within the frank. network. A facility receiving only a baseline score has never been credentialed — no history to evaluate. Full provisional credit of 10 points assigned.</p>
+          <div class="callout"><div class="callout-bar"></div><div class="callout-body" style="font-size:11.5px">This is the only factor where the baseline may <em>overstate</em> performance. A facility that earns a credential and then lapses on requalification will see this factor drop from 10 to as low as 0.</div></div>
+        </div>
+      </div>
+    </div>
+
+    <h3 style="font-size:16px;font-weight:700;color:var(--navy);margin:36px 0 16px">Baseline score bands</h3>
+    <div class="tier-bands">
+      <div class="tier-band tb-platinum"><div class="tb-score">85–100</div><div class="tb-name">Platinum</div><div class="tb-desc">Exceptionally strong public record. No verification. Badge not displayed.</div></div>
+      <div class="tier-band tb-gold"><div class="tb-score">70–84</div><div class="tb-name">Gold</div><div class="tb-desc">Strong public record. No verification. Badge not displayed.</div></div>
+      <div class="tier-band tb-silver"><div class="tb-score">55–69</div><div class="tb-name">Silver</div><div class="tb-desc">Average to moderate public record. Improvement signals present.</div></div>
+      <div class="tier-band tb-nc"><div class="tb-score">&lt;55</div><div class="tb-name">Needs Attention</div><div class="tb-desc">Significant public record issues. Visible to all families and discharge planners.</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════════════ -->
+<!-- PART II: FULL CREDENTIALED SCORE                   -->
+<!-- ══════════════════════════════════════════════════ -->
+<section class="section dark" id="part2">
+  <div class="container">
+    <div class="section-hdr">
+      <div class="part-label">Part II</div>
+      <h2 class="section-title">The Full Credentialed FTI Score</h2>
+      <p class="section-intro">What a facility earns — and what verification reveals. The credentialed score uses the same six factors as the baseline but every factor is now scored from verified data, not public proxies. It can be higher, lower, or close to the baseline depending entirely on what frank. finds.</p>
+    </div>
+
+    <h3 style="font-size:15px;font-weight:700;color:var(--white);margin-bottom:16px">The four-tier verification process</h3>
+    <div class="tbl-wrap">
+      <table>
+        <thead><tr><th>Tier</th><th>What It Does</th><th>Factors Affected</th><th>Time</th></tr></thead>
+        <tbody>
+          <tr><td>Tier 1 — CMS &amp; Public Data</td><td>Pulls all public CMS data, OIG, SAM.gov, PECOS, HCRIS — same data as baseline but with deeper analysis</td><td>Factors 1, 2, 4, 5</td><td>5–10 days</td></tr>
+          <tr><td>Tier 2 — Human-Verified References</td><td>Minimum 8 structured interviews: discharge planners, frontline staff, family representatives, peer operators. Phone or video — no surveys.</td><td>Factor 3 (primary), Factor 1 (secondary)</td><td>15–25 days</td></tr>
+          <tr><td>Tier 3 — Legal &amp; Public Record</td><td>PACER federal court search, state courts, DOJ/HHS OIG press releases, media intelligence, state AG enforcement actions</td><td>Factor 2 (primary), Factor 1 (secondary)</td><td>5–10 days</td></tr>
+          <tr><td>Tier 4 — Financial &amp; Ownership</td><td>HCRIS deep-dive, ownership chain mapping via PECOS and OpenCorporates, related-party transaction analysis, management fee review, bankruptcy check</td><td>Factor 4 (primary)</td><td>5–10 days</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="callout dark" style="margin:20px 0 36px"><div class="callout-bar gold"></div><div class="callout-body">Total credentialing timeline: 45–60 business days. The majority of that time is Tier 2 — scheduling and completing eight or more reference interviews. Frank. does not rush this. <strong>The thoroughness of the reference review is what makes the credential defensible.</strong></div></div>
+
+    <h3 style="font-size:15px;font-weight:700;color:var(--white);margin-bottom:16px">How credentialing changes each factor</h3>
+    <div style="display:flex;flex-direction:column;gap:14px">
+      <!-- F1 -->
+      <div class="factor-compare">
+        <div class="fc-side base"><div class="fc-side-label">Factor 1 — Tenure &amp; Track Record — Baseline</div>
+          <div class="fc-item"><span class="fc-arrow same">→</span>CMS certification date and rating trends only</div>
+          <div class="fc-item"><span class="fc-arrow same">→</span>PECOS ownership chain — surface level</div>
+          <div class="fc-item"><span class="fc-arrow same">→</span>Affiliated facility performance via CMS data</div>
+        </div>
+        <div class="fc-side cred"><div class="fc-side-label">Factor 1 — After Credentialing</div>
+          <div class="fc-item"><span class="fc-arrow up">↑</span>References confirm or challenge management stability</div>
+          <div class="fc-item"><span class="fc-arrow up">↑</span>Quality improvement trajectory verified by staff interviews</div>
+          <div class="fc-item"><span class="fc-arrow down">↓</span>Undisclosed affiliates or interim ownership found</div>
+        </div>
+      </div>
+      <!-- F2 -->
+      <div class="factor-compare">
+        <div class="fc-side base"><div class="fc-side-label">Factor 2 — Regulatory Standing — Baseline</div>
+          <div class="fc-item"><span class="fc-arrow same">→</span>CMS Care Compare, OIG LEIE, SAM.gov only</div>
+          <div class="fc-item"><span class="fc-arrow same">→</span>Surface-level entity search</div>
+        </div>
+        <div class="fc-side cred"><div class="fc-side-label">Factor 2 — After Credentialing</div>
+          <div class="fc-item"><span class="fc-arrow up">↑</span>Resolved citations with documented POC confirmed — context added</div>
+          <div class="fc-item"><span class="fc-arrow down">↓</span>State court litigation, DOJ/AG actions not in federal databases surfaced</div>
+          <div class="fc-item"><span class="fc-arrow down">↓</span>All entity variants, DBA names, individual owner names searched — may surface hidden exclusions</div>
+        </div>
+      </div>
+      <!-- F3 -->
+      <div class="factor-compare">
+        <div class="fc-side base"><div class="fc-side-label">Factor 3 — References — Baseline (Provisional Proxy)</div>
+          <div class="fc-item"><span class="fc-arrow same">→</span>CMS complaint data only — passive, lagging</div>
+          <div class="fc-item"><span class="fc-arrow same">→</span>QM star rating as consumer sentiment proxy</div>
+          <div class="fc-item"><span class="fc-arrow same">→</span>All points provisional — no interviews</div>
+        </div>
+        <div class="fc-side cred"><div class="fc-side-label">Factor 3 — After Credentialing · Highest Variability</div>
+          <div class="fc-item"><span class="fc-arrow up">↑</span>Discharge planners actively refer → strong endorsements can add 12–18 pts beyond proxy</div>
+          <div class="fc-item"><span class="fc-arrow up">↑</span>Staff describe management culture of accountability → confirms and extends score</div>
+          <div class="fc-item"><span class="fc-arrow down">↓</span>Hedged endorsements ("usually reliable") score lower than proxy assumed</div>
+          <div class="fc-item"><span class="fc-arrow down">↓</span>Any reference describing a specific incident → escalation to committee</div>
+        </div>
+      </div>
+      <!-- F4 -->
+      <div class="factor-compare">
+        <div class="fc-side base"><div class="fc-side-label">Factor 4 — Financial Transparency — Baseline</div>
+          <div class="fc-item"><span class="fc-arrow same">→</span>HCRIS cost report surface review only</div>
+          <div class="fc-item"><span class="fc-arrow same">→</span>PECOS ownership data — self-reported, may lag</div>
+        </div>
+        <div class="fc-side cred"><div class="fc-side-label">Factor 4 — After Credentialing</div>
+          <div class="fc-item"><span class="fc-arrow up">↑</span>PropCo/OpCo structure documented at market rent → full points for transparency</div>
+          <div class="fc-item"><span class="fc-arrow up">↑</span>Restructured related-party transactions confirmed → data lag corrected</div>
+          <div class="fc-item"><span class="fc-arrow down">↓</span>Management fees above 7% of revenue flagged</div>
+          <div class="fc-item"><span class="fc-arrow down">↓</span>Undisclosed beneficial ownership → Factor 4 capped at 5 pts</div>
+        </div>
+      </div>
+    </div>
+
+    <h3 style="font-size:15px;font-weight:700;color:var(--white);margin:36px 0 16px">Credentialed score bands</h3>
+    <div class="tier-bands">
+      <div class="tier-band tb-platinum"><div class="tb-score">85–100</div><div class="tb-name">Platinum</div><div class="tb-desc">frank. Distinguished · Featured in Intelligence Reports · Governing Board eligible</div></div>
+      <div class="tier-band tb-gold"><div class="tb-score">70–84</div><div class="tb-name">Gold</div><div class="tb-desc">frank. Credentialed · Full directory badge · Priority in referral matching queue</div></div>
+      <div class="tier-band tb-silver"><div class="tb-score">55–69</div><div class="tb-name">Silver</div><div class="tb-desc">frank. Provisional · Badge displayed · Documented improvement path included</div></div>
+      <div class="tier-band tb-nc"><div class="tb-score">&lt;55</div><div class="tb-name">Not Credentialed</div><div class="tb-desc">Application declined · Detailed decision letter · Reapplication eligible in 12 months</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════════════ -->
+<!-- PART III: WHO SEES WHAT + FACILITY PORTAL          -->
+<!-- ══════════════════════════════════════════════════ -->
+<section class="section alt" id="part3">
+  <div class="container">
+    <div class="section-hdr">
+      <div class="part-label">Part III</div>
+      <h2 class="section-title">Who Sees What</h2>
+      <p class="section-intro">Each audience sees a different level of detail. The most important distinction is between what the public sees and what the facility sees — they are not the same view.</p>
+    </div>
+
+    <div class="audience-grid">
+      <div class="aud-card"><div class="aud-hdr"><div class="aud-title">General Public &amp; Families</div></div>
+        <div class="aud-body"><div class="aud-item"><span class="aud-icon">—</span>Composite FTI score and tier label visible on whatsfrank.com without login</div>
+        <div class="aud-item"><span class="aud-icon">—</span>Badge displayed only if credentialed</div>
+        <div class="aud-item"><span class="aud-icon">—</span>No factor breakdown. No improvement data.</div></div>
+      </div>
+      <div class="aud-card"><div class="aud-hdr"><div class="aud-title">Discharge Planners</div></div>
+        <div class="aud-body"><div class="aud-item"><span class="aud-icon">—</span>Same as public, plus frank. directory badge and credential verification date</div>
+        <div class="aud-item"><span class="aud-icon">—</span>Referral to a credentialed facility is documentable and professionally defensible</div>
+        <div class="aud-item"><span class="aud-icon">—</span>Aggregate tier signal only. No factor detail.</div></div>
+      </div>
+      <div class="aud-card facility"><div class="aud-hdr"><div class="aud-title">The Facility &amp; All Department Heads (Portal)</div></div>
+        <div class="aud-body">
+          <div class="aud-item"><span class="aud-icon" style="color:var(--teal)">→</span><strong>Completely different from the public view.</strong> The full consultant-grade scorecard.</div>
+          <div class="aud-item"><span class="aud-icon" style="color:var(--teal)">→</span>Every factor scored with every data source cited</div>
+          <div class="aud-item"><span class="aud-icon" style="color:var(--teal)">→</span>How the public perceives the score — exact whatsfrank.com profile</div>
+          <div class="aud-item"><span class="aud-icon" style="color:var(--teal)">→</span>Specific action plan for every point gap</div>
+          <div class="aud-item"><span class="aud-icon" style="color:var(--teal)">→</span>Role-specific actions for every department head</div>
+        </div>
+      </div>
+      <div class="aud-card"><div class="aud-hdr"><div class="aud-title">Investors (Institutional Tier)</div></div>
+        <div class="aud-body"><div class="aud-item"><span class="aud-icon">—</span>Composite score, tier, and formal FTI Due Diligence Report on request</div>
+        <div class="aud-item"><span class="aud-icon">—</span>Portfolio Intelligence Dashboard for multi-facility owners</div>
+        <div class="aud-item"><span class="aud-icon">—</span>Factor summary in due diligence report</div></div>
+      </div>
+    </div>
+
+    <hr class="rule-light">
+    <h3 style="font-size:16px;font-weight:700;color:var(--navy);margin:28px 0 8px">The Facility Portal — The Consultant-Grade View</h3>
+    <p style="font-size:14px;color:var(--mid);margin-bottom:24px;max-width:720px">The public sees a number and a badge. The facility sees something fundamentally different. The frank. facility portal functions exactly like a senior consultant who has reviewed every piece of data about the operation and come back with a complete, specific, actionable report. Not a grade. A guide. Every department head receives access.</p>
+    <div class="portal-sections">
+      <div class="portal-item">
+        <div class="portal-num">1</div>
+        <div class="portal-content">
+          <h4>How the public perceives your score</h4>
+          <p>The portal shows the facility exactly what families, discharge planners, and investors see when they search the facility profile — including the specific flags and questions generated for families who download the Care Navigator, competitor comparisons for the three nearest credentialed facilities, and a plain-language summary written the way a family would read it.</p>
+          <p style="font-style:italic;color:var(--mid);font-size:12px">The facility should not be surprised by what families see. The portal eliminates that surprise.</p>
+        </div>
+      </div>
+      <div class="portal-item">
+        <div class="portal-num">2</div>
+        <div class="portal-content">
+          <h4>Your complete factor scorecard</h4>
+          <p>Every factor with its score, maximum, the exact data points that drove it, and how many points are available to recover. Not "staffing score was low" — but "your RN hours per resident per day were 0.42 against a benchmark of 0.71, and your total nursing turnover was 68% against a network average of 41%. These two data points drove a 7-point deduction in Factor 2."</p>
+        </div>
+      </div>
+      <div class="portal-item">
+        <div class="portal-num">3</div>
+        <div class="portal-content">
+          <h4>The improvement action plan</h4>
+          <p>Sequenced by point impact. Specific operational steps with estimated point recovery at the next requalification. Named responsible party for each action. A facility that completes the top three actions before requalification can often move a full tier.</p>
+          <ul>
+            <li>File corrective action plan for specific F-tags — ranked by FTI impact, not just CMS severity</li>
+            <li>Reduce agency staffing dependency — with benchmark comparison and target threshold</li>
+            <li>Schedule structured discharge planner relationship calls — frank. provides the call framework</li>
+            <li>Update Ownership Disclosure Form — with specific entities identified for completion</li>
+          </ul>
+        </div>
+      </div>
+      <div class="portal-item">
+        <div class="portal-num">4</div>
+        <div class="portal-content">
+          <h4>Department head role views</h4>
+          <p>Every department head receives the same complete portal plus a role-targeted summary surfacing only the actions and data points within their authority.</p>
+          <div class="tbl-wrap" style="margin-top:12px">
+            <table><thead><tr><th>Department Head</th><th>What They See</th><th>Factors They Influence</th></tr></thead>
+            <tbody>
+              <tr><td>Administrator</td><td>Full scorecard, ROI-sequenced roadmap, competitor comparison</td><td>All six factors</td></tr>
+              <tr><td>Director of Nursing</td><td>Staffing hours vs. benchmark, turnover rate, agency reliance flag, F-tags ranked by FTI impact</td><td>Factors 1, 2, 3</td></tr>
+              <tr><td>Admissions Director</td><td>Exact public profile families see, Care Navigator questions, discharge planner reference score</td><td>Factors 3, 5</td></tr>
+              <tr><td>Quality / Compliance</td><td>Every deficiency ranked by FTI impact, corrective action deadlines</td><td>Factors 1, 2</td></tr>
+              <tr><td>HR Director</td><td>Turnover breakdown vs. benchmark, agency dependency trend, credential as recruitment signal</td><td>Factor 2 (staffing)</td></tr>
+              <tr><td>Finance / CFO</td><td>Direct care ratio vs. benchmark, related-party flags, management fee analysis</td><td>Factor 4</td></tr>
+              <tr><td>Social Services</td><td>Aggregate discharge planner reference score, ombudsman complaint pattern</td><td>Factor 3</td></tr>
+              <tr><td>Marketing</td><td>Badge assets, approved usage guidelines, highest-impact placement list</td><td>All factors (signal)</td></tr>
+            </tbody></table>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════════════ -->
+<!-- PART IV: THE ACTUAL SCORECARD                      -->
+<!-- ══════════════════════════════════════════════════ -->
+<section class="scorecard-section" id="scorecard">
+  <div class="container">
+    <div style="margin-bottom:32px">
+      <div class="label">Part IV — A Real Example</div>
+      <h2 style="font-family:var(--ff-serif);font-size:clamp(28px,4vw,42px);font-weight:900;color:var(--navy);line-height:1.1;margin-bottom:12px">Before &amp; After:<br>The Actual FTI Rating Cards</h2>
+      <p style="font-size:14px;color:var(--mid);max-width:680px;line-height:1.6">Two rating cards. Same facility. One from public data alone. One after full independent verification. This is what the score actually looks like — and what changes when credentialing is complete.</p>
+    </div>
+
+    <!-- Facility profile strip -->
+    <div class="sc-facility">
+      <div>
+        <div class="sc-fac-name">Sunrise Valley Care &amp; Rehabilitation</div>
+        <div class="sc-fac-meta">Skilled Nursing Facility &nbsp;·&nbsp; Dayton, OH &nbsp;·&nbsp; 112 beds &nbsp;·&nbsp; CCN: 365821 &nbsp;·&nbsp; 13 years operating under current ownership</div>
+      </div>
+      <div class="sc-fac-note">Composite illustration — names and details are fictional. Score movements and methodology are real.</div>
+    </div>
+
+    <!-- The two cards -->
+    <div class="cards-wrap">
+
+      <!-- ── BASELINE CARD ─────────────────────── -->
+      <div class="sc-card">
+        <div class="sc-hdr base">
+          <div class="sc-hdr-label">Score 1 — Before Credentialing</div>
+          <div class="sc-hdr-type">Baseline Public FTI Score · Public Data Only</div>
+          <div class="sc-score-row">
+            <div class="sc-num">67</div>
+            <div class="sc-denom">/ 100</div>
+          </div>
+          <div class="sc-tier-row">
+            <div class="sc-badge silver"><div class="dot"></div>Silver</div>
+            <span class="sc-status unver">⚠ Unverified — No Badge</span>
+          </div>
+        </div>
+
+        <div class="sc-flags">
+          <div class="sc-flags-lbl">▲ Flags Visible to Families &amp; Discharge Planners</div>
+          <div class="sc-flag-item"><span class="fi-icon">▲</span><span>Immediate Jeopardy citation on record (2021) — appears in public deficiency history</span></div>
+          <div class="sc-flag-item"><span class="fi-icon">▲</span><span>Staffing turnover above county average per CMS Payroll-Based Journal data</span></div>
+          <div class="sc-flag-item"><span class="fi-icon">▲</span><span>Ownership structure not independently verified — PECOS data only</span></div>
+          <div class="sc-flag-item"><span class="fi-icon">▲</span><span>No independent quality credential — frank. badge not displayed</span></div>
+        </div>
+
+        <div class="sc-factors">
+          <div class="sc-fac-lbl">Factor Breakdown — Public Data Scoring</div>
+
+          <div class="sc-fac-row">
+            <div class="sc-fac-top"><span class="sc-fac-name">Sector Tenure &amp; Track Record</span><span class="sc-fac-pts">14 <span class="pts-max">/ 20</span></span></div>
+            <div class="bar-track"><div class="bar m" style="width:70%"></div></div>
+            <div class="sc-fac-note same">11 yrs certified · ownership change 2019 · 3-star trend</div>
+          </div>
+          <div class="sc-fac-divider"></div>
+          <div class="sc-fac-row">
+            <div class="sc-fac-top"><span class="sc-fac-name">Regulatory Standing</span><span class="sc-fac-pts">15 <span class="pts-max">/ 25</span></span></div>
+            <div class="bar-track"><div class="bar m" style="width:60%"></div></div>
+            <div class="sc-fac-note same">IJ citation 2021 (resolved) · 2 minor deficiencies · no active enforcement</div>
+          </div>
+          <div class="sc-fac-divider"></div>
+          <div class="sc-fac-row">
+            <div class="sc-fac-top"><span class="sc-fac-name">Human-Verified References</span><span class="sc-fac-pts">10 <span class="pts-max">/ 20</span></span></div>
+            <div class="bar-track"><div class="bar l" style="width:50%"></div></div>
+            <div class="sc-fac-note prov">⚠ Provisional — scored from CMS complaint proxy only. No interviews conducted.</div>
+          </div>
+          <div class="sc-fac-divider"></div>
+          <div class="sc-fac-row">
+            <div class="sc-fac-top"><span class="sc-fac-name">Financial Transparency</span><span class="sc-fac-pts">9 <span class="pts-max">/ 15</span></span></div>
+            <div class="bar-track"><div class="bar m" style="width:60%"></div></div>
+            <div class="sc-fac-note same">DCR 66.2% (HCRIS) · ownership partially visible via PECOS</div>
+          </div>
+          <div class="sc-fac-divider"></div>
+          <div class="sc-fac-row">
+            <div class="sc-fac-top"><span class="sc-fac-name">Engagement Recency</span><span class="sc-fac-pts">9 <span class="pts-max">/ 10</span></span></div>
+            <div class="bar-track"><div class="bar h" style="width:90%"></div></div>
+            <div class="sc-fac-note same">Active CMS cert · survey slightly past cycle (post-COVID backlog)</div>
+          </div>
+          <div class="sc-fac-divider"></div>
+          <div class="sc-fac-row">
+            <div class="sc-fac-top"><span class="sc-fac-name">Requalification History</span><span class="sc-fac-pts">10 <span class="pts-max">/ 10</span></span></div>
+            <div class="bar-track"><div class="bar h" style="width:100%"></div></div>
+            <div class="sc-fac-note prov">Provisional full credit — facility not yet in frank. network</div>
+          </div>
+        </div>
+
+        <div class="sc-foot base">
+          <div class="sc-foot-stamp">CMS Care Compare · OIG LEIE · SAM.gov · HCRIS · PECOS</div>
+          <div class="sc-foot-date">Data: March 2026</div>
+        </div>
+      </div><!-- /baseline card -->
+
+      <!-- ── CREDENTIALED CARD ──────────────────── -->
+      <div class="sc-card" style="background:var(--navy)">
+        <div class="sc-hdr cred">
+          <div class="frank-badge"><div class="bf">f.</div><div class="bs">★★★</div></div>
+          <div class="sc-hdr-label">Score 2 — After Credentialing</div>
+          <div class="sc-hdr-type">Full Credentialed FTI Score · Four-Tier Verified</div>
+          <div class="sc-score-row">
+            <div class="sc-num">79</div>
+            <div class="sc-denom">/ 100</div>
+          </div>
+          <div class="sc-tier-row">
+            <div class="sc-badge gold"><div class="dot"></div>Gold</div>
+            <span class="sc-status ver">✓ frank. Credentialed</span>
+          </div>
+        </div>
+
+        <div class="sc-ver">
+          <div class="sc-ver-lbl">✓ Independently Verified Signals</div>
+          <div class="sc-ver-item"><span class="vi-icon">✓</span><span>Regulatory history independently reviewed — IJ confirmed resolved, no undisclosed litigation</span></div>
+          <div class="sc-ver-item"><span class="vi-icon">✓</span><span>3 of 3 discharge planners gave unreserved referral endorsements — Category A references</span></div>
+          <div class="sc-ver-item"><span class="vi-icon">✓</span><span>Ownership structure fully mapped and transparent — PropCo confirmed at market rent</span></div>
+          <div class="sc-ver-item"><span class="vi-icon">✓</span><span>Direct care ratio independently verified at 66.2% — above network median</span></div>
+        </div>
+
+        <div class="sc-factors" style="background:transparent">
+          <div class="sc-fac-lbl dark">Factor Breakdown — Full Verified Scoring</div>
+
+          <div class="sc-fac-row">
+            <div class="sc-fac-top"><span class="sc-fac-name dark">Sector Tenure &amp; Track Record</span><span class="sc-fac-pts dark">16 <span class="pts-max dark">/ 20</span><span class="delta up">↑ +2</span></span></div>
+            <div class="bar-track dark"><div class="bar h" style="width:80%"></div></div>
+            <div class="sc-fac-note imp">References confirmed consistent management team 9 of 13 years. Stronger than PECOS showed.</div>
+          </div>
+          <div class="sc-fac-divider dark"></div>
+          <div class="sc-fac-row">
+            <div class="sc-fac-top"><span class="sc-fac-name dark">Regulatory Standing</span><span class="sc-fac-pts dark">15 <span class="pts-max dark">/ 25</span><span class="delta same">→ same</span></span></div>
+            <div class="bar-track dark"><div class="bar m" style="width:60%"></div></div>
+            <div class="sc-fac-note dark">Tier 3 found no undisclosed litigation. IJ resolution documented and accepted. Score confirmed.</div>
+          </div>
+          <div class="sc-fac-divider dark"></div>
+          <div class="sc-fac-row">
+            <div class="sc-fac-top"><span class="sc-fac-name dark">Human-Verified References</span><span class="sc-fac-pts dark">17 <span class="pts-max dark">/ 20</span><span class="delta up">↑ +7</span></span></div>
+            <div class="bar-track dark"><div class="bar h" style="width:85%"></div></div>
+            <div class="sc-fac-note imp">8 interviews completed. Discharge planners: "calls back within the hour." Largest single-factor gain.</div>
+          </div>
+          <div class="sc-fac-divider dark"></div>
+          <div class="sc-fac-row">
+            <div class="sc-fac-top"><span class="sc-fac-name dark">Financial Transparency</span><span class="sc-fac-pts dark">12 <span class="pts-max dark">/ 15</span><span class="delta up">↑ +3</span></span></div>
+            <div class="bar-track dark"><div class="bar h" style="width:80%"></div></div>
+            <div class="sc-fac-note imp">Single-entity structure confirmed clean. Related-party laundry vendor documented at market rate — not flagged.</div>
+          </div>
+          <div class="sc-fac-divider dark"></div>
+          <div class="sc-fac-row">
+            <div class="sc-fac-top"><span class="sc-fac-name dark">Engagement Recency</span><span class="sc-fac-pts dark">9 <span class="pts-max dark">/ 10</span><span class="delta same">→ same</span></span></div>
+            <div class="bar-track dark"><div class="bar h" style="width:90%"></div></div>
+            <div class="sc-fac-note dark">Confirmed active by reference interviews. Survey gap explained by COVID backlog, not operational lapse.</div>
+          </div>
+          <div class="sc-fac-divider dark"></div>
+          <div class="sc-fac-row">
+            <div class="sc-fac-top"><span class="sc-fac-name dark">Requalification History</span><span class="sc-fac-pts dark">10 <span class="pts-max dark">/ 10</span><span class="delta same">→ same</span></span></div>
+            <div class="bar-track dark"><div class="bar h" style="width:100%"></div></div>
+            <div class="sc-fac-note dark">Year 1 provisional full credit. First earned score due 12 months from credential issuance.</div>
+          </div>
+        </div>
+
+        <div class="sc-foot cred">
+          <div class="sc-foot-stamp">Tier 1–4 Verified · 8 Reference Interviews · PACER Clear</div>
+          <div class="sc-foot-date">Credentialed: April 2026</div>
+        </div>
+      </div><!-- /credentialed card -->
+
+    </div><!-- /cards-wrap -->
+
+    <!-- Bottom summary bar -->
+    <div class="bottom-bar">
+      <div class="bb-arrow">
+        <div class="bb-before">67</div>
+        <div class="bb-line"></div>
+        <div class="bb-after">79</div>
+      </div>
+      <div class="bb-text">
+        <strong>The 12-point gain wasn't manufactured. It was already there. Credentialing found it.</strong><br>
+        The public data told an incomplete story. A resolved IJ, moderate turnover, and a partially visible ownership chain produced a 67 — Silver, unverified, no badge. What credentialing revealed: a management team discharge planners <em>actually trust</em>, a clean financial structure, and a track record of responsiveness that CMS data cannot measure. That's a Gold credential. Same facility. More complete picture.
+      </div>
+      <div class="bb-delta">
+        <div class="bb-num">+12</div>
+        <div class="bb-lbl">Points Gained</div>
+        <div class="bb-tier">Silver → Gold</div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════════════ -->
+<!-- APPENDIX                                           -->
+<!-- ══════════════════════════════════════════════════ -->
+<section class="section alt" id="appendix">
+  <div class="container">
+    <div class="section-hdr">
+      <div class="part-label">Appendix</div>
+      <h2 class="section-title">Quick Reference</h2>
+    </div>
+    <div class="app-grid">
+      <div>
+        <h3 style="font-size:14px;font-weight:700;color:var(--navy);margin-bottom:14px">Mandatory Caps &amp; Auto Declines</h3>
+        <div class="tbl-wrap">
+          <table><thead><tr><th>Condition</th><th>Effect</th></tr></thead>
+          <tbody>
+            <tr class="warn-row"><td>Active OIG LEIE exclusion — any owner or entity</td><td>Auto Decline</td></tr>
+            <tr class="warn-row"><td>Active CMS payment suspension</td><td>Auto Decline</td></tr>
+            <tr><td>Special Focus Facility designation</td><td>Factor 2 capped at 5 pts</td></tr>
+            <tr><td>Active federal staffing violation (F725–F728)</td><td>Factor 2 capped at 12 pts</td></tr>
+            <tr><td>Direct care ratio below 50%</td><td>Factor 4 capped at 6 pts</td></tr>
+            <tr><td>Ownership disclosure discrepancy (Tier 4)</td><td>Factor 4 capped at 5 pts</td></tr>
+            <tr><td>Two+ affiliated facilities with 1-star rating</td><td>Factor 1 capped at 10 pts</td></tr>
+          </tbody></table>
+        </div>
+      </div>
+      <div>
+        <h3 style="font-size:14px;font-weight:700;color:var(--navy);margin-bottom:14px">Data Sources — Cost</h3>
+        <div class="tbl-wrap">
+          <table><thead><tr><th>Source</th><th>Used In</th><th>Cost</th></tr></thead>
+          <tbody>
+            <tr><td>CMS Care Compare</td><td>Both</td><td>Free</td></tr>
+            <tr><td>CMS HCRIS</td><td>Both</td><td>Free</td></tr>
+            <tr><td>OIG LEIE</td><td>Both</td><td>Free</td></tr>
+            <tr><td>SAM.gov</td><td>Both</td><td>Free</td></tr>
+            <tr><td>PECOS</td><td>Both</td><td>Free</td></tr>
+            <tr><td>State Medicaid exclusions</td><td>Credentialed</td><td>Free</td></tr>
+            <tr><td>PACER</td><td>Credentialed</td><td>$0.10/page</td></tr>
+            <tr><td>OpenCorporates</td><td>Credentialed</td><td>Free/API</td></tr>
+            <tr><td>Reference interviews</td><td>Credentialed</td><td>Analyst time</td></tr>
+          </tbody></table>
+        </div>
+      </div>
+    </div>
+    <div class="callout" style="margin-top:12px">
+      <div class="callout-bar gold"></div>
+      <div class="callout-body"><strong>The credential is not a reward for having a high CMS rating.</strong> It is a reward for inviting independent review and passing. A facility with an average CMS record that earns Gold through verified community relationships has demonstrated more than a facility with a perfect CMS record that has never been independently examined.</div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════════════ -->
+<!-- FOOTER                                             -->
+<!-- ══════════════════════════════════════════════════ -->
+<footer class="site-foot">
+  <p><strong>frank. · Be Straightforward.</strong></p>
+  <p>whatsfrank.com &nbsp;·&nbsp; hello@whatsfrank.com &nbsp;·&nbsp; © 2026 frank.</p>
+  <p style="margin-top:8px">FTI scores are derived from independently sourced data and do not constitute medical, legal, or financial advice. Confidential — not for distribution without written permission.</p>
+</footer>
+
+</body>
+</html>

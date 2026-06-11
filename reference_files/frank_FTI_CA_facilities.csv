@@ -1,0 +1,1163 @@
+CCN,Facility,City,State,CMS_Stars,Staff_Stars,QM_Stars,SFF_Status,Ownership,FTI_Base,Band_Base,FTI_Member,Band_Member
+55001,REDLANDS HEALTHCARE CENTER,REDLANDS,CA,5,2,4,,For profit - Limited Liability company,78.2,Gold,88.2,Platinum
+55002,COUNTRY MANOR HEALTHCARE,LAKE VIEW TERRACE,CA,2,5,1,,For profit - Limited Liability company,42.8,Bronze,52.8,Bronze
+55003,"EUREKA REHABILITATION & WELLNESS CENTER, LP",EUREKA,CA,1,1,3,,For profit - Individual,36,Not Credentialed,46,Bronze
+55008,EDGEMOOR HOSPITAL,SANTEE,CA,5,5,5,,Government - County,69.4,Silver,79.4,Gold
+55011,RIVER VIEW POST ACUTE,MODESTO,CA,2,3,4,,For profit - Limited Liability company,53.6,Bronze,63.6,Silver
+55013,EISENBERG VILLAGE,RESEDA,CA,4,5,4,,Non profit - Corporation,54.7,Bronze,64.7,Silver
+55014,FAIRFIELD POST-ACUTE REHAB,FAIRFIELD,CA,4,4,5,,For profit - Limited Liability company,75.6,Gold,85.6,Platinum
+55016,MOUNT SAN ANTONIO GARDENS,POMONA,CA,5,1,5,,Non profit - Corporation,55.9,Silver,65.9,Silver
+55017,REDWOOD GROVE POST ACUTE,SANTA CRUZ,CA,3,4,4,,For profit - Limited Liability company,62.9,Silver,72.9,Gold
+55022,Mary Health of the Sick Convalescent & Nursing Hos,Newbury Park,CA,5,5,5,,Non profit - Corporation,87.9,Platinum,97.9,Platinum
+55028,Los Banos Post Acute,LOS BANOS,CA,1,1,3,,For profit - Limited Liability company,44.9,Bronze,54.9,Bronze
+55032,THE EARLWOOD,TORRANCE,CA,1,2,4,,For profit - Limited Liability company,36.9,Not Credentialed,46.9,Bronze
+55034,MOTION PICTURE AND T.V. HOSP D/P SNF,WOODLAND HILLS,CA,2,3,4,,Non profit - Corporation,43.5,Bronze,53.5,Bronze
+55036,Maple Healthcare Center,LOS ANGELES,CA,1,3,3,,For profit - Limited Liability company,30.6,Not Credentialed,40.6,Bronze
+55039,GOOD SAMARITAN REHAB AND CARE CENTER,STOCKTON,CA,4,4,5,,For profit - Corporation,76.4,Gold,86.4,Platinum
+55041,The Beach Post-Acute,LONG BEACH,CA,3,3,4,,For profit - Limited Liability company,54.3,Bronze,64.3,Silver
+55042,ALTA VISTA HEALTHCARE & WELLNESS CENTRE,RIVERSIDE,CA,4,2,4,,For profit - Limited Liability company,69.9,Silver,79.9,Gold
+55045,RIVIERA HEALTHCARE CENTER,PICO RIVERA,CA,2,3,4,,For profit - Individual,55.9,Silver,65.9,Silver
+55047,PALMS CARE CENTER,CHOWCHILLA,CA,4,3,3,,For profit - Limited Liability company,65.2,Silver,75.2,Gold
+55049,PLEASANT HILL POST ACUTE,PLEASANT HILL,CA,4,3,5,,For profit - Limited Liability company,73.4,Gold,83.4,Gold
+55052,CALIFORNIA POST-ACUTE CARE,LYNWOOD,CA,1,3,1,SFF Candidate,For profit - Limited Liability company,28.3,Not Credentialed,38.3,Not Credentialed
+55056,"PINE GROVE HEALTHCARE & WELLNESS CENTRE, LP",SAN GABRIEL,CA,3,4,4,,For profit - Partnership,67.2,Silver,77.2,Gold
+55060,WESTWOOD POST ACUTE CARE,LOS ANGELES,CA,2,2,3,,For profit - Limited Liability company,40.1,Bronze,50.1,Bronze
+55064,COTTONWOOD CANYON HEALTHCARE CENTER,EL CAJON,CA,3,3,5,,For profit - Corporation,60.8,Silver,70.8,Gold
+55067,PALOMAR VISTA HEALTHCARE CENTER,ESCONDIDO,CA,2,4,4,,For profit - Corporation,60.5,Silver,70.5,Gold
+55070,SEACREST POST-ACUTE CARE  CENTER,SAN PEDRO,CA,2,4,5,,For profit - Corporation,28.6,Not Credentialed,38.6,Not Credentialed
+55072,ROSECRANS CARE CENTER,GARDENA,CA,3,3,2,,For profit - Corporation,47.1,Bronze,57.1,Silver
+55074,VILLA CORONADO D/P SNF,CORONADO,CA,5,5,4,,Non profit - Corporation,88.2,Platinum,98.2,Platinum
+55076,SPRING VALLEY POST ACUTE LLC,VICTORVILLE,CA,1,4,1,,For profit - Limited Liability company,26.1,Not Credentialed,36.1,Not Credentialed
+55077,CORAL COVE POST ACUTE,LONG BEACH,CA,1,3,4,SFF Candidate,For profit - Individual,35.5,Not Credentialed,45.5,Bronze
+55078,PARKWAY HILLS NURSING & REHABILITATION,LA MESA,CA,3,3,3,,For profit - Limited Liability company,58.9,Silver,68.9,Silver
+55079,Mission View Health Center,San Luis Obispo,CA,5,5,5,,For profit - Corporation,92.8,Platinum,100,Platinum
+55084,RIVERBANK POST-ACUTE,RIVERBANK,CA,1,2,4,,For profit - Limited Liability company,35.4,Not Credentialed,45.4,Bronze
+55085,MORAGA POST ACUTE,MORAGA,CA,5,1,5,,For profit - Limited Liability company,76.9,Gold,86.9,Platinum
+55092,YUBA CITY POST ACUTE,YUBA CITY,CA,5,3,5,,For profit - Limited Liability company,79.5,Gold,89.5,Platinum
+55093,SOUTH MARIN HEALTH & WELLNESS CENTER,GREENBRAE,CA,4,4,5,,For profit - Limited Liability company,76.2,Gold,86.2,Platinum
+55099,Creekside Healthcare Center,SAN PABLO,CA,5,4,3,,For profit - Partnership,73.9,Gold,83.9,Gold
+55104,SUNSET MANOR CONV HOSP,EL MONTE,CA,3,3,4,,For profit - Limited Liability company,61.7,Silver,71.7,Gold
+55105,ROYAL VISTA CARE CENTER,SAN GABRIEL,CA,1,1,3,,For profit - Limited Liability company,33.8,Not Credentialed,43.8,Bronze
+55107,BANCROFT HEALTHCARE CENTER,SAN LEANDRO,CA,4,1,5,,For profit - Corporation,50.5,Bronze,60.5,Silver
+55109,DRIFTWOOD HEALTHCARE CENTER - SANTA CRUZ,SANTA CRUZ,CA,3,4,4,,For profit - Limited Liability company,64.8,Silver,74.8,Gold
+55111,FOUNTAIN VIEW SUBACUTE AND NURSING CENTER,LOS ANGELES,CA,3,2,5,,For profit - Limited Liability company,55.8,Silver,65.8,Silver
+55114,ARBOR HILLS NURSING CENTER,LA MESA,CA,3,2,5,,For profit - Limited Liability company,59.8,Silver,69.8,Silver
+55115,HOLLENBECK PALMS,LOS ANGELES,CA,4,5,4,,Non profit - Corporation,72.5,Gold,82.5,Gold
+55116,LINDA MAR CARE CENTER,PACIFICA,CA,5,4,5,,For profit - Corporation,83.7,Gold,93.7,Platinum
+55119,WEST PICO TERRACE HEALTHCARE & WELLNESS CENTRE LP,LOS ANGELES,CA,4,2,5,,For profit - Partnership,69.3,Silver,79.3,Gold
+55121,PELICAN RIDGE POST ACUTE,NEWPORT BEACH,CA,2,2,4,,For profit - Limited Liability company,56.2,Silver,66.2,Silver
+55123,BEACHSIDE POST ACUTE,LONG BEACH,CA,4,3,5,,For profit - Corporation,75,Gold,85,Platinum
+55126,CHINO VALLEY HEALTH CARE CENTE,POMONA,CA,3,4,5,,For profit - Limited Liability company,62.4,Silver,72.4,Gold
+55129,Grand Terrace Health Care Center,Grand Terrace,CA,4,4,4,,For profit - Corporation,73.8,Gold,83.8,Gold
+55135,MONTROSE HEALTHCARE CENTER,MONTROSE,CA,4,3,4,,For profit - Limited Liability company,69.1,Silver,79.1,Gold
+55136,BERKLEY WEST HEALTHCARE CENTER,SANTA MONICA,CA,3,3,5,,For profit - Corporation,55,Silver,65,Silver
+55141,Madera Post Acute Center,EL MONTE,CA,1,3,4,,For profit - Corporation,40,Bronze,50,Bronze
+55142,MAGNOLIA GARDENS CONVALESCENT HOSPITAL,GRANADA HILLS,CA,2,4,4,,For profit - Corporation,57.4,Silver,67.4,Silver
+55146,NORTH VALLEY NURSING CENTER,TUJUNGA,CA,1,4,4,,For profit - Limited Liability company,44.3,Bronze,54.3,Bronze
+55147,MADERA REHABILITATION & NURSING CENTER,MADERA,CA,2,3,5,,For profit - Limited Liability company,44.8,Bronze,54.8,Bronze
+55150,DIABLO VALLEY POST ACUTE,CONCORD,CA,5,4,5,,For profit - Limited Liability company,84.3,Gold,94.3,Platinum
+55153,MONTEBELLO CARE CENTER,MONTEBELLO,CA,1,2,3,,For profit - Limited Liability company,35.3,Not Credentialed,45.3,Bronze
+55155,OCEAN POINTE HEALTHCARE CENTER,SANTA MONICA,CA,2,3,3,,For profit - Individual,46.1,Bronze,56.1,Silver
+55156,ST PAUL'S TOWERS,OAKLAND,CA,5,5,5,,Non profit - Corporation,87.2,Platinum,97.2,Platinum
+55157,VIRGIL REHABILITATION & SKILLED NURSING CENTER,LOS ANGELES,CA,3,3,5,,For profit - Corporation,44.3,Bronze,54.3,Bronze
+55160,"PAVILION ON PICO HEALTHCARE & WELLNESS CENTRE, LP",LOS ANGELES,CA,4,3,5,,For profit - Partnership,67.2,Silver,77.2,Gold
+55161,GARDEN CREST REHABILITATION CENTER,LOS ANGELES,CA,2,1,4,,For profit - Corporation,50.2,Bronze,60.2,Silver
+55162,MONTEREY PARK CONV HOSP,MONTEREY PARK,CA,4,3,5,,For profit - Limited Liability company,73.3,Gold,83.3,Gold
+55163,"MONTECITO HEIGHTS HEALTHCARE & WELLNESS CENTRE, LP",LOS ANGELES,CA,3,1,4,,For profit - Individual,63.2,Silver,73.2,Gold
+55167,VERNON HEALTHCARE CENTER,LOS ANGELES,CA,1,3,4,,For profit - Limited Liability company,33.9,Not Credentialed,43.9,Bronze
+55168,SOCAL POST-ACUTE CARE,WHITTIER,CA,4,3,5,,For profit - Limited Liability company,70,Gold,80,Gold
+55169,JEWISH HOME & REHAB CENTER D/P SNF,SAN FRANCISCO,CA,3,5,4,,Non profit - Corporation,66.9,Silver,76.9,Gold
+55170,PICO RIVERA HEALTHCARE CENTER,PICO RIVERA,CA,3,3,4,,For profit - Corporation,57.1,Silver,67.1,Silver
+55173,FOLSOM CARE CENTER,FOLSOM,CA,5,5,5,,For profit - Corporation,87.8,Platinum,97.8,Platinum
+55175,LAWTON SKILLED NURSING & REHABILITATION CENTER,SAN FRANCISCO,CA,5,4,5,,For profit - Limited Liability company,83,Gold,93,Platinum
+55181,SAN GABRIEL CONV CENTER,ROSEMEAD,CA,2,2,3,,For profit - Limited Liability company,49.9,Bronze,59.9,Silver
+55182,LEMON GROVE CARE AND REHABILITATION CENTER,LEMON GROVE,CA,3,4,5,,For profit - Corporation,63.6,Silver,73.6,Gold
+55183,HERITAGE GARDENS HEALTH CARE CENTER,LOMA LINDA,CA,3,1,5,,For profit - Corporation,39,Not Credentialed,49,Bronze
+55185,GARDEN CITY HEALTHCARE CENTER,MODESTO,CA,1,2,3,,For profit - Limited Liability company,32.5,Not Credentialed,42.5,Bronze
+55187,GARDEN VIEW POST ACUTE REHABILITATION,BALDWIN PARK,CA,4,3,5,,For profit - Limited Liability company,74.7,Gold,84.7,Gold
+55188,BROOKSIDE SKILLED NURSING HOSPITAL,SAN MATEO,CA,5,5,3,,Non profit - Corporation,77.7,Gold,87.7,Platinum
+55189,GREENFIELD CARE CENTER OF FAIRFIELD,FAIRFIELD,CA,,,,SFF,For profit - Limited Liability company,18.8,Not Credentialed,28.8,Not Credentialed
+55191,GOLDEN MADERA CARE CENTER,MADERA,CA,4,4,4,,For profit - Limited Liability company,62.1,Silver,72.1,Gold
+55192,PROVIDENCE ST ELIZABETH CARE CENTER,NORTH HOLLYWOOD,CA,2,3,5,,For profit - Limited Liability company,44.7,Bronze,54.7,Bronze
+55196,MARYCREST MANOR,CULVER CITY,CA,5,4,5,,Non profit - Corporation,84,Gold,94,Platinum
+55199,HORIZON HEALTH & SUBACUTE CENTER,FRESNO,CA,2,4,4,,For profit - Limited Liability company,58,Silver,68,Silver
+55201,OAK GROVE POST ACUTE,STOCKTON,CA,1,3,1,,For profit - Limited Liability company,21.2,Not Credentialed,31.2,Not Credentialed
+55202,ROSEMEAD HEALTHCARE CENTER,EL MONTE,CA,1,2,2,,For profit - Limited Liability company,31.4,Not Credentialed,41.4,Bronze
+55203,SUNNY VILLAGE CARE CENTER,ALHAMBRA,CA,2,4,2,,For profit - Corporation,50.8,Bronze,60.8,Silver
+55204,OAKWOOD GARDENS CARE CENTER,FRESNO,CA,4,2,4,,For profit - Corporation,68.9,Silver,78.9,Gold
+55206,PLAZA HEALTHCARE CENTER,SANTA ANA,CA,1,3,,,For profit - Limited Liability company,27.2,Not Credentialed,37.2,Not Credentialed
+55208,"SEAVIEW REHABILITATION & WELLNESS CENTER, LP",EUREKA,CA,3,2,4,,For profit - Corporation,60.3,Silver,70.3,Gold
+55210,THE TERRACES AT LOS ALTOS HEALTH FACILITY,LOS ALTOS,CA,4,4,5,,Non profit - Corporation,75.5,Gold,85.5,Platinum
+55211,IDYLWOOD CARE CENTER,SUNNYVALE,CA,5,5,2,,For profit - Limited Liability company,67.6,Silver,77.6,Gold
+55212,THE VINEYARDS HEALTHCARE CENTER,LIVERMORE,CA,5,3,5,,For profit - Corporation,82.8,Gold,92.8,Platinum
+55213,RIALTO POST ACUTE CENTER,RIALTO,CA,2,3,5,,For profit - Corporation,49.2,Bronze,59.2,Silver
+55215,OAKLAND HEALTHCARE & WELLNESS CENTER,OAKLAND,CA,5,4,5,,For profit - Corporation,81,Gold,91,Platinum
+55222,SPRINGS ROAD HEALTHCARE,VALLEJO,CA,5,4,5,,For profit - Limited Liability company,71.9,Gold,81.9,Gold
+55223,SAN JACINTO VALLEY POST ACUTE,HEMET,CA,5,3,5,,For profit - Limited Liability company,80.5,Gold,90.5,Platinum
+55237,VICTORIA HEALTHCARE AND REHABILITATION CENTER,COSTA MESA,CA,5,4,3,,For profit - Corporation,77.8,Gold,87.8,Platinum
+55239,EAST BAY POST-ACUTE,CASTRO VALLEY,CA,2,3,5,,For profit - Corporation,55.6,Silver,65.6,Silver
+55240,WATSONVILLE NURSING CENTER,WATSONVILLE,CA,3,4,4,,For profit - Limited Liability company,59.2,Silver,69.2,Silver
+55241,WILLOW PASS HEALTHCARE CENTER,CONCORD,CA,3,3,5,,For profit - Corporation,38.8,Not Credentialed,48.8,Bronze
+55242,FAIRMONT REHABILITATION HOSPITAL,LODI,CA,4,4,5,,For profit - Corporation,76.4,Gold,86.4,Platinum
+55247,COUNTRY OAKS CARE CENTER,POMONA,CA,2,3,5,,For profit - Limited Liability company,50.4,Bronze,60.4,Silver
+55249,MERCED NURSING & REHABILITATION CTR,MERCED,CA,4,4,5,,For profit - Corporation,73.9,Gold,83.9,Gold
+55252,"ORANGE HEALTHCARE & WELLNESS CENTRE, LLC",ORANGE,CA,4,3,5,,For profit - Limited Liability company,72.3,Gold,82.3,Gold
+55253,ST. JOHN OF GOD RETIREMENT,LOS ANGELES,CA,2,2,4,,Non profit - Corporation,45,Bronze,55,Silver
+55255,CORONA HEALTH CARE CENTER,CORONA,CA,2,4,4,,For profit - Limited Liability company,60.3,Silver,70.3,Gold
+55256,Lompoc Valley Medical Center Comprehensive Care Ce,Lompoc,CA,5,3,4,,For profit - Individual,76.5,Gold,86.5,Platinum
+55258,Community Subacute and Transitional Care Center,FRESNO,CA,5,4,5,,Non profit - Corporation,68.1,Silver,78.1,Gold
+55259,MONROVIA POST ACUTE,DUARTE,CA,3,4,5,,For profit - Limited Liability company,66.6,Silver,76.6,Gold
+55261,PILGRIM PLACE HEALTH SERVICES CENTER,CLAREMONT,CA,3,4,5,,Non profit - Corporation,66.3,Silver,76.3,Gold
+55262,LOMITA POST-ACUTE CARE CENTER,LOMITA,CA,3,3,5,,For profit - Individual,66.4,Silver,76.4,Gold
+55268,SONOMA POST ACUTE,SONOMA,CA,3,3,5,,For profit - Corporation,62.9,Silver,72.9,Gold
+55271,LA SIERRA CARE CENTER,MERCED,CA,3,3,3,,For profit - Corporation,59.2,Silver,69.2,Silver
+55276,MISSION VALLEY POST ACUTE,FREMONT,CA,5,3,5,,For profit - Limited Liability company,83,Gold,93,Platinum
+55280,CENTRAL GARDENS POST ACUTE,SAN FRANCISCO,CA,5,4,5,,For profit - Limited Liability company,81.9,Gold,91.9,Platinum
+55282,POMONA VISTA CARE CENTER,POMONA,CA,3,4,5,,For profit - Limited Liability company,60.6,Silver,70.6,Gold
+55283,JOHN C. FREMONT HEALTHCARE DISTRICT DP/SNF,MARIPOSA,CA,5,1,5,,Government - Hospital district,59.5,Silver,69.5,Silver
+55286,KEARNY MESA CONVALESCENT AND NURSING HOME,SAN DIEGO,CA,5,3,5,,For profit - Limited Liability company,79.2,Gold,89.2,Platinum
+55287,VALLEY PALMS CARE CENTER,N HOLLYWOOD,CA,1,3,4,,For profit - Limited Liability company,43,Bronze,53,Bronze
+55288,AUTUMN HILLS HEALTH CARE CENTER,GLENDALE,CA,2,4,4,,For profit - Corporation,57,Silver,67,Silver
+55289,LODI CREEK POST ACUTE,LODI,CA,3,3,4,,For profit - Limited Liability company,63.1,Silver,73.1,Gold
+55292,SHIELDS RICHMOND NURSING CENTER,RICHMOND,CA,5,5,5,,For profit - Corporation,80.9,Gold,90.9,Platinum
+55293,SANTA ANITA CONVALESCENT HOSPITAL,TEMPLE CITY,CA,1,3,2,SFF Candidate,For profit - Corporation,28.5,Not Credentialed,38.5,Not Credentialed
+55296,CEDARWOOD POST ACUTE,SACRAMENTO,CA,4,3,5,,For profit - Corporation,68.9,Silver,78.9,Gold
+55297,THE SPRINGS POST-ACUTE,NORWALK,CA,2,2,5,,For profit - Limited Liability company,49.3,Bronze,59.3,Silver
+55298,FALLBROOK SKILLED NURSING,FALLBROOK,CA,4,3,4,,For profit - Limited Liability company,71.1,Gold,81.1,Gold
+55299,Loma Linda Post Acute,Loma Linda,CA,4,2,3,,For profit - Limited Liability company,65.2,Silver,75.2,Gold
+55303,CANTERBURY WOODS,PACIFIC GROVE,CA,5,5,5,,Non profit - Corporation,65.9,Silver,75.9,Gold
+55304,BROOKSIDE CARE CENTER,STOCKTON,CA,1,3,4,,For profit - Limited Liability company,48,Bronze,58,Silver
+55305,SHERWOOD HEALTHCARE CENTER,SACRAMENTO,CA,5,3,5,,For profit - Limited Liability company,74.6,Gold,84.6,Gold
+55307,"Desert Canyon Post Acute, LLC",LANCASTER,CA,1,4,4,,For profit - Limited Liability company,49.3,Bronze,59.3,Silver
+55308,Elk Grove Post Acute,ELK GROVE,CA,2,4,5,,For profit - Limited Liability company,55.1,Silver,65.1,Silver
+55310,MARIN POST ACUTE,SAN RAFAEL,CA,2,1,5,,For profit - Limited Liability company,54.8,Bronze,64.8,Silver
+55311,KATHERINE HEALTHCARE,SALINAS,CA,3,4,3,,For profit - Corporation,59.3,Silver,69.3,Silver
+55315,GRANT CUESTA SUB-ACUTE AND REHABILITATION CENTER,MOUNTAIN VIEW,CA,2,4,5,,For profit - Limited Liability company,55.4,Silver,65.4,Silver
+55316,MOUNTAIN VIEW HEALTHCARE CENTER,MOUNTAIN VIEW,CA,3,3,5,,For profit - Limited Liability company,59.6,Silver,69.6,Silver
+55318,SKYLINE HEALTHCARE CENTER - SAN JOSE,SAN JOSE,CA,1,4,4,,For profit - Partnership,46.6,Bronze,56.6,Silver
+55322,THE PAVILION AT OCEAN POINT,SAN DIEGO,CA,1,1,3,,For profit - Limited Liability company,42.9,Bronze,52.9,Bronze
+55328,UNIVERSITY CARE CENTER,SAN DIEGO,CA,5,2,5,,For profit - Corporation,76.7,Gold,86.7,Platinum
+55329,VILLA SERENA HEALTHCARE CENTER,LONG BEACH,CA,4,3,4,,For profit - Limited Liability company,65.3,Silver,75.3,Gold
+55330,ADVANCED REHAB CENTER OF TUSTIN,SANTA ANA,CA,1,3,3,,For profit - Limited Liability company,35.5,Not Credentialed,45.5,Bronze
+55331,"SAN RAFAEL HEALTHCARE & WELLNESS CENTER, LP",SAN RAFAEL,CA,2,3,3,,For profit - Limited Liability company,45.7,Bronze,55.7,Silver
+55335,LA PALOMA HEALTHCARE CENTER,OCEANSIDE,CA,5,2,5,,For profit - Limited Liability company,77.4,Gold,87.4,Platinum
+55338,SAGE POST ACUTE,HAYWARD,CA,3,4,2,,For profit - Individual,47,Bronze,57,Silver
+55341,Pasadena Palace TCU,PASADENA,CA,1,4,1,,For profit - Limited Liability company,30.9,Not Credentialed,40.9,Bronze
+55342,"Thousand Oaks Post Acute, LLC",Thousand Oaks,CA,3,3,4,,For profit - Limited Liability company,58,Silver,68,Silver
+55344,CLAREMONT HEIGHTS POST ACUTE,CLAREMONT,CA,2,2,5,,For profit - Corporation,52,Bronze,62,Silver
+55350,CULVER WEST HEALTH CENTER,LOS ANGELES,CA,2,1,3,,For profit - Limited Liability company,41.9,Bronze,51.9,Bronze
+55353,SHORELINE HEALTHCARE CENTER,LONG BEACH,CA,2,3,5,,For profit - Corporation,50.5,Bronze,60.5,Silver
+55356,OCEANVIEW POST ACUTE,PACIFIC GROVE,CA,3,4,4,,For profit - Limited Liability company,61.6,Silver,71.6,Gold
+55360,OAKPARK HEALTHCARE CENTER,TUJUNGA,CA,4,5,4,,For profit - Limited Liability company,72.5,Gold,82.5,Gold
+55361,VISTA PACIFICA CONVALESCENT HOSPITAL,JURUPA VALLEY,CA,4,4,5,,For profit - Corporation,47.4,Bronze,57.4,Silver
+55364,LONG BEACH HEALTHCARE CENTER,LONG BEACH,CA,1,3,4,,For profit - Limited Liability company,39.5,Not Credentialed,49.5,Bronze
+55367,MONROVIA GARDENS HEALTHCARE CENTER,MONROVIA,CA,1,2,3,,For profit - Limited Liability company,38.7,Not Credentialed,48.7,Bronze
+55372,VALLEY VIEW POST ACUTE,EL MONTE,CA,2,2,4,,For profit - Limited Liability company,48.8,Bronze,58.8,Silver
+55374,Upland Rehabilitation and Care Center,Upland,CA,5,4,5,,For profit - Corporation,84.4,Gold,94.4,Platinum
+55376,HUNTINGTON DRIVE HEALTH AND REHABILITATION CENTER,ARCADIA,CA,3,4,5,,For profit - Limited Liability company,64.6,Silver,74.6,Gold
+55387,EDGEWATER SKILLED NURSING CENTER,LONG BEACH,CA,2,3,3,,For profit - Corporation,39.8,Not Credentialed,49.8,Bronze
+55388,SAN JOSE HEALTHCARE & WELLNESS CENTER,SAN JOSE,CA,4,4,5,,For profit - Limited Liability company,73.6,Gold,83.6,Gold
+55394,CLAREMONT CARE CENTER,POMONA,CA,4,3,5,,For profit - Partnership,72.9,Gold,82.9,Gold
+55401,MEADOWBROOK POST ACUTE,HEMET,CA,2,1,5,,For profit - Limited Liability company,22.1,Not Credentialed,32.1,Not Credentialed
+55402,River City Post Acute,CARMICHAEL,CA,1,2,3,,For profit - Corporation,39.9,Not Credentialed,49.9,Bronze
+55407,CUPERTINO HEALTHCARE & WELLNESS CENTER,CUPERTINO,CA,3,3,3,,For profit - Limited Liability company,60.3,Silver,70.3,Gold
+55408,BELLFLOWER POST ACUTE,BELLFLOWER,CA,2,3,3,,For profit - Limited Liability company,54.4,Bronze,64.4,Silver
+55409,COMMUNITY CARE AND REHABILITATION CENTER,RIVERSIDE,CA,3,4,5,,For profit - Limited Liability company,69.8,Silver,79.8,Gold
+55410,BRIGHTON POST ACUTE,HANFORD,CA,5,2,5,,For profit - Partnership,73,Gold,83,Gold
+55412,VACAVILLE RANCH POST ACUTE,VACAVILLE,CA,4,4,3,,For profit - Corporation,57.5,Silver,67.5,Silver
+55417,SAYLOR LANE HEALTHCARE CENTER,SACRAMENTO,CA,3,3,4,,For profit - Limited Liability company,58.8,Silver,68.8,Silver
+55423,"MANNING GARDENS CARE CENTER, INC",FRESNO,CA,5,5,4,,For profit - Corporation,60.2,Silver,70.2,Gold
+55430,WHITTIER HILLS HEALTH CARE CTR,WHITTIER,CA,2,3,4,,For profit - Limited Liability company,56.3,Silver,66.3,Silver
+55434,HAYWARD GARDENS POST ACUTE,HAYWARD,CA,4,3,5,,For profit - Partnership,65.9,Silver,75.9,Gold
+55435,THE VILLAS AT SARATOGA SKILLED NSG & ASSISTED LVG,SARATOGA,CA,2,3,4,,For profit - Limited Liability company,49.4,Bronze,59.4,Silver
+55438,THE GROVE POST-ACUTE,WOODLAND,CA,3,4,5,,For profit - Limited Liability company,67.6,Silver,77.6,Gold
+55441,IVY CREEK HEALTHCARE & WELLNESS CENTRE,SAN GABRIEL,CA,3,4,4,,For profit - Corporation,67.8,Silver,77.8,Gold
+55443,WEST VALLEY POST ACUTE,WEST HILLS,CA,2,3,5,,For profit - Limited Liability company,47.9,Bronze,57.9,Silver
+55446,ROCK CREEK CARE CENTER,AUBURN,CA,4,3,5,,For profit - Limited Liability company,72.7,Gold,82.7,Gold
+55448,DINUBA HEALTHCARE,DINUBA,CA,4,3,3,,For profit - Limited Liability company,65.7,Silver,75.7,Gold
+55449,COVINA REHABILITATION CENTER,COVINA,CA,2,2,3,,For profit - Limited Liability company,38.9,Not Credentialed,48.9,Bronze
+55454,VINEYARDS AT FOWLER,FOWLER,CA,2,2,3,,For profit - Limited Liability company,50.5,Bronze,60.5,Silver
+55457,INTERCOMMUNITY HEALTHCARE & REHABILITATION CENTER,NORWALK,CA,2,2,3,,For profit - Individual,45.4,Bronze,55.4,Silver
+55459,BUENA VISTA CARE CENTER,ANAHEIM,CA,3,3,4,,For profit - Corporation,63.6,Silver,73.6,Gold
+55461,CALIFORNIA POST ACUTE,LOS ANGELES,CA,2,2,5,SFF Candidate,For profit - Individual,36.4,Not Credentialed,46.4,Bronze
+55462,HAZEL HAWKINS MEMORIAL HOSPITAL D/P SNF,HOLLISTER,CA,4,5,4,,Government - Hospital district,73.4,Gold,83.4,Gold
+55466,THE SEQUOIAS,PORTOLA VALLEY,CA,5,5,5,,Non profit - Corporation,84.1,Gold,94.1,Platinum
+55473,NEW VISTA POST-ACUTE CARE CENTER,LOS ANGELES,CA,1,1,4,,For profit - Limited Liability company,18.3,Not Credentialed,28.3,Not Credentialed
+55474,WOODCREST POST ACUTE & REHABILITATION,RIVERSIDE,CA,3,2,4,,For profit - Corporation,57.5,Silver,67.5,Silver
+55475,MAIN WEST POSTACUTE CARE,TURLOCK,CA,4,3,4,,For profit - Corporation,72.8,Gold,82.8,Gold
+55480,THE CALIFORNIAN PASADENA HEALTHCARE,PASADENA,CA,2,2,4,,For profit - Corporation,53.5,Bronze,63.5,Silver
+55481,VIENNA NURSING AND REHABILITATION CENTER,LODI,CA,4,4,4,,For profit - Corporation,76,Gold,86,Platinum
+55488,LA MESA HEALTHCARE CENTER,LA MESA,CA,5,3,5,,For profit - Limited Liability company,79.7,Gold,89.7,Platinum
+55489,SHASTA VIEW CARE CENTER,RED BLUFF,CA,1,1,4,,For profit - Limited Liability company,29.9,Not Credentialed,39.9,Not Credentialed
+55491,OAK RIDGE HEALTHCARE CENTER,ROSEVILLE,CA,5,4,5,,For profit - Limited Liability company,83.1,Gold,93.1,Platinum
+55493,MID-TOWN OAKS POST-ACUTE,SACRAMENTO,CA,4,3,5,,For profit - Limited Liability company,65.9,Silver,75.9,Gold
+55497,THE PINES AT PLACERVILLE HEALTHCARE CENTER,PLACERVILLE,CA,2,3,4,,For profit - Limited Liability company,57.2,Silver,67.2,Silver
+55499,ROCKY POINT CARE CENTER,LAKEPORT,CA,3,3,5,,For profit - Limited Liability company,66.2,Silver,76.2,Gold
+55500,Valley Vista Post Acute,ESCONDIDO,CA,4,4,5,,For profit - Limited Liability company,73.9,Gold,83.9,Gold
+55504,"OVERLAND TERRACE HEALTHCARE & WELLNESS CENTRE, LP",LOS ANGELES,CA,3,3,5,,For profit - Partnership,63.4,Silver,73.4,Gold
+55505,ARROYO VISTA NURSING CENTER,SAN DIEGO,CA,5,3,5,,For profit - Corporation,78.4,Gold,88.4,Platinum
+55508,JACOB HEALTHCARE CENTER,SAN DIEGO,CA,5,2,5,,For profit - Limited Liability company,78.2,Gold,88.2,Platinum
+55510,REDDING POST ACUTE,REDDING,CA,5,2,5,,For profit - Corporation,80.8,Gold,90.8,Platinum
+55512,WOLF CREEK CARE CENTER,GRASS VALLEY,CA,4,3,5,,For profit - Limited Liability company,71.5,Gold,81.5,Gold
+55516,CHICO TERRACE CARE CENTER,CHICO,CA,2,3,4,,For profit - Partnership,46.1,Bronze,56.1,Silver
+55517,WOODLANDS HEALTHCARE CENTER,LOS GATOS,CA,5,3,3,,For profit - Limited Liability company,74.2,Gold,84.2,Gold
+55518,NEWPORT NURSING AND REHABILITATION CENTER,NEWPORT BEACH,CA,4,4,4,,For profit - Limited Liability company,75,Gold,85,Platinum
+55519,DOWNEY POST ACUTE,DOWNEY,CA,4,3,5,,For profit - Limited Liability company,69.8,Silver,79.8,Gold
+55523,GLENDALE POST ACUTE CENTER,GLENDALE,CA,1,2,3,,For profit - Corporation,29.2,Not Credentialed,39.2,Not Credentialed
+55525,CRENSHAW NURSING HOME,LOS ANGELES,CA,2,3,3,,For profit - Limited Liability company,40.9,Bronze,50.9,Bronze
+55526,INGLEWOOD HEALTH CARE CENTER,INGLEWOOD,CA,2,3,5,,For profit - Limited Liability company,50.4,Bronze,60.4,Silver
+55527,LOS PALOS POST-ACUTE CARE CENTER,SAN PEDRO,CA,2,4,4,,For profit - Corporation,54.4,Bronze,64.4,Silver
+55531,BEACHSIDE POST ACUTE,TORRANCE,CA,3,4,5,,For profit - Limited Liability company,59.4,Silver,69.4,Silver
+55534,THE REUTLINGER COMMUNITY,DANVILLE,CA,4,4,3,,Non profit - Corporation,69.9,Silver,79.9,Gold
+55538,BONNIE BRAE SKILLED NURSING,LOS ANGELES,CA,3,1,4,,For profit - Corporation,60.4,Silver,70.4,Gold
+55539,ARTESIA CHRISTIAN HOME INC.,ARTESIA,CA,2,1,5,,Non profit - Corporation,39.4,Not Credentialed,49.4,Bronze
+55540,SANTA MONICA HEALTH CARE CENTER,SANTA MONICA,CA,3,4,3,,For profit - Partnership,58.3,Silver,68.3,Silver
+55541,ROYAL TERRACE HEALTHCARE,DUARTE,CA,4,2,5,,For profit - Limited Liability company,48.8,Bronze,58.8,Silver
+55542,MISSION CARE CENTER,RIVERSIDE,CA,5,2,5,,For profit - Limited Liability company,60.4,Silver,70.4,Gold
+55544,HARVARD CREEK POST ACUTE,COVINA,CA,5,3,5,,For profit - Limited Liability company,79.5,Gold,89.5,Platinum
+55548,PASADENA PARK HEALTHCARE AND WELLNESS CENTER,PASADENA,CA,3,1,5,,For profit - Limited Liability company,61.2,Silver,71.2,Gold
+55551,SEQUOIA TRANSITIONAL CARE,PORTERVILLE,CA,4,3,5,,For profit - Limited Liability company,66.1,Silver,76.1,Gold
+55557,Creekside Post Acute,Yucaipa,CA,3,2,3,,For profit - Limited Liability company,60,Silver,70,Gold
+55559,BAY CREST CARE CENTER,TORRANCE,CA,1,2,2,SFF Candidate,For profit - Limited Liability company,21.7,Not Credentialed,31.7,Not Credentialed
+55562,NILES CANYON POST ACUTE,FREMONT,CA,5,3,4,,For profit - Limited Liability company,74.8,Gold,84.8,Gold
+55563,Santa Maria Post Acute,Santa Maria,CA,3,3,4,,For profit - Limited Liability company,59.9,Silver,69.9,Silver
+55565,Waterman Canyon Post Acute,San Bernardino,CA,4,2,4,,For profit - Limited Liability company,69.3,Silver,79.3,Gold
+55566,Coastal View Healthcare Center,Ventura,CA,5,4,5,,For profit - Limited Liability company,79.3,Gold,89.3,Platinum
+55568,SIERRA VALLEY REHAB CENTER,PORTERVILLE,CA,3,3,4,,For profit - Limited Liability company,59.6,Silver,69.6,Silver
+55570,ST ELIZABETH HEALTHCARE CENTER,FULLERTON,CA,3,4,4,,For profit - Corporation,68.8,Silver,78.8,Gold
+55571,BUENA PARK NURSING CENTER,BUENA PARK,CA,2,4,4,,For profit - Limited Liability company,63.8,Silver,73.8,Gold
+55573,KINGSBURG CENTER,KINGSBURG,CA,1,4,4,,For profit - Limited Liability company,52.8,Bronze,62.8,Silver
+55575,PACIFIC HAVEN SUBACUTE AND HEALTHCARE CENTER,GARDEN GROVE,CA,4,3,5,,For profit - Limited Liability company,75.4,Gold,85.4,Platinum
+55581,JURUPA HILLS POST ACUTE,RIVERSIDE,CA,2,2,3,,For profit - Limited Liability company,41.6,Bronze,51.6,Bronze
+55585,CAPISTRANO BEACH CARE CENTER,DANA POINT,CA,2,1,5,,For profit - Limited Liability company,55.6,Silver,65.6,Silver
+55597,Maywood Acres Healthcare,Oxnard,CA,5,3,3,,For profit - Limited Liability company,74.4,Gold,84.4,Gold
+55598,THE BRADLEY GARDENS,SAN JACINTO,CA,3,3,4,,For profit - Limited Liability company,47.8,Bronze,57.8,Silver
+55601,PARKVIEW JULIAN HEALTHCARE CENTER,BAKERSFIELD,CA,1,1,2,,For profit - Limited Liability company,25.4,Not Credentialed,35.4,Not Credentialed
+55604,VISALIA POST ACUTE,VISALIA,CA,3,3,5,,For profit - Limited Liability company,64.8,Silver,74.8,Gold
+55608,PRIMROSE POST-ACUTE,INGLEWOOD,CA,2,1,5,,For profit - Limited Liability company,49.6,Bronze,59.6,Silver
+55612,FEATHER RIVER CARE CENTER,OROVILLE,CA,1,2,2,,For profit - Limited Liability company,26.4,Not Credentialed,36.4,Not Credentialed
+55617,PASADENA GROVE HEALTH CENTER,PASADENA,CA,2,2,3,,For profit - Limited Liability company,44.6,Bronze,54.6,Bronze
+55619,LAS COLINAS POST ACUTE,ONTARIO,CA,2,2,3,,For profit - Limited Liability company,47.5,Bronze,57.5,Silver
+55622,BONITA HILLS POST ACUTE,LA HABRA,CA,3,3,5,,For profit - Limited Liability company,65.9,Silver,75.9,Gold
+55626,HEALTHCARE CENTRE OF FRESNO,FRESNO,CA,2,4,4,,For profit - Individual,49.6,Bronze,59.6,Silver
+55632,GROSSMONT POST ACUTE CARE,LA MESA,CA,5,4,5,,For profit - Corporation,76.6,Gold,86.6,Platinum
+55640,GRASS VALLEY HEALTHCARE CENTER,GRASS VALLEY,CA,3,2,4,,For profit - Limited Liability company,63.6,Silver,73.6,Gold
+55645,MISSION SKILLED NURSING & SUBACUTE CENTER,SANTA CLARA,CA,5,4,5,,For profit - Corporation,82.9,Gold,92.9,Platinum
+55646,PALO ALTO SUB-ACUTE AND REHABILITATION CENTER,PALO ALTO,CA,3,4,4,,For profit - Limited Liability company,67.2,Silver,77.2,Gold
+55649,"TULARE HEALTHCARE & WELLNESS CENTER, LP",TULARE,CA,1,1,4,,For profit - Corporation,45.4,Bronze,55.4,Silver
+55650,HIGHLAND CARE CENTER OF REDLANDS,REDLANDS,CA,3,2,2,,For profit - Limited Liability company,45.6,Bronze,55.6,Silver
+55653,SOUTH COAST POST ACUTE,SANTA ANA,CA,2,4,4,,For profit - Limited Liability company,59.6,Silver,69.6,Silver
+55656,OAKWOOD HEALTHCARE CENTER,CHICO,CA,1,3,3,,For profit - Limited Liability company,31.6,Not Credentialed,41.6,Bronze
+55662,BETHANY HOME SOCIETY SAN JOAQUIN COUNTY,RIPON,CA,4,4,3,,Non profit - Corporation,70.8,Gold,80.8,Gold
+55664,YORK HEALTHCARE & WELLNESS CENTRE,LOS ANGELES,CA,2,3,4,,For profit - Individual,47.8,Bronze,57.8,Silver
+55670,BROADWAY MANOR CARE CENTER,GLENDALE,CA,2,4,2,,For profit - Limited Liability company,40.2,Bronze,50.2,Bronze
+55671,PARKVIEW HEALTHCARE CENTER,ANAHEIM,CA,3,1,5,,For profit - Limited Liability company,39.4,Not Credentialed,49.4,Bronze
+55674,HEALTHCARE CENTER OF ORANGE COUNTY,BUENA PARK,CA,1,1,3,,For profit - Limited Liability company,43.2,Bronze,53.2,Bronze
+55677,PITTSBURG SKILLED NURSING CENTER,PITTSBURG,CA,1,3,1,,For profit - Corporation,33.9,Not Credentialed,43.9,Bronze
+55684,The Californian,Santa Barbara,CA,5,4,4,,For profit - Corporation,79.8,Gold,89.8,Platinum
+55685,BRIGHTON PLACE SPRING VALLEY,SPRING VALLEY,CA,4,2,4,,For profit - Limited Liability company,68.6,Silver,78.6,Gold
+55689,ST. CATHERINE HEALTHCARE,FULLERTON,CA,3,3,4,,For profit - Corporation,66.9,Silver,76.9,Gold
+55693,"ONTARIO GROVE HEALTHCARE & WELLNESS CENTRE, LP",ONTARIO,CA,4,2,4,,For profit - Partnership,70,Gold,80,Gold
+55697,COSTA DEL SOL HEALTHCARE,LOS ANGELES,CA,3,3,5,,For profit - Limited Liability company,59.6,Silver,69.6,Silver
+55704,ANGELS NURSING HEALTH CENTER,LOS ANGELES,CA,4,3,4,,For profit - Limited Liability company,63,Silver,73,Gold
+55706,THE ORCHARD - POST ACUTE CARE,WHITTIER,CA,3,3,5,,For profit - Limited Liability company,59.5,Silver,69.5,Silver
+55707,ONTARIO HEALTHCARE CENTER,ONTARIO,CA,4,2,4,,For profit - Limited Liability company,52.8,Bronze,62.8,Silver
+55708,Arrowhead Springs Healthcare,San Bernardino,CA,5,4,5,,For profit - Corporation,82.9,Gold,92.9,Platinum
+55710,"WEST HOLLYWOOD HEALTHCARE & WELLNESS CENTRE, LP",LOS ANGELES,CA,4,4,5,,For profit - Individual,72.4,Gold,82.4,Gold
+55711,BRENTWOOD HEALTH CARE CENTER,SANTA MONICA,CA,3,3,4,,For profit - Limited Liability company,64.7,Silver,74.7,Gold
+55715,KYAKAMEENA CARE CENTER,BERKELEY,CA,4,4,4,,For profit - Corporation,63.8,Silver,73.8,Gold
+55718,MONTCLAIR MANOR CARE CENTER,MONTCLAIR,CA,4,4,3,,For profit - Individual,66.7,Silver,76.7,Gold
+55719,Ventura Post Acute,Ventura,CA,4,4,4,,For profit - Individual,76.5,Gold,86.5,Platinum
+55728,SANTA CLARITA POST-ACUTE CARE CENTER,NEWHALL,CA,1,3,3,,For profit - Limited Liability company,31.8,Not Credentialed,41.8,Bronze
+55733,Valle Verde Health Facility,Santa Barbara,CA,5,5,4,,Non profit - Corporation,86.3,Platinum,96.3,Platinum
+55734,UKIAH POST ACUTE,UKIAH,CA,1,2,4,,For profit - Limited Liability company,38.9,Not Credentialed,48.9,Bronze
+55735,DELTA OAKS POST ACUTE,STOCKTON,CA,1,3,2,,For profit - Limited Liability company,37.5,Not Credentialed,47.5,Bronze
+55737,SUNNY HILLS POST ACUTE,LA MIRADA,CA,2,3,5,,For profit - Limited Liability company,45.4,Bronze,55.4,Silver
+55739,SALINAS VALLEY POST ACUTE,SALINAS,CA,2,2,4,,For profit - Limited Liability company,54.2,Bronze,64.2,Silver
+55742,HARBOR VILLA CARE CENTER,ANAHEIM,CA,2,3,5,,For profit - Limited Liability company,50.4,Bronze,60.4,Silver
+55744,ATLANTIC MEMORIAL HEALTHCARE CENTER,LONG BEACH,CA,5,3,5,,For profit - Corporation,80.8,Gold,90.8,Platinum
+55748,SUNSET PARK HEALTHCARE,SANTA MONICA,CA,2,4,2,,For profit - Limited Liability company,49.7,Bronze,59.7,Silver
+55750,WESTWOOD POST ACUTE,SAN JOSE,CA,2,2,5,,For profit - Limited Liability company,54.2,Bronze,64.2,Silver
+55753,LONGWOOD MANOR CONV.HOSPITAL,LOS ANGELES,CA,1,3,4,,For profit - Corporation,42.3,Bronze,52.3,Bronze
+55755,SHARON CARE CENTER,LOS ANGELES,CA,1,2,4,,For profit - Limited Liability company,37,Not Credentialed,47,Bronze
+55756,CLOVERDALE HEALTHCARE CENTER,CLOVERDALE,CA,5,4,5,,For profit - Limited Liability company,86,Platinum,96,Platinum
+55758,COTTAGE CREST POST ACUTE,NORWALK,CA,1,4,3,,For profit - Limited Liability company,37.6,Not Credentialed,47.6,Bronze
+55760,"ALHAMBRA HEALTHCARE & WELLNESS CENTRE, LP",ALHAMBRA,CA,3,2,5,,For profit - Limited Liability company,56.2,Silver,66.2,Silver
+55761,ENCINITAS NURSING AND REHABILITATION CENTER,ENCINITAS,CA,5,3,5,,For profit - Corporation,77.8,Gold,87.8,Platinum
+55764,WHITTIER PACIFIC CARE CENTER,WHITTIER,CA,2,2,4,,For profit - Corporation,52.9,Bronze,62.9,Silver
+55775,"ORINDA CARE CENTER, LLC",ORINDA,CA,2,3,3,,For profit - Limited Liability company,51.1,Bronze,61.1,Silver
+55776,WESTVIEW HEALTHCARE CENTER,AUBURN,CA,3,3,5,,For profit - Limited Liability company,66.4,Silver,76.4,Gold
+55795,BRIGHTON PLACE SAN DIEGO,SAN DIEGO,CA,2,2,3,,For profit - Limited Liability company,48.9,Bronze,58.9,Silver
+55797,GILROY HEALTHCARE CENTER,GILROY,CA,2,4,5,,For profit - Limited Liability company,55.5,Silver,65.5,Silver
+55798,VASONA CREEK HEALTHCARE CENTER,LOS GATOS,CA,4,2,5,,For profit - Limited Liability company,66.3,Silver,76.3,Gold
+55799,VINEYARD CARE CENTER,REEDLEY,CA,4,2,5,,For profit - Limited Liability company,66.9,Silver,76.9,Gold
+55800,STONEBROOK HEALTH AND REHABILITATION,LOS GATOS,CA,5,5,5,,For profit - Limited Liability company,86.3,Platinum,96.3,Platinum
+55806,VILLA LAS PALMAS HEALTHCARE CENTER,EL CAJON,CA,3,3,5,,For profit - Corporation,57.8,Silver,67.8,Silver
+55807,SHASTA VIEW ESTATES,WEED,CA,3,5,4,,For profit - Corporation,55.7,Silver,65.7,Silver
+55809,ST ANTHONY CARE CENTER,HAYWARD,CA,5,1,5,,For profit - Partnership,72.2,Gold,82.2,Gold
+55816,CHAPMAN CARE CENTER,GARDEN GROVE,CA,4,3,4,,For profit - Limited Liability company,74.6,Gold,84.6,Gold
+55817,MONTE VISTA HEALTHCARE CENTER,DUARTE,CA,2,2,2,,For profit - Corporation,39.6,Not Credentialed,49.6,Bronze
+55818,ROYAL GARDENS HEALTHCARE,ALHAMBRA,CA,2,4,4,,For profit - Limited Liability company,58.5,Silver,68.5,Silver
+55826,Valley Oaks Post Acute,Santa Maria,CA,3,4,3,,For profit - Limited Liability company,59.7,Silver,69.7,Silver
+55830,Villa Maria Post Acute,Santa Maria,CA,5,4,5,,For profit - Limited Liability company,86.7,Platinum,96.7,Platinum
+55833,"FULTON GARDENS POST ACUTE, LLC",STOCKTON,CA,2,4,4,,For profit - Corporation,58.9,Silver,68.9,Silver
+55839,SAN LUIS CARE CENTER,NEWMAN,CA,3,3,3,,For profit - Limited Liability company,55.2,Silver,65.2,Silver
+55845,LEISURE GLEN POST ACUTE CARE CENTER,GLENDALE,CA,4,3,4,,For profit - Limited Liability company,71.7,Gold,81.7,Gold
+55846,THE TERRACES AT SAN JOAQUIN GARDENS VILLAGE,FRESNO,CA,4,5,4,,Non profit - Corporation,75.9,Gold,85.9,Platinum
+55848,VICTORIAN POST ACUTE,SAN FRANCISCO,CA,5,3,5,,For profit - Corporation,79.4,Gold,89.4,Platinum
+55849,MODESTO POST ACUTE CENTER,MODESTO,CA,5,4,5,,For profit - Corporation,80.1,Gold,90.1,Platinum
+55850,PINE RIDGE CARE CENTER,SAN RAFAEL,CA,4,5,5,,For profit - Partnership,70.8,Gold,80.8,Gold
+55853,REDWOOD COVE HEALTHCARE CENTER,UKIAH,CA,3,2,5,,For profit - Partnership,60.9,Silver,70.9,Gold
+55854,SANTA ROSA POST ACUTE,SANTA ROSA,CA,2,4,5,,For profit - Limited Liability company,49.9,Bronze,59.9,Silver
+55855,ARDEN PARK POST ACUTE,SACRAMENTO,CA,2,3,5,,For profit - Limited Liability company,50.3,Bronze,60.3,Silver
+55856,HIGH VALLEY LODGE,SUNLAND,CA,5,4,5,,For profit - Corporation,61.5,Silver,71.5,Gold
+55858,RANCHO SECO CARE CENTER,GALT,CA,,,,SFF,For profit - Limited Liability company,16.3,Not Credentialed,26.3,Not Credentialed
+55861,Ojai Health & Rehabilitation,Ojai,CA,4,2,5,,For profit - Limited Liability company,67.6,Silver,77.6,Gold
+55862,GOLDEN ROSE CARE CENTER,PASADENA,CA,1,2,2,SFF Candidate,For profit - Corporation,21.5,Not Credentialed,31.5,Not Credentialed
+55866,PLUM TREE CARE CENTER,SAN JOSE,CA,5,3,5,,For profit - Limited Liability company,74.9,Gold,84.9,Gold
+55869,VALLEY SKILLED NURSING CENTER,MODESTO,CA,3,2,4,,For profit - Limited Liability company,60.6,Silver,70.6,Gold
+55870,SUNRAY HEALTHCARE CENTER,LOS ANGELES,CA,,,,SFF,For profit - Limited Liability company,17,Not Credentialed,27,Not Credentialed
+55871,WINDSOR SKYLINE CARE CENTER,SALINAS,CA,3,4,5,,For profit - Corporation,60.9,Silver,70.9,Gold
+55872,Citrus Nursing Center,Fontana,CA,5,2,5,,For profit - Corporation,72.3,Gold,82.3,Gold
+55873,COMMUNITY CARE CENTER,LA MESA,CA,4,2,4,,For profit - Limited Liability company,71,Gold,81,Gold
+55874,HAYWARD HEALTHCARE & WELLNESS CENTER,HAYWARD,CA,3,2,3,,For profit - Individual,57.8,Silver,67.8,Silver
+55876,"PRINCETON MANOR HEALTHCARE CENTER, LLC",OAKLAND,CA,5,2,5,,For profit - Limited Liability company,73.6,Gold,83.6,Gold
+55884,CREEKSIDE POST-ACUTE,SAN JOSE,CA,4,3,4,,For profit - Limited Liability company,64,Silver,74,Gold
+55885,Country Drive Post Acute,FREMONT,CA,4,3,4,,For profit - Limited Liability company,71.6,Gold,81.6,Gold
+55886,ROSEVILLE CARE CENTER,ROSEVILLE,CA,3,3,5,,For profit - Limited Liability company,67.8,Silver,77.8,Gold
+55887,RIVER BEND NURSING CENTER,WEST SACRAMENTO,CA,3,3,3,,For profit - Limited Liability company,53.8,Bronze,63.8,Silver
+55888,HUNTINGTON VALLEY HEALTHCARE CENTER,HUNTINGTON BEACH,CA,2,2,4,,For profit - Limited Liability company,52,Bronze,62,Silver
+55890,MAGNOLIA POST ACUTE CARE,EL CAJON,CA,3,3,5,,For profit - Corporation,58.6,Silver,68.6,Silver
+55892,BERKELEY PINES SKILLED NURSING CENTER,BERKELEY,CA,1,1,4,,For profit - Corporation,31.2,Not Credentialed,41.2,Bronze
+55894,BROADWAY BY THE SEA,LONG BEACH,CA,1,2,4,,For profit - Limited Liability company,33.8,Not Credentialed,43.8,Bronze
+55899,ROYAL PALMS POST ACUTE,GLENDALE,CA,2,4,5,,For profit - Corporation,48.9,Bronze,58.9,Silver
+55906,RINALDI CONVALESCENT HOSPITAL,GRANADA HILLS,CA,2,3,4,,For profit - Individual,53.3,Bronze,63.3,Silver
+55910,COUNTRY MANOR LA MESA HEALTHCARE CENTER,LA MESA,CA,4,4,4,,For profit - Limited Liability company,73.5,Gold,83.5,Gold
+55914,PLYMOUTH VILLAGE,REDLANDS,CA,5,3,5,,Non profit - Corporation,81.3,Gold,91.3,Platinum
+55916,SEQUOIA VISTA,VISALIA,CA,1,1,4,,For profit - Limited Liability company,39.3,Not Credentialed,49.3,Bronze
+55917,HARVEST CROSSING POST ACUTE,MANTECA,CA,2,3,4,,For profit - Limited Liability company,57.5,Silver,67.5,Silver
+55918,VILLA DEL SOL POST ACUTE,BELLFLOWER,CA,1,3,4,,For profit - Limited Liability company,47.7,Bronze,57.7,Silver
+55919,APPLE VALLEY POST-ACUTE REHAB,SEBASTOPOL,CA,4,4,4,,For profit - Corporation,74.5,Gold,84.5,Gold
+55922,COURTYARD HEALTH CARE CENTER,DAVIS,CA,1,1,4,,For profit - Limited Liability company,42.1,Bronze,52.1,Bronze
+55929,CRYSTAL COVE CARE CENTER,NEWPORT BEACH,CA,3,2,4,,For profit - Limited Liability company,60.5,Silver,70.5,Gold
+55932,"FOUR SEASONS HEALTHCARE & WELLNESS CENTER, LP",NORTH HOLLYWOOD,CA,1,3,3,SFF Candidate,For profit - Limited Liability company,31.2,Not Credentialed,41.2,Bronze
+55935,CERES POSTACUTE CARE,CERES,CA,3,3,5,,For profit - Corporation,44.8,Bronze,54.8,Bronze
+55952,"TORRANCE CARE CENTER WEST, INC",TORRANCE,CA,2,4,5,,For profit - Corporation,50.4,Bronze,60.4,Silver
+55954,National City Post Acute,NATIONAL CITY,CA,4,3,5,,For profit - Corporation,66.9,Silver,76.9,Gold
+55955,CALIFORNIA HOME FOR THE AGED,FRESNO,CA,5,4,5,,Non profit - Corporation,83.3,Gold,93.3,Platinum
+55956,BRIDGEWOOD POST ACUTE,SACRAMENTO,CA,3,3,5,,For profit - Individual,66,Silver,76,Gold
+55957,Santa Paula Post Acute Center,Santa Paula,CA,4,4,4,,For profit - Individual,73.1,Gold,83.1,Gold
+55959,WATSONVILLE POST ACUTE CENTER,WATSONVILLE,CA,4,4,4,,For profit - Limited Liability company,69.2,Silver,79.2,Gold
+55960,La Crescenta Healthcare Center,LA CRESCENTA,CA,3,4,5,,For profit - Partnership,63.1,Silver,73.1,Gold
+55962,MONTEREY POST ACUTE,MONTEREY,CA,3,3,4,,For profit - Limited Liability company,61.5,Silver,71.5,Gold
+55963,THE AVENUES TRANSITIONAL CARE CENTER,SAN FRANCISCO,CA,3,4,4,,For profit - Limited Liability company,66.3,Silver,76.3,Gold
+55964,FRIENDSHIP MANOR NURSING & REHAB CENTER,NATIONAL CITY,CA,5,5,5,,For profit - Limited Liability company,77.9,Gold,87.9,Platinum
+55968,GOLDEN HEIGHTS HEALTHCARE,DALY CITY,CA,4,4,3,,For profit - Corporation,67.5,Silver,77.5,Gold
+55975,HILLCREST MANOR SANITARIUM,NATIONAL CITY,CA,3,1,4,,For profit - Corporation,48.4,Bronze,58.4,Silver
+55977,KENNEDY CARE CENTER,LOS ANGELES,CA,1,2,4,,For profit - Limited Liability company,38.9,Not Credentialed,48.9,Bronze
+55979,FRANCISCAN POST-ACUTE CARE CENTER,MERCED,CA,4,4,4,,For profit - Corporation,68.6,Silver,78.6,Gold
+55983,COVENTRY COURT HEALTH CENTER,ANAHEIM,CA,4,3,5,,For profit - Corporation,73.9,Gold,83.9,Gold
+55984,"ANAHEIM HEALTHCARE CENTER, LLC",ANAHEIM,CA,2,4,4,,For profit - Limited Liability company,57.9,Silver,67.9,Silver
+55987,BROADWAY VILLA POST ACUTE,SONOMA,CA,4,4,5,,For profit - Limited Liability company,73.5,Gold,83.5,Gold
+55988,GOLDEN MERCED CARE CENTER,MERCED,CA,2,2,2,,For profit - Limited Liability company,33.3,Not Credentialed,43.3,Bronze
+55989,HERITAGE MANOR,MONTEREY PARK,CA,2,3,5,,For profit - Limited Liability company,53.4,Bronze,63.4,Silver
+55991,Mission Park Healthcare Center,Santa Barbara,CA,5,2,5,,For profit - Limited Liability company,81.7,Gold,91.7,Platinum
+55992,WEST COVINA HEALTHCARE CENTER,WEST COVINA,CA,3,3,3,,For profit - Limited Liability company,48.4,Bronze,58.4,Silver
+55995,North Long Beach Post Acute,LONG BEACH,CA,1,4,4,,For profit - Limited Liability company,43.4,Bronze,53.4,Bronze
+55996,COVENANT POST ACUTE,FRESNO,CA,3,2,5,,For profit - Limited Liability company,53.9,Bronze,63.9,Silver
+56007,Pacific Care Nursing Center,Long Beach,CA,3,3,5,,For profit - Limited Liability company,54.8,Bronze,64.8,Silver
+56008,GUARDIAN REHABILITATION HOSPITAL,LOS ANGELES,CA,4,4,5,,For profit - Corporation,70.4,Gold,80.4,Gold
+56010,SEAL BEACH HEALTH AND REHABILITATION CENTER,SEAL BEACH,CA,1,3,4,,For profit - Limited Liability company,46.1,Bronze,56.1,Silver
+56014,BROOKFIELD HEALTHCARE CENTER,DOWNEY,CA,4,3,4,,For profit - Corporation,71.1,Gold,81.1,Gold
+56017,LA JOLLA NURSING AND REHABILITATION CENTER,LA JOLLA,CA,3,2,3,,For profit - Corporation,58.9,Silver,68.9,Silver
+56019,GARDENA CONVALESCENT CENTER,GARDENA,CA,2,4,4,,For profit - Corporation,60.3,Silver,70.3,Gold
+56021,LONE TREE POST ACUTE,ANTIOCH,CA,5,2,5,,For profit - Limited Liability company,71.9,Gold,81.9,Gold
+56023,AVALON VILLA CARE CENTER,LOS ANGELES,CA,1,2,4,SFF Candidate,For profit - Individual,35.9,Not Credentialed,45.9,Bronze
+56024,HIGHLAND PALMS HEALTHCARE CENTER,HIGHLAND,CA,5,2,5,,For profit - Limited Liability company,76.5,Gold,86.5,Platinum
+56026,"EMPRESS CARE CENTER, LLC",SAN JOSE,CA,3,4,5,,For profit - Individual,67.6,Silver,77.6,Gold
+56031,SUNLAND POST ACUTE,SUNLAND,CA,1,2,3,,For profit - Limited Liability company,29.9,Not Credentialed,39.9,Not Credentialed
+56035,SHAFTER NURSING CARE,SHAFTER,CA,2,1,4,,For profit - Limited Liability company,49.1,Bronze,59.1,Silver
+56037,PACIFIC HILLS POST ACUTE,MORGAN HILL,CA,5,5,5,,For profit - Limited Liability company,82.3,Gold,92.3,Platinum
+56039,MIRAGE POST ACUTE,LANCASTER,CA,1,4,3,SFF Candidate,For profit - Partnership,38.4,Not Credentialed,48.4,Bronze
+56040,ESCONDIDO POST ACUTE,ESCONDIDO,CA,4,3,4,,For profit - Corporation,73.2,Gold,83.2,Gold
+56042,"BAY VISTA HEALTHCARE & WELLNESS CENTRE, LP",LONG BEACH,CA,2,3,4,,For profit - Limited Liability company,46.4,Bronze,56.4,Silver
+56043,COLONIAL CARE CENTER,LONG BEACH,CA,1,2,2,SFF Candidate,For profit - Corporation,23.4,Not Credentialed,33.4,Not Credentialed
+56048,PACIFIC COAST MANOR,CAPITOLA,CA,5,4,5,,For profit - Limited Liability company,83.5,Gold,93.5,Platinum
+56052,EDEN HEALTHCARE CENTER,HAYWARD,CA,2,4,4,,For profit - Limited Liability company,50.6,Bronze,60.6,Silver
+56053,HAVEN POST ACUTE,SAN BERNARDINO,CA,4,3,4,,For profit - Limited Liability company,61.4,Silver,71.4,Gold
+56055,CARMEL HILLS CARE CENTER,MONTEREY,CA,5,5,3,,For profit - Corporation,73.6,Gold,83.6,Gold
+56056,Brier Oak on Sunset,LOS ANGELES,CA,1,4,4,,For profit - Limited Liability company,40.6,Bronze,50.6,Bronze
+56058,ALMADEN HEALTH AND REHABILITATION  CENTER,SAN JOSE,CA,3,4,4,,For profit - Partnership,66.9,Silver,76.9,Gold
+56062,AMAYA SPRINGS HEALTH CARE CENTER,SPRING VALLEY,CA,4,1,5,,For profit - Limited Liability company,67.7,Silver,77.7,Gold
+56063,INFINITY CARE OF EAST LOS ANGELES,LOS ANGELES,CA,2,1,5,SFF Candidate,For profit - Limited Liability company,40.5,Bronze,50.5,Bronze
+56065,SANTA CRUZ POST ACUTE,SANTA CRUZ,CA,2,2,5,,For profit - Limited Liability company,42.7,Bronze,52.7,Bronze
+56066,WOODLAND CARE CENTER,RESEDA,CA,1,3,4,SFF Candidate,For profit - Limited Liability company,39.5,Not Credentialed,49.5,Bronze
+56069,SANTA CLARA POST ACUTE,SANTA CLARA,CA,3,4,5,,For profit - Corporation,68.8,Silver,78.8,Gold
+56071,SEQUOIAS SAN FRANCISCO CONVALESCENT HOSPITAL,SAN FRANCISCO,CA,5,5,3,,Non profit - Corporation,69.2,Silver,79.2,Gold
+56072,PETALUMA POST-ACUTE REHABILITATION,PETALUMA,CA,5,4,5,,For profit - Limited Liability company,86.5,Platinum,96.5,Platinum
+56073,SACRAMENTO POST-ACUTE,SACRAMENTO,CA,5,2,5,,For profit - Limited Liability company,78.5,Gold,88.5,Platinum
+56074,AUTUMN CREEK POST ACUTE,CHICO,CA,1,3,3,,For profit - Limited Liability company,35.3,Not Credentialed,45.3,Bronze
+56076,ANAHEIM TERRACE CARE CENTER,ANAHEIM,CA,3,3,5,,For profit - Limited Liability company,65.2,Silver,75.2,Gold
+56077,THE TAMALPAIS,GREENBRAE,CA,3,1,2,,Non profit - Corporation,56,Silver,66,Silver
+56078,ALTA VIEW POST ACUTE,LOS ANGELES,CA,1,4,4,,For profit - Limited Liability company,40.7,Bronze,50.7,Bronze
+56079,"GLENDORA GRAND, INC",GLENDORA,CA,1,4,4,,For profit - Corporation,38.9,Not Credentialed,48.9,Bronze
+56080,THE BELLEFONTAINE HEALTHCARE CENTER,PASADENA,CA,3,3,5,,For profit - Limited Liability company,62.5,Silver,72.5,Gold
+56082,CANYON SPRINGS POST-ACUTE,SAN JOSE,CA,3,3,5,,For profit - Limited Liability company,68.2,Silver,78.2,Gold
+56083,WOODS HEALTH SERVICES,LA VERNE,CA,3,4,5,,Non profit - Corporation,60.6,Silver,70.6,Gold
+56084,Astoria Healthcare Center,SYLMAR,CA,1,3,4,SFF Candidate,For profit - Limited Liability company,41.9,Bronze,51.9,Bronze
+56090,BLUE OAK POST-ACUTE,SANTA ROSA,CA,2,5,3,,For profit - Corporation,48.6,Bronze,58.6,Silver
+56092,TOPANGA TERRACE,CANOGA PARK,CA,4,4,5,,For profit - Corporation,77.1,Gold,87.1,Platinum
+56095,DEVONSHIRE CARE CENTER,HEMET,CA,1,2,3,,For profit - Limited Liability company,36.5,Not Credentialed,46.5,Bronze
+56096,PIEDMONT GARDENS HEALTH FACILITY,OAKLAND,CA,5,5,4,,Non profit - Corporation,84.4,Gold,94.4,Platinum
+56098,COTTONWOOD HEALTHCARE CENTER,WOODLAND,CA,4,4,5,,For profit - Limited Liability company,76.7,Gold,86.7,Platinum
+56100,CORNERSTONE CARE CENTER,SANGER,CA,2,2,4,,For profit - Limited Liability company,45,Bronze,55,Silver
+56101,RIVER POINTE POST-ACUTE,CARMICHAEL,CA,2,4,4,,For profit - Limited Liability company,59.8,Silver,69.8,Silver
+56103,West Shore Post Acute,ALAMEDA,CA,1,3,3,,For profit - Limited Liability company,43.1,Bronze,53.1,Bronze
+56104,ROSE VILLA HEALTH CARE CENTER,BELLFLOWER,CA,3,3,3,,For profit - Corporation,59.5,Silver,69.5,Silver
+56105,BALBOA NURSING & REHABILITATION CENTER,SAN DIEGO,CA,4,2,5,,For profit - Limited Liability company,72.9,Gold,82.9,Gold
+56107,COMMUNITY CONVALESCENT CENTER OF SAN BERNARDINO,SAN BERNARDINO,CA,5,4,5,,Non profit - Corporation,69.3,Silver,79.3,Gold
+56109,WOODLAND POST-ACUTE,WOODLAND,CA,2,4,4,,For profit - Limited Liability company,52.1,Bronze,62.1,Silver
+56110,LAGUNA HILLS HEALTH AND REHABILITATION CENTER,LAGUNA HILLS,CA,1,3,3,,For profit - Corporation,44.8,Bronze,54.8,Bronze
+56111,GRIFFITH PARK HEALTHCARE CENTER,GLENDALE,CA,2,2,5,,For profit - Limited Liability company,43.5,Bronze,53.5,Bronze
+56113,ALEXANDRIA CARE CENTER,LOS ANGELES,CA,2,3,5,,For profit - Limited Liability company,53.6,Bronze,63.6,Silver
+56114,"EAST TERRACE REHABILITATION & WELLNESS CENTRE, LP",LOS ANGELES,CA,1,3,,,For profit - Limited Liability company,20.7,Not Credentialed,30.7,Not Credentialed
+56115,IMPERIAL HEALTHCARE CENTER,LA MIRADA,CA,4,2,5,,For profit - Limited Liability company,67.5,Silver,77.5,Gold
+56116,LOS ALTOS POST-ACUTE,LOS ALTOS,CA,4,4,4,,For profit - Limited Liability company,72.9,Gold,82.9,Gold
+56117,THE ROWLAND,COVINA,CA,3,3,5,,For profit - Corporation,39.8,Not Credentialed,49.8,Bronze
+56118,GLADSTONE SUB-ACUTE AND REHAB CENTER,GLENDORA,CA,1,3,2,,For profit - Limited Liability company,39.2,Not Credentialed,49.2,Bronze
+56120,NORTH BAY POST ACUTE,PETALUMA,CA,1,4,2,,For profit - Limited Liability company,30.7,Not Credentialed,40.7,Bronze
+56121,WASHINGTON CENTER,SAN LEANDRO,CA,5,3,4,,For profit - Limited Liability company,79.2,Gold,89.2,Platinum
+56122,MILLBRAE CARE CENTER,MILLBRAE,CA,2,3,2,,For profit - Limited Liability company,42,Bronze,52,Bronze
+56124,TARZANA HEALTH AND REHABILITATION CENTER,TARZANA,CA,1,3,3,,For profit - Limited Liability company,36.9,Not Credentialed,46.9,Bronze
+56125,ALAMITOS BELMONT HEALTH AND REHABILITATION,LONG BEACH,CA,4,4,5,,For profit - Limited Liability company,67.3,Silver,77.3,Gold
+56127,LIVE OAK REHAB CENTER,SAN GABRIEL,CA,1,3,4,,For profit - Corporation,40.6,Bronze,50.6,Bronze
+56129,BURBANK HEALTHCARE & REHAB,BURBANK,CA,1,4,2,,For profit - Limited Liability company,34.3,Not Credentialed,44.3,Bronze
+56132,GOLDEN SAN ANDREAS CARE  CENTER,SAN ANDREAS,CA,1,3,2,,For profit - Limited Liability company,25.6,Not Credentialed,35.6,Not Credentialed
+56133,WEST HILLS HEALTH AND REHABILITATION  CENTER,CANOGA PARK,CA,1,4,4,,For profit - Limited Liability company,40.3,Bronze,50.3,Bronze
+56136,Villa Mesa Care Center,Upland,CA,4,1,3,,For profit - Limited Liability company,64.7,Silver,74.7,Gold
+56137,THE MEADOWS POST ACUTE,PANORAMA CITY,CA,4,4,5,,For profit - Limited Liability company,75.1,Gold,85.1,Platinum
+56139,ROSEVILLE POINT HEALTH & WELLNESS CENTER,ROSEVILLE,CA,1,4,3,,For profit - Corporation,37.7,Not Credentialed,47.7,Bronze
+56143,OSAGE HEALTHCARE & WELLNESS CENTRE,INGLEWOOD,CA,4,3,4,,For profit - Corporation,69.4,Silver,79.4,Gold
+56144,HUNTINGTON PARK NURSING CENTER,HUNTINGTON PARK,CA,1,1,4,,For profit - Limited Liability company,48.2,Bronze,58.2,Silver
+56145,GARDEN GROVE POST ACUTE,GARDEN GROVE,CA,4,4,5,,For profit - Corporation,77.8,Gold,87.8,Platinum
+56148,CASITAS CARE CENTER,GRANADA HILLS,CA,2,3,4,,For profit - Partnership,58.2,Silver,68.2,Silver
+56149,CALIFORNIA HEALTHCARE AND REHABILITATION CENTER,VAN NUYS,CA,1,3,3,,For profit - Corporation,40.9,Bronze,50.9,Bronze
+56150,CATERED MANOR CARE CENTER,LONG BEACH,CA,2,1,5,,For profit - Limited Liability company,42.4,Bronze,52.4,Bronze
+56151,"GREENFIELD CARE CENTER OF FULLERTON, LLC",FULLERTON,CA,5,5,5,,For profit - Limited Liability company,83.5,Gold,93.5,Platinum
+56153,NAPA POST ACUTE,NAPA,CA,2,3,4,,For profit - Limited Liability company,50.9,Bronze,60.9,Silver
+56155,OAKDALE NURSING AND REHABILITATION CENTER,OAKDALE,CA,4,5,2,,Government - Hospital district,63.6,Silver,73.6,Gold
+56157,ALVARADO CARE CENTER,LOS ANGELES,CA,1,2,3,,For profit - Limited Liability company,36.1,Not Credentialed,46.1,Bronze
+56158,COLLEGE OAK NURSING & REHABILITATION CENTER,SACRAMENTO,CA,4,4,4,,For profit - Limited Liability company,70.5,Gold,80.5,Gold
+56159,SHERMAN VILLAGE HCC,NORTH HOLLYWOOD,CA,1,3,3,,For profit - Limited Liability company,31.9,Not Credentialed,41.9,Bronze
+56162,EXTENDED CARE HOSPITAL OF RIVERSIDE,RIVERSIDE,CA,3,2,4,,For profit - Limited Liability company,63.1,Silver,73.1,Gold
+56164,PACIFIC PALMS HEALTHCARE,LONG BEACH,CA,2,5,5,,For profit - Limited Liability company,58,Silver,68,Silver
+56166,MEADOW CREEK POST-ACUTE,PARAMOUNT,CA,1,1,3,,For profit - Limited Liability company,30.5,Not Credentialed,40.5,Bronze
+56167,CENTINELA SKILLED NURSING & WELLNESS CENTRE WEST,INGLEWOOD,CA,5,3,5,,For profit - Corporation,79.1,Gold,89.1,Platinum
+56168,GRANADA HILLS CONVALESCENT,GRANADA HILLS,CA,4,4,5,,For profit - Corporation,70.3,Gold,80.3,Gold
+56169,ALAMITOS WEST HEALTH & REHABILITATION,LOS ALAMITOS,CA,3,2,4,,For profit - Individual,63.1,Silver,73.1,Gold
+56170,EXCELL HEALTH CARE CENTER,OAKLAND,CA,5,4,5,,For profit - Limited Liability company,86.6,Platinum,96.6,Platinum
+56174,MID-WILSHIRE HEALTH CARE CNTR,LOS ANGELES,CA,2,3,4,,For profit - Limited Liability company,48.1,Bronze,58.1,Silver
+56176,PACIFIC HEIGHTS TRANSITIONAL CARE CENTER,SAN FRANCISCO,CA,5,4,5,,For profit - Limited Liability company,77.4,Gold,87.4,Platinum
+56177,DOUBLE TREE POST ACUTE CARE CENTER,SACRAMENTO,CA,2,4,2,,For profit - Limited Liability company,46.9,Bronze,56.9,Silver
+56178,MANRESA HEALTHCARE CENTER,WATSONVILLE,CA,4,2,3,,For profit - Corporation,63.8,Silver,73.8,Gold
+56180,LAKE BALBOA CARE CENTER,VAN NUYS,CA,5,3,5,,For profit - Corporation,64.1,Silver,74.1,Gold
+56182,GOLDEN HILL POST ACUTE,SAN DIEGO,CA,4,4,,,For profit - Corporation,59.1,Silver,69.1,Silver
+56183,Valley Healthcare Center,San Bernardino,CA,2,1,4,,For profit - Corporation,46.2,Bronze,56.2,Silver
+56185,MENIFEE LAKES POST ACUTE,SUN CITY,CA,4,2,5,,For profit - Limited Liability company,69.8,Silver,79.8,Gold
+56186,CENTINELA GRAND INC,PERRIS,CA,5,4,5,,For profit - Corporation,83.2,Gold,93.2,Platinum
+56188,"LONG BEACH CARE CENTER, INC",LONG BEACH,CA,2,2,5,,For profit - Corporation,42.9,Bronze,52.9,Bronze
+56189,San Luis Post Acute Center,San Luis Obispo,CA,5,3,5,,For profit - Corporation,87.2,Platinum,97.2,Platinum
+56190,CHESTNUT RIDGE POST ACUTE LLC,GLENDALE,CA,1,4,4,,For profit - Limited Liability company,39.4,Not Credentialed,49.4,Bronze
+56192,HARBOR POST ACUTE CARE CENTER,TORRANCE,CA,3,4,5,,For profit - Corporation,69.3,Silver,79.3,Gold
+56194,WINDSOR GARDENS CONVALESCENT HOSPITAL,LOS ANGELES,CA,2,2,4,,For profit - Individual,44.3,Bronze,54.3,Bronze
+56195,LA BREA REHABILITATION CENTER,LOS ANGELES,CA,1,3,2,,For profit - Corporation,34,Not Credentialed,44,Bronze
+56198,KIT CARSON NURSING & REHABILITATION CENTER,JACKSON,CA,2,5,2,,For profit - Corporation,44.5,Bronze,54.5,Bronze
+56200,Community Memorial Continuing Care Center,Ojai,CA,5,5,5,,Non profit - Corporation,88.4,Platinum,98.4,Platinum
+56201,BROADWAY HEALTHCARE CENTER,SAN GABRIEL,CA,4,2,5,,For profit - Limited Liability company,65.9,Silver,75.9,Gold
+56203,CITY VIEW POST ACUTE,SAN FRANCISCO,CA,5,3,5,,For profit - Limited Liability company,74.2,Gold,84.2,Gold
+56205,PACIFICA NURSING AND REHABILITATION CENTER,PACIFICA,CA,5,5,5,,For profit - Limited Liability company,70.1,Gold,80.1,Gold
+56206,UNIVERSITY PARK HEALTHCARE CENTER,LOS ANGELES,CA,2,3,5,,For profit - Limited Liability company,41.6,Bronze,51.6,Bronze
+56207,PACIFIC GARDENS NURSING AND REHABILITATION CENTER,FRESNO,CA,2,1,5,,For profit - Limited Liability company,51.2,Bronze,61.2,Silver
+56212,THE REDWOODS POST-ACUTE,SAN JOSE,CA,2,3,4,,For profit - Corporation,54.7,Bronze,64.7,Silver
+56213,TAMPICO HEALTHCARE CENTER,WALNUT CREEK,CA,3,4,4,,For profit - Individual,68.1,Silver,78.1,Gold
+56214,RAMONA REHABILITATION AND POST ACUTE CARE CENTER,HEMET,CA,4,4,4,,For profit - Corporation,72,Gold,82,Gold
+56215,NORTHBROOK HEALTHCARE CENTER,WILLITS,CA,5,4,5,,For profit - Limited Liability company,75,Gold,85,Platinum
+56216,GUARDIAN CARE AND REHABILITATION CENTER,MANTECA,CA,2,4,3,,For profit - Corporation,54,Bronze,64,Silver
+56218,BELL CONVALESCENT HOSPITAL,BELL,CA,1,3,3,,For profit - Corporation,34.4,Not Credentialed,44.4,Bronze
+56220,BRIARCREST NURSING CENTER,BELL GARDENS,CA,1,2,4,,For profit - Partnership,35,Not Credentialed,45,Bronze
+56222,MARQUIS CARE AT SHASTA,REDDING,CA,2,4,4,,For profit - Corporation,59.9,Silver,69.9,Silver
+56225,ORCHARD POST ACUTE,FRESNO,CA,3,2,5,,For profit - Limited Liability company,62,Silver,72,Gold
+56228,WEST HAVEN HEALTHCARE,WEST COVINA,CA,3,3,5,,For profit - Limited Liability company,65.7,Silver,75.7,Gold
+56229,PALM SPRINGS HEALTHCARE & REHABILITATION CENTER,PALM SPRINGS,CA,4,3,4,,For profit - Limited Liability company,71.3,Gold,81.3,Gold
+56231,LASSEN NURSING & REHABILITATION CENTER,SUSANVILLE,CA,2,2,2,,For profit - Limited Liability company,43.8,Bronze,53.8,Bronze
+56234,MARLORA POST ACUTE REHAB HOSP,LONG BEACH,CA,1,4,3,,For profit - Limited Liability company,41.1,Bronze,51.1,Bronze
+56237,ALDEN TERRACE CONVALESCENT HOSPITAL,LOS ANGELES,CA,5,4,5,,For profit - Corporation,81.8,Gold,91.8,Platinum
+56238,Solano Post Acute,VALLEJO,CA,2,3,5,,For profit - Limited Liability company,48.4,Bronze,58.4,Silver
+56242,WESTLAKE CONVALESCENT HOSPITAL,LOS ANGELES,CA,5,3,5,,For profit - Corporation,63.1,Silver,73.1,Gold
+56243,WESTERN SLOPE HEALTH CENTER,PLACERVILLE,CA,5,2,5,,For profit - Limited Liability company,69.9,Silver,79.9,Gold
+56244,GRAND PARK CONVALESCENT HOSPITAL,LOS ANGELES,CA,3,1,3,,For profit - Individual,59.6,Silver,69.6,Silver
+56245,CALIFORNIA PACIFIC MEDICAL CTR- DAVIES CAMPUS HOSP,SAN FRANCISCO,CA,5,5,5,,Non profit - Corporation,67.6,Silver,77.6,Gold
+56250,SHERMAN OAKS HEALTH & REHAB,SHERMAN OAKS,CA,1,3,3,,For profit - Corporation,42.1,Bronze,52.1,Bronze
+56253,BERKLEY POST-ACUTE,VAN NUYS,CA,3,5,4,,For profit - Limited Liability company,66.8,Silver,76.8,Gold
+56258,"RIVER VALLEY HEALTHCARE & WELLNESS CENTRE, LP",REDDING,CA,3,3,3,,For profit - Partnership,57.5,Silver,67.5,Silver
+56259,NORTHVINE POSTACUTE CARE,SANTA ROSA,CA,1,2,2,SFF Candidate,For profit - Corporation,14.6,Not Credentialed,24.6,Not Credentialed
+56260,BAYBERRY SKILLED NURSING & HEALTHCARE CENTER,CONCORD,CA,5,4,5,,For profit - Limited Liability company,82.8,Gold,92.8,Platinum
+56261,ORCHARDS AT TULARE,TULARE,CA,2,3,4,,For profit - Limited Liability company,44.6,Bronze,54.6,Bronze
+56266,KEYSTONE POST-ACUTE,FRESNO,CA,2,2,3,,For profit - Limited Liability company,40.9,Bronze,50.9,Bronze
+56267,CAMINO HEALTHCARE,HAWTHORNE,CA,2,3,3,,For profit - Limited Liability company,48.3,Bronze,58.3,Silver
+56271,MISSION PALMS HEALTHCARE CENTER,WESTMINSTER,CA,4,3,5,,For profit - Limited Liability company,70.8,Gold,80.8,Gold
+56272,SAN FRANCISCO HEALTH CARE,SAN FRANCISCO,CA,1,3,4,,For profit - Corporation,40,Bronze,50,Bronze
+56274,RED BLUFF HEALTH CARE CENTER,RED BLUFF,CA,5,3,5,,For profit - Corporation,71,Gold,81,Gold
+56279,SIERRA VIEW HOMES,REEDLEY,CA,5,5,2,,Non profit - Corporation,68.9,Silver,78.9,Gold
+56280,BAY MARINA POST ACUTE,OAKLAND,CA,1,1,3,,For profit - Limited Liability company,35,Not Credentialed,45,Bronze
+56281,COUNTRYSIDE CARE CENTER,FRESNO,CA,2,1,2,,For profit - Limited Liability company,29.5,Not Credentialed,39.5,Not Credentialed
+56283,BIXBY TOWERS POST-ACUTE REHAB,LONG BEACH,CA,2,3,5,,For profit - Limited Liability company,45,Bronze,55,Silver
+56288,HANFORD POST ACUTE,HANFORD,CA,2,2,4,,For profit - Limited Liability company,56.4,Silver,66.4,Silver
+56291,CASA BONITA CONVALESCENT HOSPITAL,SAN DIMAS,CA,5,2,5,,For profit - Limited Liability company,76.6,Gold,86.6,Platinum
+56293,ALCOTT REHABILITATION HOSPITAL,LOS ANGELES,CA,4,4,5,,For profit - Limited Liability company,68.8,Silver,78.8,Gold
+56294,SAN JOAQUIN NURSING CENTER AND REHABILITATION CENT,BAKERSFIELD,CA,2,3,5,,For profit - Limited Liability company,50.8,Bronze,60.8,Silver
+56296,CRESCENT CITY CARE CENTER,CRESCENT CITY,CA,1,1,1,SFF Candidate,For profit - Limited Liability company,18.3,Not Credentialed,28.3,Not Credentialed
+56298,WE CARE SKILLED NURSING - FREMONT,FREMONT,CA,3,2,4,,For profit - Corporation,63.7,Silver,73.7,Gold
+56300,"GRANADA REHABILITATION & WELLNESS CENTER, LP",EUREKA,CA,4,2,4,,For profit - Partnership,62.1,Silver,72.1,Gold
+56301,GOLDEN MODESTO CARE CENTER,MODESTO,CA,2,2,4,,For profit - Limited Liability company,37.1,Not Credentialed,47.1,Bronze
+56304,MISSION CARMICHAEL HEALTHCARE CENTER,CARMICHAEL,CA,4,4,5,,For profit - Limited Liability company,74.6,Gold,84.6,Gold
+56308,HERITAGE REHABILITATION CENTER,TORRANCE,CA,2,5,5,,For profit - Limited Liability company,54.4,Bronze,64.4,Silver
+56311,HOLLYWOOD PRESBYTERIAN MEDICAL CENTER D/P SNF,LOS ANGELES,CA,4,2,5,,For profit - Corporation,53.9,Bronze,63.9,Silver
+56313,"PACIFIC VILLA, INC",LONG BEACH,CA,1,3,3,,For profit - Individual,33.4,Not Credentialed,43.4,Bronze
+56315,CITRUS GROVE POST ACUTE,RIVERSIDE,CA,2,2,4,,For profit - Limited Liability company,51.7,Bronze,61.7,Silver
+56316,CAMELLIA GARDENS CARE CENTER,PASADENA,CA,2,2,4,,For profit - Limited Liability company,51.3,Bronze,61.3,Silver
+56317,GOLDEN HAVEN CARE CENTER,GLENDALE,CA,1,2,3,,For profit - Corporation,28,Not Credentialed,38,Not Credentialed
+56321,OLYMPIA CONVALESCENT HOSPITAL,LOS ANGELES,CA,3,3,3,,For profit - Limited Liability company,59.5,Silver,69.5,Silver
+56322,MONTROSE SPRINGS SKILLED NURSING & WELLNESS CENTER,MONTROSE,CA,3,3,5,,For profit - Limited Liability company,58.6,Silver,68.6,Silver
+56324,HAMPTON POST ACUTE,STOCKTON,CA,1,2,1,,For profit - Limited Liability company,23.2,Not Credentialed,33.2,Not Credentialed
+56326,BURLINGTON CONVALESCENT HOSPITAL,LOS ANGELES,CA,5,4,5,,For profit - Limited Liability company,77.7,Gold,87.7,Platinum
+56327,WALNUT CREEK SKILLED NURSING & REHABILITATION CENT,WALNUT CREEK,CA,3,3,4,,For profit - Limited Liability company,67.1,Silver,77.1,Gold
+56328,PREMIER CARE CENTER FOR PALM SPRINGS,PALM SPRINGS,CA,2,3,4,,For profit - Limited Liability company,58,Silver,68,Silver
+56330,REO VISTA HEALTHCARE CENTER,SAN DIEGO,CA,4,2,5,,For profit - Corporation,65.8,Silver,75.8,Gold
+56331,BEACON HEALTHCARE CENTER,WEST COVINA,CA,5,3,5,,For profit - Corporation,84.4,Gold,94.4,Platinum
+56333,MOUNTAIN VIEW CONV HOSP,SYLMAR,CA,2,3,5,,For profit - Limited Liability company,55.5,Silver,65.5,Silver
+56334,BEACHWOOD POST-ACUTE & REHAB,SANTA MONICA,CA,1,2,4,,For profit - Limited Liability company,38,Not Credentialed,48,Bronze
+56337,PANORAMA GARDENS NURSING AND REHABILITATION CENTER,PANORAMA CITY,CA,2,4,4,,For profit - Limited Liability company,57.4,Silver,67.4,Silver
+56338,MORNING STAR POST ACUTE,CLOVIS,CA,3,2,5,,For profit - Limited Liability company,62.9,Silver,72.9,Gold
+56345,SAN LEANDRO HEALTHCARE CENTER,SAN LEANDRO,CA,4,3,4,,For profit - Corporation,70.8,Gold,80.8,Gold
+56346,BRIDGEVIEW POST ACUTE,YUBA CITY,CA,3,5,4,,For profit - Limited Liability company,55.4,Silver,65.4,Silver
+56348,"BAY VIEW REHABILITATION HOSPITAL, LLC",ALAMEDA,CA,3,4,2,,For profit - Limited Liability company,51.9,Bronze,61.9,Silver
+56350,LAKE MERRITT HEALTHCARE CENTER LLC,OAKLAND,CA,3,4,2,,For profit - Limited Liability company,55.1,Silver,65.1,Silver
+56351,CHATSWORTH PARK HEALTH CARE CENTER,CHATSWORTH,CA,2,3,5,,For profit - Limited Liability company,51.3,Bronze,61.3,Silver
+56353,Atterdag Care Center,Solvang,CA,5,4,5,,Non profit - Other,78.8,Gold,88.8,Platinum
+56359,SAN PABLO HEALTHCARE & WELLNESS CENTER,SAN PABLO,CA,2,4,3,,For profit - Corporation,49.7,Bronze,59.7,Silver
+56360,ARBOR GLEN CARE CENTER,GLENDORA,CA,1,3,4,,For profit - Limited Liability company,46.3,Bronze,56.3,Silver
+56361,"FORTUNA REHABILITATION AND WELLNESS CENTER, LP",FORTUNA,CA,1,2,4,,For profit - Partnership,33.1,Not Credentialed,43.1,Bronze
+56362,MESA VERDE POST ACUTE CARE CENTER,COSTA MESA,CA,4,2,5,,For profit - Limited Liability company,65.9,Silver,75.9,Gold
+56363,GRAND VALLEY HEALTH CARE CENTER,VAN NUYS,CA,1,3,4,,For profit - Corporation,41.3,Bronze,51.3,Bronze
+56364,SUMMERFIELD HEALTH CARE CENTER,SANTA ROSA,CA,5,3,5,,For profit - Limited Liability company,79.4,Gold,89.4,Platinum
+56365,Yucaipa Hills Post Acute,Yucaipa,CA,4,3,2,,For profit - Limited Liability company,53.5,Bronze,63.5,Silver
+56367,THE REHABILITATION CENTER OF NORTH HILLS,NORTH HILLS,CA,1,3,3,SFF Candidate,For profit - Partnership,31.9,Not Credentialed,41.9,Bronze
+56370,BETHESDA HOME,HAYWARD,CA,4,1,5,,Non profit - Church related,48,Bronze,58,Silver
+56372,BROOKSIDE HEALTHCARE CENTER,REDLANDS,CA,3,4,4,,For profit - Corporation,67.8,Silver,77.8,Gold
+56376,A GRACE SUB ACUTE & SKILLED CARE,SAN JOSE,CA,4,3,5,,For profit - Corporation,76.8,Gold,86.8,Platinum
+56377,THE REHABILITATION CENTER ON PICO,LOS ANGELES,CA,1,4,3,,For profit - Partnership,33.8,Not Credentialed,43.8,Bronze
+56378,OCEAN RIDGE POST ACUTE,LONG BEACH,CA,2,2,5,,For profit - Limited Liability company,42.6,Bronze,52.6,Bronze
+56379,Oxnard Manor Healthcare Center,Oxnard,CA,5,3,5,,For profit - Individual,77.5,Gold,87.5,Platinum
+56380,"LOS FELIZ HEALTHCARE & WELLNESS CENTER, LP",LOS ANGELES,CA,1,2,4,,For profit - Limited Liability company,35.6,Not Credentialed,45.6,Bronze
+56381,DELTA VIEW POST ACUTE,ANTIOCH,CA,4,3,5,,For profit - Limited Liability company,73.8,Gold,83.8,Gold
+56382,THE GROVE POST-ACUTE CARE CENTER,SYLMAR,CA,2,3,5,,For profit - Limited Liability company,50.1,Bronze,60.1,Silver
+56388,PARADISE VALLEY HEALTH CARE,NATIONAL CITY,CA,5,3,5,,For profit - Corporation,76.9,Gold,86.9,Platinum
+56389,VALE HEALTHCARE CENTER,SAN PABLO,CA,4,3,5,,For profit - Corporation,73.8,Gold,83.8,Gold
+56391,GOLDEN EMPIRE,GRASS VALLEY,CA,3,4,5,,For profit - Limited Liability company,70.2,Gold,80.2,Gold
+56392,PLEASANTON NURSING AND REHABILITATION CENTER,PLEASANTON,CA,5,4,4,,For profit - Limited Liability company,83.2,Gold,93.2,Platinum
+56394,GOLDEN PAVILION HEALTHCARE,DALY CITY,CA,2,4,2,,For profit - Corporation,41.6,Bronze,51.6,Bronze
+56399,LA CASA VIA TRANSITIONAL CARE CENTER,WALNUT CREEK,CA,5,4,5,,For profit - Limited Liability company,83.3,Gold,93.3,Platinum
+56401,MISSION HILLS POST ACUTE CARE,SAN DIEGO,CA,3,1,5,,For profit - Corporation,63.1,Silver,73.1,Gold
+56405,CERRITOS VISTA HEALTHCARE CENTER,BELLFLOWER,CA,1,3,4,,For profit - Corporation,46.8,Bronze,56.8,Silver
+56407,ALL SAINTS HEALTHCARE SUBACUTE,NORTH HOLLYWOOD,CA,2,5,4,SFF Candidate,For profit - Corporation,32.8,Not Credentialed,42.8,Bronze
+56410,WHITNEY OAKS CARE CENTER,CARMICHAEL,CA,2,2,4,,For profit - Corporation,53.6,Bronze,63.6,Silver
+56411,PARK VIEW POST ACUTE,SANTA ROSA,CA,3,4,5,,For profit - Limited Liability company,67.6,Silver,77.6,Gold
+56412,NORTHRIDGE CARE CENTER,RESEDA,CA,3,3,2,,For profit - Corporation,50.4,Bronze,60.4,Silver
+56413,TEMPLE CITY HEALTHCARE,TEMPLE CITY,CA,3,4,3,,For profit - Limited Liability company,60.9,Silver,70.9,Gold
+56415,LYNWOOD POST ACUTE CARE CENTER,LYNWOOD,CA,2,3,3,,For profit - Limited Liability company,53.4,Bronze,63.4,Silver
+56416,MAYERS MEMORIAL HOSPITAL,FALL RIVER MILLS,CA,1,1,2,,Government - Hospital district,23.1,Not Credentialed,33.1,Not Credentialed
+56417,VIEW HEIGHTS CONV HOSP,LOS ANGELES,CA,2,4,5,,For profit - Corporation,34.6,Not Credentialed,44.6,Bronze
+56422,FREMONT HEALTHCARE CENTER,FREMONT,CA,3,4,4,,For profit - Partnership,63.4,Silver,73.4,Gold
+56423,GATEWAY POST ACUTE,PORTERVILLE,CA,2,1,5,,For profit - Limited Liability company,53.9,Bronze,63.9,Silver
+56425,STUDEBAKER HEALTHCARE CENTER,NORWALK,CA,1,3,4,,For profit - Limited Liability company,43,Bronze,53,Bronze
+56426,ADVENTIST HEALTH DELANO,DELANO,CA,2,3,4,,Non profit - Corporation,34.1,Not Credentialed,44.1,Bronze
+56428,CALIFORNIA NURSING & REHABILITATION CENTER,PALM SPRINGS,CA,1,1,4,,For profit - Limited Liability company,28.6,Not Credentialed,38.6,Not Credentialed
+56429,LAUREL CONVALESCENT HOSPITAL,FONTANA,CA,4,2,4,,For profit - Limited Liability company,68.1,Silver,78.1,Gold
+56430,NORTHGATE POSTACUTE CARE,SAN RAFAEL,CA,2,2,2,,For profit - Limited Liability company,25.1,Not Credentialed,35.1,Not Credentialed
+56431,INLAND VALLEY CARE AND REHABILITATION CENTER,POMONA,CA,1,3,3,SFF Candidate,For profit - Limited Liability company,33,Not Credentialed,43,Bronze
+56433,VERMONT HEALTHCARE CENTER,TORRANCE,CA,1,3,4,,For profit - Limited Liability company,38.3,Not Credentialed,48.3,Bronze
+56435,HYDE PARK HEALTHCARE CENTER,LOS ANGELES,CA,1,1,2,,For profit - Limited Liability company,21.9,Not Credentialed,31.9,Not Credentialed
+56436,Medical Center Convalescent Hospital,San Bernardino,CA,5,5,3,,For profit - Limited Liability company,74.9,Gold,84.9,Gold
+56437,CYPRESS RIDGE CARE CENTER,MONTEREY,CA,4,2,5,,For profit - Corporation,69.4,Silver,79.4,Gold
+56438,"FLOWER VILLA, INC",LOS ANGELES,CA,2,2,2,,For profit - Corporation,32.2,Not Credentialed,42.2,Bronze
+56443,GEORGE L MEE MEMORIAL HOSPITAL D/P SNF,KING CITY,CA,1,4,2,,Non profit - Other,28.8,Not Credentialed,38.8,Not Credentialed
+56444,Community Extended Care Hospital Of Montclair,Montclair,CA,4,2,4,,For profit - Limited Liability company,72.1,Gold,82.1,Gold
+56446,PARAMOUNT CONVALESCENT HOSP.,PARAMOUNT,CA,3,4,5,,For profit - Limited Liability company,62.5,Silver,72.5,Gold
+56447,HAYWARD HILLS HEALTH CARE CENTER,HAYWARD,CA,3,4,4,,For profit - Partnership,66.2,Silver,76.2,Gold
+56449,SAN FRANCISCO POST ACUTE,SAN FRANCISCO,CA,5,3,5,,For profit - Limited Liability company,78.3,Gold,88.3,Platinum
+56451,Cheviot Hills Post Acute,Los Angeles,CA,1,2,4,,For profit - Limited Liability company,37.1,Not Credentialed,47.1,Bronze
+56456,PALAZZO POST ACUTE,LOS ANGELES,CA,4,4,5,,For profit - Limited Liability company,75.5,Gold,85.5,Platinum
+56457,GREENRIDGE POST ACUTE,EL SOBRANTE,CA,5,4,5,,For profit - Limited Liability company,86.6,Platinum,96.6,Platinum
+56458,GREENFIELD CARE CENTER OF SOUTH GATE,SOUTH GATE,CA,1,4,4,,For profit - Limited Liability company,44.2,Bronze,54.2,Bronze
+56463,EMMANUEL POST ACUTE CARE - HAYWARD,HAYWARD,CA,3,3,5,,For profit - Individual,45,Bronze,55,Silver
+56466,SIERRA VIEW CARE CENTER,BALDWIN PARK,CA,4,3,5,,For profit - Corporation,74,Gold,84,Gold
+56471,GOLDEN HARBOR HEALTHCARE CENTER,HAYWARD,CA,2,1,5,,For profit - Limited Liability company,27.4,Not Credentialed,37.4,Not Credentialed
+56475,VISTA POST ACUTE,HAYWARD,CA,4,4,3,,For profit - Limited Liability company,70,Gold,80,Gold
+56476,Rosewood Post Acute,PLEASANT HILL,CA,4,2,4,,For profit - Corporation,68.1,Silver,78.1,Gold
+56477,EASTLAND SUBACUTE AND REHABILITATION CENTER,EL MONTE,CA,3,4,3,,For profit - Limited Liability company,54.5,Bronze,64.5,Silver
+56478,LIGHTHOUSE  HEALTHCARE CENTER,LOS ANGELES,CA,2,4,4,,For profit - Limited Liability company,48.9,Bronze,58.9,Silver
+56479,ALAMEDA COUNTY MEDICAL CENTER D/P SNF,SAN LEANDRO,CA,5,5,5,,Government - Hospital district,71.4,Gold,81.4,Gold
+56483,"SHERWOOD OAKS POST ACUTE CARE, LLC",FORT BRAGG,CA,1,2,3,,For profit - Limited Liability company,33.3,Not Credentialed,43.3,Bronze
+56485,ARLINGTON GARDENS CARE CENTER,RIVERSIDE,CA,2,1,5,,For profit - Limited Liability company,50.8,Bronze,60.8,Silver
+56487,RIO HONDO SUBACUTE &  NURSING CENTER,MONTEBELLO,CA,,,,SFF,For profit - Limited Liability company,13.3,Not Credentialed,23.3,Not Credentialed
+56488,SUNNYSIDE NURSING CENTER,TORRANCE,CA,1,3,3,SFF Candidate,Non profit - Corporation,32,Not Credentialed,42,Bronze
+56489,HOLLYWOOD PREMIER HEALTHCARE CENTER,LOS ANGELES,CA,1,2,4,,For profit - Corporation,39.4,Not Credentialed,49.4,Bronze
+56495,CASA COLOMA HEALTH CARE CENTER,RANCHO CORDOVA,CA,3,4,3,,For profit - Limited Liability company,64.3,Silver,74.3,Gold
+56496,CARLSBAD BY THE SEA,CARLSBAD,CA,5,4,5,,Non profit - Corporation,87,Platinum,97,Platinum
+56499,PROVIDENCE LITTLE CO OF MARY TRANSITIONAL CARE CTR,TORRANCE,CA,4,4,3,,Non profit - Church related,59.1,Silver,69.1,Silver
+05A024,CRESTWOOD MANOR,MODESTO,CA,4,4,3,,For profit - Corporation,60.9,Silver,70.9,Gold
+05A027,Sierra Vista,Highland,CA,5,4,5,,For profit - Limited Liability company,62.7,Silver,72.7,Gold
+05A109,COMMUNITY CARE CENTER,DUARTE,CA,3,4,5,,For profit - Limited Liability company,46.5,Bronze,56.5,Silver
+05A110,GRACE HOME INC.,LIVINGSTON,CA,4,4,5,,Non profit - Church related,55.2,Silver,65.2,Silver
+05A134,LANDMARK MEDICAL CENTER,POMONA,CA,2,3,5,,For profit - Corporation,37.2,Not Credentialed,47.2,Bronze
+05A137,LAUREL PARK BEHAVIORAL HEALTH CENTER,POMONA,CA,3,3,5,,For profit - Limited Liability company,43.7,Bronze,53.7,Bronze
+05A147,Merced Behavioral Center,MERCED,CA,5,5,5,,For profit - Limited Liability company,68.6,Silver,78.6,Gold
+05A192,THE ROYAL HOME,EL CAJON,CA,4,4,5,,For profit - Individual,53.7,Bronze,63.7,Silver
+05A208,Shandin Hills Behavior Therapy Center,San Bernardino,CA,5,3,5,,For profit - Limited Liability company,58.9,Silver,68.9,Silver
+05A263,RIVERSIDE BEHAVIORAL HEALTHCARE CENTER,RIVERSIDE,CA,5,4,5,,For profit - Corporation,61.5,Silver,71.5,Gold
+05A264,VISTA PACIFICA CENTER,JURUPA VALLEY,CA,4,4,5,,For profit - Corporation,55.4,Silver,65.4,Silver
+05A269,MEADOWBROOK BEHAVIORAL HEALTH CENTER,LOS ANGELES,CA,2,3,5,,For profit - Limited Liability company,36.6,Not Credentialed,46.6,Bronze
+05A277,INSPIRE BEHAVIORAL HEALTH,SAN JOSE,CA,2,4,5,,For profit - Limited Liability company,39.2,Not Credentialed,49.2,Bronze
+05A290,ST. ANNE'S HOME,SAN FRANCISCO,CA,4,1,5,,Non profit - Corporation,48.6,Bronze,58.6,Silver
+05A292,HELEN BERNARDY CENTER D/P SNF,SAN DIEGO,CA,5,4,,,Non profit - Corporation,67.3,Silver,77.3,Gold
+05A315,HAYES CONVALESCENT HOSPITAL,SAN FRANCISCO,CA,5,3,4,,For profit - Limited Liability company,62.6,Silver,72.6,Gold
+05A340,CRESTWOOD MANOR - 104,STOCKTON,CA,4,5,5,,For profit - Corporation,60.1,Silver,70.1,Gold
+05A355,LA PAZ GEROPSYCHIATRIC CENTER,PARAMOUNT,CA,2,4,5,,For profit - Corporation,40.2,Bronze,50.2,Bronze
+05A357,DEPT OF STATE HOSPITALS - NAPA D/P SNF,NAPA,CA,5,5,4,,Government - State,70.4,Gold,80.4,Gold
+05A360,PENN MAR HEALTHCARE CENTER,EL MONTE,CA,2,1,5,,For profit - Limited Liability company,29.1,Not Credentialed,39.1,Not Credentialed
+05A364,VILLA SIENA,MOUNTAIN VIEW,CA,2,3,1,,Non profit - Corporation,45.5,Bronze,55.5,Silver
+05A371,Crestwood Wellness and Recovery Center,REDDING,CA,3,3,5,,For profit - Corporation,48.7,Bronze,58.7,Silver
+05A396,GARFIELD NEUROBEHAVIORAL CENTER,OAKLAND,CA,3,5,4,,For profit - Corporation,53.3,Bronze,63.3,Silver
+05A408,CRESTWOOD TREATMENT CENTER,FREMONT,CA,5,5,5,,For profit - Corporation,69.7,Silver,79.7,Gold
+05A427,CRESTWOOD MANOR - FREMONT,FREMONT,CA,5,4,2,,For profit - Corporation,65.5,Silver,75.5,Gold
+555004,PLAYA DEL REY CENTER,PLAYA DEL REY,CA,1,3,3,,For profit - Limited Liability company,30.5,Not Credentialed,40.5,Bronze
+555010,LONG BEACH POST ACUTE,LONG BEACH,CA,5,4,5,,For profit - Corporation,81.6,Gold,91.6,Platinum
+555011,VINELAND POST ACUTE,NORTH HOLLYWOOD,CA,3,3,4,,For profit - Limited Liability company,64.3,Silver,74.3,Gold
+555012,VALLEY VILLAGE CARE CENTER,NORTH HOLLYWOOD,CA,2,3,4,,For profit - Limited Liability company,57.1,Silver,67.1,Silver
+555016,ST JOHN KRONSTADT CONVALESCENT CENTER,CASTRO VALLEY,CA,3,5,3,,Non profit - Corporation,59.8,Silver,69.8,Silver
+555017,RIVERWALK POST ACUTE,RIVERSIDE,CA,2,3,4,,For profit - Limited Liability company,59.3,Silver,69.3,Silver
+555019,TEMPLE PARK CONVALESCENT HOSPITAL,LOS ANGELES,CA,2,2,3,,For profit - Limited Liability company,41.3,Bronze,51.3,Bronze
+555021,THE GROVE POST ACUTE,GARDEN GROVE,CA,5,4,5,,For profit - Limited Liability company,83.2,Gold,93.2,Platinum
+555022,SENECA DISTRICT HOSPITAL D/P SNF,CHESTER,CA,2,4,4,,Government - Hospital district,41.5,Bronze,51.5,Bronze
+555023,Casa Dorinda,Santa Barbara,CA,3,1,5,,Non profit - Corporation,60.8,Silver,70.8,Gold
+555025,University Post Acute,Mentone,CA,5,3,5,,For profit - Limited Liability company,63.4,Silver,73.4,Gold
+555027,BEACHSIDE NURSING CENTER,HUNTINGTON BEACH,CA,5,2,5,,For profit - Corporation,77.8,Gold,87.8,Platinum
+555028,PALOS VERDES HEALTH CARE CENTER,LOMITA,CA,1,2,4,,For profit - Corporation,20.4,Not Credentialed,30.4,Not Credentialed
+555030,COLLEGE VISTA POST-ACUTE,LOS ANGELES,CA,2,3,4,,For profit - Corporation,46.4,Bronze,56.4,Silver
+555034,SAN MATEO MEDICAL CENTER D/P SNF,SAN MATEO,CA,1,3,4,,Government - County,40.1,Bronze,50.1,Bronze
+555035,PARK ANAHEIM HEALTHCARE CENTER,ANAHEIM,CA,2,3,4,,For profit - Corporation,60.5,Silver,70.5,Gold
+555039,FIRESIDE HEALTH CARE CENTER,SANTA MONICA,CA,3,2,5,,For profit - Corporation,55.9,Silver,65.9,Silver
+555040,LOTUS CARE CENTER,LOS ANGELES,CA,2,1,4,,For profit - Corporation,48.5,Bronze,58.5,Silver
+555045,THE HILLS HEALTHCARE CENTER,SUNLAND,CA,4,5,4,,For profit - Limited Liability company,71.1,Gold,81.1,Gold
+555049,LODI NURSING & REHABILITATION,LODI,CA,4,3,5,,For profit - Limited Liability company,73,Gold,83,Gold
+555053,VALLEY VIEW CARE CENTER,DELANO,CA,2,3,3,,For profit - Corporation,49.4,Bronze,59.4,Silver
+555054,PACIFIC POST ACUTE,SANTA MONICA,CA,5,3,5,,For profit - Limited Liability company,78,Gold,88,Platinum
+555055,BALDWIN GARDENS NURSING CENTER,TEMPLE CITY,CA,2,4,1,,For profit - Corporation,47.2,Bronze,57.2,Silver
+555057,LAS FLORES CONVALESCENT HOSPITAL,GARDENA,CA,1,3,2,,For profit - Limited Liability company,28.3,Not Credentialed,38.3,Not Credentialed
+555060,WINDSOR THE RIDGE REHABILITATION CENTER,SALINAS,CA,5,3,5,,For profit - Limited Liability company,77.9,Gold,87.9,Platinum
+555061,GOOD SHEPHERD HEALTH CARE CENTER OF SANTA MONICA,SANTA MONICA,CA,3,,5,,For profit - Individual,51.9,Bronze,61.9,Silver
+555065,VIEW PARK CONVALESCENT CENTER,LOS ANGELES,CA,2,3,4,,For profit - Corporation,48.5,Bronze,58.5,Silver
+555066,"Greenfield Care Center of Fillmore, LLC",Fillmore,CA,4,4,5,,For profit - Corporation,69.4,Silver,79.4,Gold
+555067,MCCLURE POST ACUTE,OAKLAND,CA,5,3,5,,For profit - Limited Liability company,82.5,Gold,92.5,Platinum
+555068,WHITE BLOSSOM CARE CENTER,SAN JOSE,CA,4,2,5,,For profit - Limited Liability company,62.6,Silver,72.6,Gold
+555069,WESTERN CONVALESCENT HOSPITAL,LOS ANGELES,CA,1,2,4,,For profit - Limited Liability company,45.5,Bronze,55.5,Silver
+555070,SOUTHLAND,NORWALK,CA,2,4,5,,For profit - Limited Liability company,50.6,Bronze,60.6,Silver
+555071,SUNNYVIEW CARE CENTER,LOS ANGELES,CA,2,3,4,,For profit - Corporation,49.7,Bronze,59.7,Silver
+555074,PROVIDENCE HOLY CROSS MED CTR D/P SNF,MISSION HILLS,CA,1,4,3,,Non profit - Corporation,29.2,Not Credentialed,39.2,Not Credentialed
+555076,STILLWATER POST-ACUTE,EL CAJON,CA,1,3,1,,For profit - Limited Liability company,39.6,Not Credentialed,49.6,Bronze
+555080,TRACY NURSING AND REHABILITATION CENTER,TRACY,CA,3,3,4,,For profit - Limited Liability company,62.2,Silver,72.2,Gold
+555081,Del Mar Convalescent Hospital,ROSEMEAD,CA,5,3,5,,For profit - Corporation,80.4,Gold,90.4,Platinum
+555082,VALLEY POINTE NURSING & REHABILITATION CENTER,CASTRO VALLEY,CA,5,3,5,,For profit - Corporation,72.6,Gold,82.6,Gold
+555083,MANZANITA HEALTHCARE CENTER,CARMICHAEL,CA,2,4,4,,For profit - Limited Liability company,55.6,Silver,65.6,Silver
+555084,DESERT SPRINGS HEALTHCARE & WELLNESS CENTRE,INDIO,CA,4,3,5,,For profit - Limited Liability company,63,Silver,73,Gold
+555085,CLAREMONT MANOR CARE CENTER,CLAREMONT,CA,2,3,3,,Non profit - Corporation,53.8,Bronze,63.8,Silver
+555088,FIDELITY HEALTH CARE,EL MONTE,CA,5,5,5,,For profit - Limited Liability company,82.4,Gold,92.4,Platinum
+555089,Meadows Ridge Care Center,Colton,CA,3,2,4,,For profit - Corporation,53.8,Bronze,63.8,Silver
+555090,PACIFIC COAST POST ACUTE,SALINAS,CA,5,2,5,,For profit - Corporation,73.5,Gold,83.5,Gold
+555093,Citrus Post-Acute,SANTA ANA,CA,2,3,4,,For profit - Limited Liability company,57.2,Silver,67.2,Silver
+555095,VETERANS HOME OF CALIFORNIA - YOUNTVILLE -  SNF,YOUNTVILLE,CA,4,5,3,,Government - State,70.4,Gold,80.4,Gold
+555098,GREENHAVEN HEALTHCARE CENTER,SACRAMENTO,CA,2,4,4,,For profit - Limited Liability company,61.5,Silver,71.5,Gold
+555099,LAKEWOOD HEALTHCARE CENTER,DOWNEY,CA,1,4,1,SFF Candidate,For profit - Corporation,27.5,Not Credentialed,37.5,Not Credentialed
+555103,FRENCH PARK CARE CENTER,SANTA ANA,CA,2,4,3,,For profit - Limited Liability company,57.6,Silver,67.6,Silver
+555104,CONCORD POST ACUTE,CONCORD,CA,4,4,3,,For profit - Limited Liability company,72.2,Gold,82.2,Gold
+555105,NOBLE CARE CENTER,STOCKTON,CA,1,2,3,,For profit - Limited Liability company,40.5,Bronze,50.5,Bronze
+555106,SANTA FE LODGE,EL MONTE,CA,2,4,3,,For profit - Limited Liability company,51.5,Bronze,61.5,Silver
+555107,VICTORIA CARE CENTER,BALDWIN PARK,CA,5,2,5,,For profit - Limited Liability company,77.3,Gold,87.3,Platinum
+555108,Inland Christian Home,Ontario,CA,4,3,3,,Non profit - Corporation,66.4,Silver,76.4,Gold
+555112,EL RANCHO VISTA HEALTH CARE CENTER,PICO RIVERA,CA,5,2,5,,For profit - Corporation,77.1,Gold,87.1,Platinum
+555113,LAKE PARK HEALTHCARE CENTER,OAKLAND,CA,4,2,5,,For profit - Corporation,36.9,Not Credentialed,46.9,Bronze
+555114,DRIFTWOOD HEALTHCARE CENTER,TORRANCE,CA,2,2,4,,For profit - Limited Liability company,46.9,Bronze,56.9,Silver
+555115,MAJESTIC MOUNTAIN CARE CENTER,OAKHURST,CA,1,1,3,SFF Candidate,For profit - Limited Liability company,24.2,Not Credentialed,34.2,Not Credentialed
+555116,ROSEWOOD HEALTH FACILITY,BAKERSFIELD,CA,4,5,4,,Non profit - Corporation,70.3,Gold,80.3,Gold
+555117,SKYLINE HEALTHCARE CENTER - LA,LOS ANGELES,CA,1,3,3,SFF Candidate,For profit - Individual,27.7,Not Credentialed,37.7,Not Credentialed
+555118,ALMOND VISTA HEALTHCARE,MODESTO,CA,1,2,4,,For profit - Limited Liability company,39.5,Not Credentialed,49.5,Bronze
+555119,SAINT VINCENT HEALTHCARE,PASADENA,CA,3,4,1,,For profit - Limited Liability company,55.3,Silver,65.3,Silver
+555120,VINEYARD POST ACUTE,PETALUMA,CA,3,2,5,,For profit - Limited Liability company,53,Bronze,63,Silver
+555122,MCKINLEY PARK CARE CENTER,SACRAMENTO,CA,4,2,5,,For profit - Partnership,68,Silver,78,Gold
+555125,LINWOOD MEADOWS CARE CENTER,VISALIA,CA,3,3,5,,For profit - Limited Liability company,65.1,Silver,75.1,Gold
+555126,ARARAT CONVALESCENT HOSPITAL,LOS ANGELES,CA,4,5,4,,Non profit - Corporation,67.3,Silver,77.3,Gold
+555127,HILLCREST POST ACUTE,PETALUMA,CA,5,4,5,,For profit - Limited Liability company,82.1,Gold,92.1,Platinum
+555128,DOWNEY COMMUNITY HEALTH CENTER,DOWNEY,CA,1,4,1,,For profit - Partnership,43.5,Bronze,53.5,Bronze
+555130,MAYWOOD SKILLED NURSING & WELLNESS CENTRE,MAYWOOD,CA,2,2,4,,For profit - Limited Liability company,45.8,Bronze,55.8,Silver
+555132,VALLEY VISTA NURSING AND TRANSITIONAL CARE LLC,NORTH HOLLYWOOD,CA,1,2,3,,For profit - Limited Liability company,29.6,Not Credentialed,39.6,Not Credentialed
+555134,MOUNT MIGUEL COVENANT VILLAGE,SPRING VALLEY,CA,4,4,4,,Non profit - Church related,76,Gold,86,Platinum
+555135,HIGHLAND SPRINGS CARE CENTER,BEAUMONT,CA,2,4,3,,For profit - Limited Liability company,39.8,Not Credentialed,49.8,Bronze
+555136,POWAY HEALTHCARE CENTER,POWAY,CA,5,3,5,,For profit - Limited Liability company,79.3,Gold,89.3,Platinum
+555137,GRANCELL VILLAGE OF THE JEWISH HOMES FOR THE AGING,RESEDA,CA,5,5,5,,Non profit - Corporation,86,Platinum,96,Platinum
+555139,"MIRACLE MILE HEALTHCARE CENTER, LLC",LOS ANGELES,CA,1,3,2,,For profit - Limited Liability company,26.5,Not Credentialed,36.5,Not Credentialed
+555140,BRADLEY COURT,EL CAJON,CA,5,5,5,,For profit - Limited Liability company,69.5,Silver,79.5,Gold
+555141,TOWN & COUNTRY,SANTA ANA,CA,5,5,5,,Non profit - Corporation,81.7,Gold,91.7,Platinum
+555143,WESTLAND HOUSE,MONTEREY,CA,5,5,4,,Non profit - Corporation,65.4,Silver,75.4,Gold
+555144,ST. PAULS HEALTH CARE CENTER,SAN DIEGO,CA,2,4,3,,Non profit - Corporation,52.5,Bronze,62.5,Silver
+555146,REDWOOD TERRACE HEALTH CENTER,ESCONDIDO,CA,5,5,2,,Non profit - Corporation,75.2,Gold,85.2,Platinum
+555147,OAK RIVER REHAB,ANDERSON,CA,5,3,4,,For profit - Limited Liability company,80.5,Gold,90.5,Platinum
+555151,WILLOWS POST ACUTE,WILLOWS,CA,4,2,4,,For profit - Corporation,67.3,Silver,77.3,Gold
+555153,FAIR OAKS HEALTHCARE CENTER,FAIR OAKS,CA,4,5,4,,For profit - Corporation,70.5,Gold,80.5,Gold
+555156,WEBSTER HOUSE,PALO ALTO,CA,5,4,4,,Non profit - Corporation,82.8,Gold,92.8,Platinum
+555158,EL CENTRO POST-ACUTE CARE,EL CENTRO,CA,3,2,4,,For profit - Limited Liability company,55.9,Silver,65.9,Silver
+555160,CITY CREEK POST ACUTE,SACRAMENTO,CA,5,3,5,,For profit - Limited Liability company,67.7,Silver,77.7,Gold
+555161,NAPA VALLEY CARE CENTER,NAPA,CA,3,4,5,,For profit - Limited Liability company,60.7,Silver,70.7,Gold
+555162,Mountain View Post Acute,Barstow,CA,5,2,4,,For profit - Corporation,74.3,Gold,84.3,Gold
+555163,Shoreline Care Center,Oxnard,CA,1,1,2,,For profit - Limited Liability company,32.2,Not Credentialed,42.2,Bronze
+555164,ARBOR REHABILITATION & NURSING CENTER,LODI,CA,2,1,5,,For profit - Corporation,55.8,Silver,65.8,Silver
+555165,HIGHLAND PARK SKILLED NURSING AND WELLNESS CENTER,LOS ANGELES,CA,3,3,4,,For profit - Limited Liability company,63.4,Silver,73.4,Gold
+555170,ARVIN POST ACUTE,ARVIN,CA,1,1,2,,For profit - Corporation,24.4,Not Credentialed,34.4,Not Credentialed
+555179,NORTH POINT HEALTHCARE & WELLNESS CENTRE LP,FRESNO,CA,5,3,5,,For profit - Partnership,81.1,Gold,91.1,Platinum
+555180,GOLD COUNTRY HEALTH CENTER,PLACERVILLE,CA,3,4,4,,For profit - Limited Liability company,61.2,Silver,71.2,Gold
+555184,HEARTWOOD AVENUE HEALTHCARE,VALLEJO,CA,4,4,5,,For profit - Limited Liability company,66.5,Silver,76.5,Gold
+555186,LINCOLN SQUARE POST ACUTE CARE,STOCKTON,CA,4,3,5,,For profit - Corporation,75,Gold,85,Platinum
+555187,CATALINA ISLAND MEDICAL CENTER D/P SNF,AVALON,CA,3,1,,,Non profit - Corporation,44.4,Bronze,54.4,Bronze
+555189,MERCY RETIREMENT & CARE CENTER,OAKLAND,CA,3,3,4,,Non profit - Corporation,55.7,Silver,65.7,Silver
+555190,ENGLISH OAKS CONVALESCENT & REHABILITATION HOSPITA,MODESTO,CA,3,4,3,,For profit - Limited Liability company,64.7,Silver,74.7,Gold
+555195,Del Rosa Villa,San Bernardino,CA,2,2,4,,For profit - Limited Liability company,50.6,Bronze,60.6,Silver
+555199,Coast Care Convalescent Center,BALDWIN PARK,CA,5,4,5,,For profit - Corporation,81.5,Gold,91.5,Platinum
+555200,ALMOND VIEW CARE CENTER,WILLIAMS,CA,4,2,4,,For profit - Limited Liability company,67.3,Silver,77.3,Gold
+555204,CHILDRENS HC ORG NO CA SARATOGA PEDIATRIC SUBACUTE,SARATOGA,CA,5,,5,,For profit - Limited Liability company,52.2,Bronze,62.2,Silver
+555206,BOULDER CREEK POST ACUTE,POWAY,CA,4,4,5,,For profit - Limited Liability company,73.9,Gold,83.9,Gold
+555207,PINERS NURSING HOME,NAPA,CA,1,1,2,,For profit - Individual,39.9,Not Credentialed,49.9,Bronze
+555208,WESTGATE GARDENS CARE CENTER,VISALIA,CA,3,2,5,,For profit - Corporation,63.1,Silver,73.1,Gold
+555209,ADVENTIST HEALTH SONORA - D/P SNF,SONORA,CA,4,4,3,,Non profit - Church related,56.2,Silver,66.2,Silver
+555211,EXTENDED CARE HOSPITAL OF WESTMINSTER,WESTMINSTER,CA,5,4,5,,For profit - Partnership,63.6,Silver,73.6,Gold
+555213,Cedar Pine Post Acute,PASADENA,CA,2,4,5,,For profit - Corporation,30.6,Not Credentialed,40.6,Bronze
+555214,PROFESSIONAL POST ACUTE CENTER,SAN RAFAEL,CA,2,4,5,,For profit - Limited Liability company,27.4,Not Credentialed,37.4,Not Credentialed
+555216,SHARP CHULA VISTA MED CTR SNF,CHULA VISTA,CA,4,5,2,,Non profit - Corporation,62.9,Silver,72.9,Gold
+555217,PACIFICA HOSPITAL OF THE VALLEY DP SNF,SUN VALLEY,CA,1,1,4,,For profit - Individual,23.9,Not Credentialed,33.9,Not Credentialed
+555218,ST ANDREWS,LOS ANGELES,CA,5,5,5,,For profit - Limited Liability company,62.2,Silver,72.2,Gold
+555219,AUBURN OAKS CARE CENTER,AUBURN,CA,3,2,5,,For profit - Limited Liability company,63.8,Silver,73.8,Gold
+555220,Vineyard Hills Health Center,Templeton,CA,5,4,5,,For profit - Corporation,86.9,Platinum,96.9,Platinum
+555221,SURPRISE VALLEY COMMUNITY HOSPITAL D/P SNF,CEDARVILLE,CA,3,1,4,,Government - Hospital district,44.5,Bronze,54.5,Bronze
+555222,LAKEPORT POST ACUTE,LAKEPORT,CA,4,2,5,,For profit - Limited Liability company,68.7,Silver,78.7,Gold
+555223,St. John's Hospital Camarillo D/P SNF,Camarillo,CA,5,4,5,,For profit - Corporation,68.4,Silver,78.4,Gold
+555226,THE SPRINGS HEALTHCARE CENTER AT THE CARLOTTA,PALM DESERT,CA,5,2,5,,For profit - Limited Liability company,78,Gold,88,Platinum
+555227,Villa Marin,SAN RAFAEL,CA,5,4,5,,Non profit - Corporation,59,Silver,69,Silver
+555229,VALLEY HEALTHCARE CENTER,BAKERSFIELD,CA,1,2,1,,For profit - Limited Liability company,24.4,Not Credentialed,34.4,Not Credentialed
+555231,TAHOE FOREST HOSPITAL D/P SNF,TRUCKEE,CA,5,5,5,,Non profit - Corporation,87.2,Platinum,97.2,Platinum
+555235,AHMC SETON MEDICAL CENTER,DALY CITY,CA,1,4,3,,For profit - Limited Liability company,31.4,Not Credentialed,41.4,Bronze
+555236,Marian Regional Medical Center D/P SNF,Santa Maria,CA,5,5,5,,Non profit - Other,87.4,Platinum,97.4,Platinum
+555237,SAN GABRIEL VALLEY MEDICAL CTR D/P SNF,SAN GABRIEL,CA,5,4,5,,For profit - Corporation,65.7,Silver,75.7,Gold
+555240,Turlock Nursing & Rehabilitation Center,TURLOCK,CA,4,1,5,,For profit - Corporation,71.1,Gold,81.1,Gold
+555244,ANBERRY NURSING AND REHABILITATION CENTER,ATWATER,CA,5,3,5,,For profit - Corporation,82.2,Gold,92.2,Platinum
+555245,NORTH PARK POST-ACUTE,TRACY,CA,3,4,4,,For profit - Limited Liability company,65.3,Silver,75.3,Gold
+555246,VISTA VIEW POST ACUTE,VISTA,CA,3,4,5,,For profit - Limited Liability company,68.6,Silver,78.6,Gold
+555247,RANCHO MIRAGE HEALTH AND REHABILITATION CENTER,RANCHO MIRAGE,CA,3,3,4,,For profit - Limited Liability company,64.9,Silver,74.9,Gold
+555249,SEA CLIFF HEALTHCARE CENTER,HUNTINGTON BEACH,CA,2,3,4,,For profit - Corporation,57.5,Silver,67.5,Silver
+555251,Knolls West Post Acute LLC,Victorville,CA,3,2,2,,For profit - Limited Liability company,52.9,Bronze,62.9,Silver
+555254,MEDICAL HILL HEALTHCARE CENTER,OAKLAND,CA,5,4,5,,For profit - Limited Liability company,82.8,Gold,92.8,Platinum
+555255,EAST LOS ANGELES DOCTORS HOSP,LOS ANGELES,CA,5,4,5,,For profit - Corporation,69.2,Silver,79.2,Gold
+555256,THE REHABILITATION CENTER OF BAKERSFIELD,BAKERSFIELD,CA,1,2,3,,For profit - Limited Liability company,35.7,Not Credentialed,45.7,Bronze
+555257,Palm Terrace Healthcare & Rehabilitation Center,LAGUNA HILLS,CA,4,2,4,,For profit - Corporation,67.5,Silver,77.5,Gold
+555258,VALLEY OF THE MOON POST ACUTE,SONOMA,CA,5,4,5,,For profit - Individual,83,Gold,93,Platinum
+555259,MAINPLACE POST ACUTE,ORANGE,CA,3,4,3,,For profit - Corporation,65.8,Silver,75.8,Gold
+555260,BAKERSFIELD POST ACUTE,BAKERSFIELD,CA,1,2,4,,For profit - Limited Liability company,35.7,Not Credentialed,45.7,Bronze
+555261,ACC CARE CENTER,SACRAMENTO,CA,3,4,4,,Non profit - Corporation,55.1,Silver,65.1,Silver
+555263,CASTLE MANOR NURSING & REHABILITATION CENTER,NATIONAL CITY,CA,5,3,5,,For profit - Limited Liability company,76.4,Gold,86.4,Platinum
+555265,UNIVERSITY POST-ACUTE REHAB,SACRAMENTO,CA,5,5,5,,For profit - Corporation,82.3,Gold,92.3,Platinum
+555266,SUN MAR NURSING CENTER,ANAHEIM,CA,5,3,5,,For profit - Corporation,86,Platinum,96,Platinum
+555268,SPRING LAKE VILLAGE,SANTA ROSA,CA,5,5,5,,Non profit - Corporation,78.6,Gold,88.6,Platinum
+555272,Atherton Baptist Home,ALHAMBRA,CA,3,4,3,,Non profit - Corporation,57.5,Silver,67.5,Silver
+555273,MANCHESTER HEALTHCARE CENTER,LOS ANGELES,CA,1,1,4,,For profit - Individual,18.3,Not Credentialed,28.3,Not Credentialed
+555276,SAN BRUNO SKILLED NURSING,SAN BRUNO,CA,4,2,5,,For profit - Limited Liability company,70.2,Gold,80.2,Gold
+555281,OROVILLE HOSPITAL POST-ACUTE CENTER,OROVILLE,CA,1,4,2,,Non profit - Other,37.7,Not Credentialed,47.7,Bronze
+555283,CRYSTAL RIDGE CARE CENTER,GRASS VALLEY,CA,4,2,5,,For profit - Limited Liability company,69.4,Silver,79.4,Gold
+555286,NEW ORANGE HILLS,ORANGE,CA,2,2,4,,For profit - Corporation,55.7,Silver,65.7,Silver
+555287,DIAMOND RIDGE HEALTHCARE CENTER,PITTSBURG,CA,3,3,5,,For profit - Limited Liability company,58.5,Silver,68.5,Silver
+555290,STANFORD COURT SKILLED NURSING & REHAB CENTER,SANTEE,CA,5,4,5,,For profit - Limited Liability company,82.5,Gold,92.5,Platinum
+555292,ALHAMBRA POST ACUTE,MARTINEZ,CA,4,4,5,,For profit - Corporation,72.6,Gold,82.6,Gold
+555295,REGENTS POINT - WINDCREST,IRVINE,CA,5,5,4,,Non profit - Corporation,83.5,Gold,93.5,Platinum
+555297,HEMET HILLS POST ACUTE,HEMET,CA,1,3,3,,For profit - Limited Liability company,36.2,Not Credentialed,46.2,Bronze
+555301,THE VILLAS AT POWAY,POWAY,CA,5,5,5,,Government - Hospital district,72.1,Gold,82.1,Gold
+555304,ARBOR POST ACUTE,CHICO,CA,1,2,4,,For profit - Corporation,35.3,Not Credentialed,45.3,Bronze
+555306,KEI-AI SOUTH BAY HEALTHCARE CENTER,GARDENA,CA,2,3,4,,For profit - Limited Liability company,52.8,Bronze,62.8,Silver
+555307,CLEARWATER HEALTHCARE CENTER,STOCKTON,CA,3,2,5,,For profit - Individual,58.3,Silver,68.3,Silver
+555308,TRABUCO HILLS POST ACUTE,LAKE FOREST,CA,2,2,4,,For profit - Limited Liability company,58.9,Silver,68.9,Silver
+555309,SUNDANCE CREEK POST ACUTE,BANNING,CA,1,1,3,,For profit - Limited Liability company,43.7,Bronze,53.7,Bronze
+555312,WHITE MEMORIAL MEDICAL CTR DP,LOS ANGELES,CA,3,1,,,Non profit - Church related,45.8,Bronze,55.8,Silver
+555313,THE REHABILITATION CENTER OF OAKLAND,OAKLAND,CA,1,2,4,,For profit - Limited Liability company,36,Not Credentialed,46,Bronze
+555316,Copper Ridge Care Center,REDDING,CA,5,3,5,,For profit - Corporation,83.5,Gold,93.5,Platinum
+555318,VILLA RANCHO BERNARDO CARE CENTER,SAN DIEGO,CA,4,4,4,,For profit - Limited Liability company,78,Gold,88,Platinum
+555319,SUNRISE POST ACUTE,BANNING,CA,2,2,5,,For profit - Limited Liability company,44.8,Bronze,54.8,Bronze
+555323,AVIARA HEALTHCARE CENTER,ENCINITAS,CA,2,2,4,,For profit - Limited Liability company,55.2,Silver,65.2,Silver
+555326,CARMEL MOUNTAIN REHABILITATION & HEALTHCARE CENTER,SAN DIEGO,CA,3,3,5,,For profit - Limited Liability company,66.6,Silver,76.6,Gold
+555328,FOUNTAIN VALLEY POST ACUTE,FOUNTAIN VALLEY,CA,4,3,5,,For profit - Corporation,72.7,Gold,82.7,Gold
+555329,LA PALMA NURSING CENTER,ANAHEIM,CA,4,4,5,,For profit - Corporation,75.3,Gold,85.3,Platinum
+555330,RIVERSIDE POSTACUTE CARE,RIVERSIDE,CA,,,,SFF,For profit - Limited Liability company,16.1,Not Credentialed,26.1,Not Credentialed
+555331,VALENCIA GARDENS HEALTH CARE CENTER,RIVERSIDE,CA,5,3,5,,For profit - Corporation,81.8,Gold,91.8,Platinum
+555333,LINCOLN MEADOWS CARE CENTER,LINCOLN,CA,4,4,5,,For profit - Limited Liability company,74.8,Gold,84.8,Gold
+555337,CITRUS HEIGHTS POST ACUTE,CITRUS HEIGHTS,CA,4,4,5,,For profit - Limited Liability company,76.8,Gold,86.8,Platinum
+555338,BRIGHTON CARE CENTER,PASADENA,CA,1,2,3,,For profit - Partnership,40.5,Bronze,50.5,Bronze
+555339,DESERT SPRINGS POST ACUTE,PALM DESERT,CA,1,2,4,,For profit - Limited Liability company,36.2,Not Credentialed,46.2,Bronze
+555340,MARINA POINTE HEALTHCARE & SUBACUTE,CULVER CITY,CA,2,3,4,,For profit - Limited Liability company,58.1,Silver,68.1,Silver
+555341,CANYON CREEK POST-ACUTE,CASTRO VALLEY,CA,4,3,2,,For profit - Limited Liability company,59.8,Silver,69.8,Silver
+555342,SUNNY VIEW MANOR,CUPERTINO,CA,5,4,5,,Non profit - Corporation,76,Gold,86,Platinum
+555343,SARATOGA RETIREMENT COMMUNITY HEALTH CENTER,SARATOGA,CA,5,4,5,,Non profit - Corporation,86.8,Platinum,96.8,Platinum
+555344,BRUCEVILLE TERRACE - D/P SNF OF METHODIST HOSPITAL,SACRAMENTO,CA,5,5,4,,Non profit - Corporation,83,Gold,93,Platinum
+555347,NORTH STARR POSTACUTE CARE,TURLOCK,CA,4,3,5,,For profit - Corporation,71.5,Gold,81.5,Gold
+555348,GRANADA POST ACUTE,LYNWOOD,CA,3,2,1,,For profit - Partnership,50.6,Bronze,60.6,Silver
+555349,VACAVILLE CONVALESCENT & REHAB,VACAVILLE,CA,4,4,4,,For profit - Corporation,69.8,Silver,79.8,Gold
+555350,Madison Grove Post Acute,Redlands,CA,1,1,1,,For profit - Limited Liability company,38.7,Not Credentialed,48.7,Bronze
+555352,GRACE HEALTHCARE CENTER,FRESNO,CA,1,4,4,,For profit - Partnership,25.2,Not Credentialed,35.2,Not Credentialed
+555353,VILLA HEALTH CARE CENTER,RIVERSIDE,CA,5,2,5,,For profit - Corporation,76.5,Gold,86.5,Platinum
+555354,"DELTA HEALTHCARE & WELLNESS CENTER, LP",VISALIA,CA,5,2,5,,For profit - Partnership,76.7,Gold,86.7,Platinum
+555355,VINTAGE FAIRE NURSING & REHABILITATION CENTER,MODESTO,CA,2,1,5,,For profit - Limited Liability company,55,Silver,65,Silver
+555356,QUARTZ HILL POST ACUTE,REDDING,CA,3,4,4,,For profit - Limited Liability company,58.6,Silver,68.6,Silver
+555358,FRUITVALE HEALTHCARE CENTER,OAKLAND,CA,2,4,4,,For profit - Partnership,50.7,Bronze,60.7,Silver
+555362,CASA DE LAS CAMPANAS,SAN DIEGO,CA,1,4,4,,Non profit - Other,51.6,Bronze,61.6,Silver
+555363,LINCOLN GLEN SKILLED NURSING,SAN JOSE,CA,5,5,5,,Non profit - Church related,59.6,Silver,69.6,Silver
+555364,SHIELDS NURSING CENTER,EL CERRITO,CA,3,4,4,,For profit - Corporation,68.3,Silver,78.3,Gold
+555365,PALM TERRACE CARE CENTER,RIVERSIDE,CA,4,2,5,,For profit - Corporation,71.1,Gold,81.1,Gold
+555368,"CENTURY VILLA, INC",INGLEWOOD,CA,2,4,4,,For profit - Corporation,54.8,Bronze,64.8,Silver
+555371,Bayside Care Center,Morro Bay,CA,5,3,5,,For profit - Limited Liability company,87.7,Platinum,97.7,Platinum
+555374,MAYFLOWER CARE CENTER,EL MONTE,CA,3,3,3,,For profit - Limited Liability company,54.8,Bronze,64.8,Silver
+555375,SUNSET VILLA POST ACUTE,LONG BEACH,CA,2,2,5,,For profit - Limited Liability company,44,Bronze,54,Bronze
+555376,DANVILLE POST-ACUTE REHAB,DANVILLE,CA,4,3,5,,For profit - Corporation,74.5,Gold,84.5,Gold
+555379,Asistencia Villa Healthcare Center,Redlands,CA,2,1,4,,For profit - Corporation,51.7,Bronze,61.7,Silver
+555380,Encino Hospital Medical Center D/P SNF,ENCINO,CA,3,4,4,,For profit - Corporation,48.5,Bronze,58.5,Silver
+555381,ALAMEDA HOSPITAL D/P SNF,ALAMEDA,CA,3,3,5,,Government - County,48.2,Bronze,58.2,Silver
+555383,BLYTHE POST ACUTE LLC,BLYTHE,CA,2,4,2,,For profit - Limited Liability company,47.7,Bronze,57.7,Silver
+555387,CREEKSIDE CENTER,STOCKTON,CA,3,2,4,,For profit - Limited Liability company,59.1,Silver,69.1,Silver
+555388,BEACH CREEK POST-ACUTE,ANAHEIM,CA,5,3,5,,For profit - Limited Liability company,80.4,Gold,90.4,Platinum
+555390,CORONA REGIONAL MEDICAL CENTER D/P SNF,CORONA,CA,5,3,3,,For profit - Corporation,66.2,Silver,76.2,Gold
+555391,FREEDOM VILLAGE HEALTHCARE CENTER,LAKE FOREST,CA,3,4,4,,For profit - Partnership,65.2,Silver,75.2,Gold
+555394,Buena Vista Care Center,Santa Barbara,CA,2,1,5,,For profit - Corporation,49.8,Bronze,59.8,Silver
+555395,EL ENCANTO HEALTHCARE CENTER,CITY OF INDUSTRY,CA,5,5,5,,Non profit - Other,67.3,Silver,77.3,Gold
+555396,KAWEAH HEALTH SKILLED NURSING CENTER,VISALIA,CA,5,4,5,,Government - Hospital district,82.6,Gold,92.6,Platinum
+555397,THE REHABILITATION CENTER OF LOS ANGELES,LOS ANGELES,CA,1,3,3,,For profit - Partnership,38.2,Not Credentialed,48.2,Bronze
+555398,Hayward Post Acute,HAYWARD,CA,4,4,4,,For profit - Limited Liability company,73.8,Gold,83.8,Gold
+555399,AVONDALE VILLA POST-ACUTE,LIVERMORE,CA,5,3,5,,For profit - Limited Liability company,75.9,Gold,85.9,Platinum
+555400,NORTH POINTE CARE CENTER,SACRAMENTO,CA,2,3,4,,For profit - Limited Liability company,56.3,Silver,66.3,Silver
+555403,MONTEREY PALMS HEALTH CARE CENTER,PALM DESERT,CA,3,4,4,,For profit - Limited Liability company,67.3,Silver,77.3,Gold
+555404,RIVERSIDE VILLAGE HEALTHCARE CENTER,RIVERSIDE,CA,2,3,4,,For profit - Limited Liability company,59.6,Silver,69.6,Silver
+555410,WEST GARDENA POST ACUTE,GARDENA,CA,2,2,3,,For profit - Limited Liability company,42.8,Bronze,52.8,Bronze
+555416,GLENDORA CANYON TRANSITIONAL CARE UNIT,GLENDORA,CA,1,3,3,,For profit - Limited Liability company,43.9,Bronze,53.9,Bronze
+555417,DESERT REGIONAL MEDICAL CENTER D/P SNF,PALM SPRINGS,CA,3,5,3,,For profit - Corporation,47.1,Bronze,57.1,Silver
+555418,ST FRANCIS HEALTHCARE CENTER,HAYWARD,CA,5,3,5,,For profit - Limited Liability company,83.1,Gold,93.1,Platinum
+555420,MODOC MEDICAL CENTER D/P SNF,ALTURAS,CA,4,1,2,,For profit - Corporation,55.1,Silver,65.1,Silver
+555421,Stonebrook Post Acute,CONCORD,CA,5,5,3,,For profit - Corporation,76.5,Gold,86.5,Platinum
+555424,THE DOROTHY & JOSEPH GOLDBERG HEALTHCARE CENTER,ENCINITAS,CA,5,5,5,,Non profit - Corporation,86.5,Platinum,96.5,Platinum
+555425,VISTA KNOLL SPECIALIZED CARE FACILITY,VISTA,CA,5,5,5,,For profit - Limited Liability company,84.8,Gold,94.8,Platinum
+555426,FRESNO POSTACUTE CARE,FRESNO,CA,2,2,4,,For profit - Corporation,52.6,Bronze,62.6,Silver
+555427,OCEAN VIEW POST ACUTE,ESCONDIDO,CA,5,3,5,,For profit - Limited Liability company,81.4,Gold,91.4,Platinum
+555429,VILLA GARDENS HEALTH CARE UNIT,PASADENA,CA,4,4,5,,Non profit - Corporation,76,Gold,86,Platinum
+555430,"FOUNTAINS, THE",YUBA CITY,CA,5,4,5,,Non profit - Corporation,83.6,Gold,93.6,Platinum
+555431,COUNTRY HILLS POST ACUTE,EL CAJON,CA,1,3,3,,For profit - Limited Liability company,48.2,Bronze,58.2,Silver
+555432,SOLHEIM SENIOR COMMUNITY,LOS ANGELES,CA,3,4,3,,Non profit - Other,60.7,Silver,70.7,Gold
+555433,EASTERN PLUMAS HOSPITAL- PORTOLA CAMPUS DP/SNF,PORTOLA,CA,2,5,1,,Government - Hospital district,38.6,Not Credentialed,48.6,Bronze
+555435,The Canyons Post-Acute,Colton,CA,2,3,3,,For profit - Limited Liability company,41.1,Bronze,51.1,Bronze
+555438,KEI-AI LOS ANGELES HEALTHCARE CENTER,LOS ANGELES,CA,1,3,3,,For profit - Corporation,35.7,Not Credentialed,45.7,Bronze
+555441,MEMORIAL HOSPITAL OF GARDENA D/P SNF,GARDENA,CA,4,4,4,,Non profit - Corporation,55.1,Silver,65.1,Silver
+555442,CAPITAL POST ACUTE,SACRAMENTO,CA,2,3,4,,For profit - Limited Liability company,56.9,Silver,66.9,Silver
+555443,Hi-Desert Medical Center D/P SNF,Joshua Tree,CA,4,2,4,,For profit - Limited Liability company,66.7,Silver,76.7,Gold
+555444,SUNNYVALE GARDENS POST ACUTE,SUNNYVALE,CA,3,3,5,,For profit - Limited Liability company,56.9,Silver,66.9,Silver
+555445,ANAHEIM CREST NURSING CENTER,ANAHEIM,CA,5,3,5,,For profit - Limited Liability company,79.8,Gold,89.8,Platinum
+555446,ROSSMOOR POST ACUTE,WALNUT CREEK,CA,5,3,5,,For profit - Limited Liability company,83.9,Gold,93.9,Platinum
+555450,AMERICAN RIVER CENTER,CARMICHAEL,CA,5,3,5,,For profit - Limited Liability company,77.2,Gold,87.2,Platinum
+555456,ANTELOPE VALLEY CARE CENTER,LANCASTER,CA,1,2,4,SFF Candidate,For profit - Limited Liability company,34.7,Not Credentialed,44.7,Bronze
+555458,Glenwood Care Center,Oxnard,CA,5,5,5,,For profit - Limited Liability company,89.2,Platinum,99.2,Platinum
+555459,GRAMERCY COURT,SACRAMENTO,CA,4,5,5,,For profit - Limited Liability company,76.5,Gold,86.5,Platinum
+555461,MARINA GARDEN NURSING CENTER,ALAMEDA,CA,5,2,4,,For profit - Corporation,60.2,Silver,70.2,Gold
+555462,VILLA VALENCIA HEALTHCARE CENTER,LAGUNA HILLS,CA,3,4,4,,For profit - Limited Liability company,53.7,Bronze,63.7,Silver
+555463,THE VILLAGE HEALTHCARE CENTER,HEMET,CA,3,4,2,,For profit - Limited Liability company,51.1,Bronze,61.1,Silver
+555466,ASHBY CARE CENTER,BERKELEY,CA,2,4,4,,For profit - Corporation,34.3,Not Credentialed,44.3,Bronze
+555467,Mountains Community Hosp DP/SNF,Lake Arrowhead,CA,5,4,4,,Government - Hospital district,66.4,Silver,76.4,Gold
+555468,BEAR VALLEY COMMUNITY HOSPITAL,BIG BEAR LAKE,CA,3,1,3,,Government - Hospital district,48.8,Bronze,58.8,Silver
+555470,CRYSTAL CREEK POST-ACUTE,STOCKTON,CA,2,4,4,,For profit - Limited Liability company,57.5,Silver,67.5,Silver
+555473,ALTA GARDENS CARE CENTER,GARDEN GROVE,CA,5,3,5,,For profit - Limited Liability company,80.5,Gold,90.5,Platinum
+555476,Apple Valley Care Center,Apple Valley,CA,5,3,4,,For profit - Limited Liability company,75,Gold,85,Platinum
+555478,Victoria Care Center,Ventura,CA,5,4,5,,For profit - Limited Liability company,83.6,Gold,93.6,Platinum
+555479,DELANO DISTRICT SKILLED NURSING FACILITY,DELANO,CA,1,1,3,,Non profit - Corporation,35.4,Not Credentialed,45.4,Bronze
+555483,VISTA MANOR NURSING CENTER,SAN JOSE,CA,5,4,5,,For profit - Limited Liability company,87.1,Platinum,97.1,Platinum
+555485,KINGS HEALTHCARE & WELLNESS CENTER LP,HANFORD,CA,5,2,5,,For profit - Individual,75.6,Gold,85.6,Platinum
+555486,ALAMEDA HEALTHCARE & WELLNESS CENTER,ALAMEDA,CA,2,3,3,,For profit - Limited Liability company,48.3,Bronze,58.3,Silver
+555487,MISSION DE LA CASA,SAN JOSE,CA,2,5,5,,For profit - Individual,59.3,Silver,69.3,Silver
+555490,Meadowood Nursing Center,CLEARLAKE,CA,1,1,4,,For profit - Corporation,36.8,Not Credentialed,46.8,Bronze
+555492,OAK GLEN POST ACUTE,CHERRY VALLEY,CA,3,2,4,,For profit - Limited Liability company,60.3,Silver,70.3,Gold
+555494,Cedar Mountain Post Acute,Yucaipa,CA,3,1,3,,For profit - Limited Liability company,61,Silver,71,Gold
+555496,RIVERWOOD HEALTH CARE,STOCKTON,CA,4,4,5,,For profit - Limited Liability company,65.5,Silver,75.5,Gold
+555499,REDWOOD HEALTHCARE CENTER LLC,OAKLAND,CA,4,3,4,,For profit - Limited Liability company,71.5,Gold,81.5,Gold
+555503,ROYAL OAKS MANOR-BRADBURY OAKS,DUARTE,CA,3,4,4,,Non profit - Corporation,62.7,Silver,72.7,Gold
+555513,PALM VILLAGE RETIREMENT COMM.,REEDLEY,CA,4,4,5,,Non profit - Church related,76.2,Gold,86.2,Platinum
+555514,Heritage Park Nursing Center,Upland,CA,5,4,5,,For profit - Corporation,83.4,Gold,93.4,Platinum
+555515,PARK VISTA AT MORNINGSIDE,FULLERTON,CA,5,5,5,,For profit - Limited Liability company,84.8,Gold,94.8,Platinum
+555516,JEROLD PHELPS COMM HOSP SNF,GARBERVILLE,CA,2,1,,,Government - Hospital district,42.9,Bronze,52.9,Bronze
+555517,KERN VALLEY HEALTHCARE DISTRICT DP SNF,LAKE ISABELLA,CA,3,1,5,,Government - Hospital district,40.2,Bronze,50.2,Bronze
+555519,"THE CARE CENTER ON HAZELTINE, LLC",VAN NUYS,CA,4,4,5,,For profit - Partnership,64.9,Silver,74.9,Gold
+555520,LEISURE COURT NURSING CENTER,ANAHEIM,CA,4,3,5,,For profit - Individual,72.7,Gold,82.7,Gold
+555521,Rancho Mesa Care Center,Alta Loma,CA,5,2,5,,For profit - Limited Liability company,77,Gold,87,Platinum
+555522,COMMUNITY HOSPITAL OF SAN BERNARDINO DP SNF,SAN BERNARDINO,CA,3,3,4,,Non profit - Other,49.7,Bronze,59.7,Silver
+555524,HEALTH CARE CTR AT THE FORUM AT RANCHO SAN ANTONIO,CUPERTINO,CA,5,5,5,,Non profit - Other,82.9,Gold,92.9,Platinum
+555527,SOUTHERN INYO HOSPITAL D/P SNF,LONE PINE,CA,3,1,2,,Government - Hospital district,43.1,Bronze,53.1,Bronze
+555530,CHOWCHILLA MEMORIAL HEALTHCARE DISTRICT,CHOWCHILLA,CA,3,3,3,,Non profit - Other,35.9,Not Credentialed,45.9,Bronze
+555533,DRIFTWOOD HEALTHCARE CENTER - HAYWARD,HAYWARD,CA,3,4,4,,For profit - Corporation,57.5,Silver,67.5,Silver
+555535,RIVER VALLEY CARE CENTER,LIVE OAK,CA,3,4,5,,For profit - Limited Liability company,67.1,Silver,77.1,Gold
+555536,PARK REGENCY CARE CENTER,LA HABRA,CA,3,2,4,,For profit - Limited Liability company,62.8,Silver,72.8,Gold
+555538,EDEN VALLEY CARE CENTER,SOLEDAD,CA,4,3,3,,Non profit - Other,54.2,Bronze,64.2,Silver
+555539,COALINGA REGIONAL MEDICAL CTR DP/SNF,COALINGA,CA,1,1,4,,For profit - Limited Liability company,32,Not Credentialed,42,Bronze
+555542,PIONEER HOUSE,SACRAMENTO,CA,2,3,4,,For profit - Limited Liability company,54.7,Bronze,64.7,Silver
+555545,THE COVE AT LA JOLLA,LA JOLLA,CA,5,4,5,,For profit - Corporation,80.5,Gold,90.5,Platinum
+555547,THE TERRACES OF LOS GATOS,LOS GATOS,CA,5,5,5,,Non profit - Corporation,82.1,Gold,92.1,Platinum
+555554,Coastal Oaks Special Care Center,Atascadero,CA,5,1,5,,For profit - Limited Liability company,76.8,Gold,86.8,Platinum
+555555,ESKATON VILLAGE CARE CENTER,CARMICHAEL,CA,5,5,5,,Non profit - Corporation,81.6,Gold,91.6,Platinum
+555557,PIONEERS MEMORIAL SKILLED NURSING CENTER,BRAWLEY,CA,2,3,2,,Government - Hospital district,38.5,Not Credentialed,48.5,Bronze
+555565,ARTESIA PALMS CARE CENTER,ARTESIA,CA,,,,SFF,For profit - Limited Liability company,19.6,Not Credentialed,29.6,Not Credentialed
+555566,CORONA POST ACUTE CENTER,CORONA,CA,2,4,4,,For profit - Limited Liability company,57.7,Silver,67.7,Silver
+555567,SOUTH COAST GLOBAL MEDICAL CENTER D/P SNF,SANTA ANA,CA,2,1,4,,For profit - Corporation,37.2,Not Credentialed,47.2,Bronze
+555570,OAKLAND HEIGHTS NURSING AND REHABILITATION,OAKLAND,CA,5,3,5,,For profit - Corporation,75.5,Gold,85.5,Platinum
+555572,GROSSMONT HOSPITAL D/P SNF,LA MESA,CA,5,5,3,,Non profit - Corporation,70,Gold,80,Gold
+555574,STONEY POINT HEALTHCARE CENTER,CHATSWORTH,CA,3,3,,,For profit - Limited Liability company,48.4,Bronze,58.4,Silver
+555578,HOLIDAY MANOR CARE CENTER,CANOGA PARK,CA,3,4,5,,For profit - Limited Liability company,59.1,Silver,69.1,Silver
+555579,Ararat Nursing Facility,MISSION HILLS,CA,1,3,2,SFF Candidate,Non profit - Corporation,25.2,Not Credentialed,35.2,Not Credentialed
+555583,MACLAY HEALTHCARE CENTER,SYLMAR,CA,2,3,5,SFF Candidate,For profit - Corporation,40,Bronze,50,Bronze
+555585,THE SHORES POST-ACUTE,SAN DIEGO,CA,3,3,4,,For profit - Corporation,67.2,Silver,77.2,Gold
+555587,TOTALLY KIDS REHABILITATION HOSPITAL - D/P SNF,LOMA LINDA,CA,5,4,5,,For profit - Corporation,65.5,Silver,75.5,Gold
+555588,VIBRA HOSPITAL OF NORTHERN CALIFORNIA D/P SNF,REDDING,CA,5,4,5,,For profit - Corporation,60.6,Silver,70.6,Gold
+555589,WHITTIER HOSPITAL MEDICAL CTR D/P SNF,WHITTIER,CA,4,4,,,For profit - Corporation,60.8,Silver,70.8,Gold
+555590,HEALDSBURG HOSPITAL D/P SNF,HEALDSBURG,CA,5,,4,,Non profit - Corporation,45,Bronze,55,Silver
+555592,San Luis Transitional Care,San Luis Obispo,CA,5,5,5,,For profit - Corporation,71.6,Gold,81.6,Gold
+555595,SMITH RANCH SKILLED NURSING & REHABILITATION CENTE,SAN RAFAEL,CA,3,3,5,,For profit - Limited Liability company,66.9,Silver,76.9,Gold
+555596,PARKSIDE HEALTH AND WELLNESS CENTER,EL CAJON,CA,5,5,5,,For profit - Corporation,68.4,Silver,78.4,Gold
+555599,TORRANCE MEMORIAL MED CTR SNF/DP,TORRANCE,CA,5,5,5,,Non profit - Other,67.4,Silver,77.4,Gold
+555605,GLENHAVEN HEALTHCARE,GLENDALE,CA,3,3,4,,For profit - Limited Liability company,56.7,Silver,66.7,Silver
+555609,GLENDALE HEALTHCARE CENTER,GLENDALE,CA,5,3,5,,For profit - Individual,77.5,Gold,87.5,Platinum
+555610,EMANATE HEALTH INTER-COMMUNITY HOSPITAL- D/P SNF,COVINA,CA,5,5,5,,Non profit - Other,68.6,Silver,78.6,Gold
+555611,MORTON BAKAR CENTER,HAYWARD,CA,5,5,5,,For profit - Corporation,69.9,Silver,79.9,Gold
+555613,THE GROVE CARE AND WELLNESS,RIVERSIDE,CA,5,4,5,,For profit - Corporation,81.9,Gold,91.9,Platinum
+555616,ARARAT POST ACUTE,GLENDALE,CA,5,5,5,,For profit - Corporation,75.3,Gold,85.3,Platinum
+555619,Arroyo Grande Care Center,Arroyo Grande,CA,5,4,5,,For profit - Corporation,88.5,Platinum,98.5,Platinum
+555623,HEMET VALLEY HEALTHCARE CENTER,HEMET,CA,4,3,3,,For profit - Corporation,47.7,Bronze,57.7,Silver
+555625,CALIFORNIA PARK POST ACUTE,CHICO,CA,4,3,4,,For profit - Corporation,71.6,Gold,81.6,Gold
+555630,HILLCREST HEIGHTS HEALTHCARE CENTER,SAN DIEGO,CA,3,4,4,,For profit - Limited Liability company,63.9,Silver,73.9,Gold
+555634,GREATER EL MONTE COMMUNITY HOS,EL MONTE,CA,4,4,,,For profit - Corporation,58.4,Silver,68.4,Silver
+555635,COURTYARD CARE CENTER,SAN JOSE,CA,3,3,4,,For profit - Limited Liability company,65,Silver,75,Gold
+555638,LOS ANGELES COMM HOSPITAL,LOS ANGELES,CA,3,1,,,For profit - Corporation,44.5,Bronze,54.5,Bronze
+555639,THE MEADOWS OF NAPA VALLEY,NAPA,CA,5,5,4,,Non profit - Corporation,86.2,Platinum,96.2,Platinum
+555642,Redlands Comm Hosp D/p Snf,Redlands,CA,5,4,4,,Non profit - Corporation,67,Silver,77,Gold
+555645,AUBURN RAVINE HEALTHCARE CENTER,AUBURN,CA,5,3,5,,For profit - Limited Liability company,76.8,Gold,86.8,Platinum
+555649,WEST COVINA MEDICAL CENTER D/P SNF,WEST COVINA,CA,3,1,3,,For profit - Corporation,42,Bronze,52,Bronze
+555651,STANLEY HEALTHCARE CENTER,WESTMINSTER,CA,2,1,3,,For profit - Limited Liability company,39.7,Not Credentialed,49.7,Bronze
+555652,WILLOW CREEK HEALTHCARE CENTER,CLOVIS,CA,3,2,5,,For profit - Limited Liability company,56.1,Silver,66.1,Silver
+555654,PRESBYTERIAN INTERCOMM HOSP DP/SNF,WHITTIER,CA,5,5,4,,Non profit - Corporation,70.9,Gold,80.9,Gold
+555657,BELMONT HEALTHCARE CENTER,BELMONT,CA,5,2,5,,For profit - Corporation,76.3,Gold,86.3,Platinum
+555658,RIVER WALK CARE CENTER,PORTERVILLE,CA,2,2,4,,For profit - Limited Liability company,42,Bronze,52,Bronze
+555659,SAN DIEGO POST-ACUTE CENTER,EL CAJON,CA,1,3,1,,For profit - Limited Liability company,30.7,Not Credentialed,40.7,Bronze
+555660,ZUCKERBERG SAN FRANCISCO GENERAL HOSP & TRAUMA SNF,SAN FRANCISCO,CA,5,5,,,Government - City/county,69.3,Silver,79.3,Gold
+555663,LINDSAY GARDENS NURSING & REHABILITATION,LINDSAY,CA,4,3,4,,For profit - Limited Liability company,73.1,Gold,83.1,Gold
+555667,GARDEN PARK CARE CENTER,GARDEN GROVE,CA,4,3,5,,For profit - Limited Liability company,73.2,Gold,83.2,Gold
+555668,"NORWALK SKILLED NURSING & WELLNESS CENTRE, LLC",NORWALK,CA,1,3,3,,For profit - Corporation,33.9,Not Credentialed,43.9,Bronze
+555671,TERRACE VIEW CARE CENTER,FULLERTON,CA,5,4,5,,For profit - Corporation,83.9,Gold,93.9,Platinum
+555673,ASBURY PARK NURSING & REHABILITATION CENTER,SACRAMENTO,CA,3,4,5,,For profit - Limited Liability company,67.8,Silver,77.8,Gold
+555677,"HAWTHORNE HEALTHCARE & WELLNESS CENTRE, LP",HAWTHORNE,CA,4,2,,,For profit - Partnership,54.8,Bronze,64.8,Silver
+555682,MARYSVILLE POST-ACUTE,MARYSVILLE,CA,4,3,4,,For profit - Limited Liability company,70.5,Gold,80.5,Gold
+555684,LEGACY POST ACUTE CARE,MARTINEZ,CA,5,4,4,,For profit - Corporation,81.8,Gold,91.8,Platinum
+555686,STUDIO CITY REHABILITATION CENTER,STUDIO CITY,CA,1,3,4,SFF Candidate,For profit - Corporation,39.9,Not Credentialed,49.9,Bronze
+555688,ANAHEIM POINT,ANAHEIM,CA,1,3,4,,For profit - Limited Liability company,44.6,Bronze,54.6,Bronze
+555690,ALAMEDA CARE CENTER,BURBANK,CA,1,4,4,,For profit - Corporation,45.4,Bronze,55.4,Silver
+555698,BARTON HOSPITAL D/P SNF,SOUTH LAKE TAHOE,CA,5,5,5,,Non profit - Corporation,87.8,Platinum,97.8,Platinum
+555700,BEVERLY HILLS REHABILITATION CENTRE,LOS ANGELES,CA,2,3,4,,For profit - Limited Liability company,52,Bronze,62,Silver
+555701,Simi Healthcare Center,Simi Valley,CA,3,2,5,,For profit - Limited Liability company,57.9,Silver,67.9,Silver
+555702,THE ORCHARDS POST-ACUTE,BAKERSFIELD,CA,1,3,2,,For profit - Limited Liability company,34.4,Not Credentialed,44.4,Bronze
+555703,RIDGEWAY POST ACUTE,PETALUMA,CA,1,3,4,,For profit - Limited Liability company,38.3,Not Credentialed,48.3,Bronze
+555706,DEL AMO GARDENS CARE CENTER,TORRANCE,CA,4,4,3,,For profit - Limited Liability company,66.8,Silver,76.8,Gold
+555707,IMPERIAL CARE CENTER,STUDIO CITY,CA,1,3,1,SFF Candidate,For profit - Limited Liability company,17.5,Not Credentialed,27.5,Not Credentialed
+555709,CHAPMAN GLOBAL MEDICAL CENTER D/P SNF,ORANGE,CA,4,3,4,,For profit - Corporation,55.5,Silver,65.5,Silver
+555710,TICE VALLEY POST ACUTE,WALNUT CREEK,CA,5,4,5,,For profit - Limited Liability company,81.6,Gold,91.6,Platinum
+555711,COMMUNITY CARE ON PALM,RIVERSIDE,CA,3,3,5,,For profit - Limited Liability company,57.1,Silver,67.1,Silver
+555712,MORGAN HILL HEALTHCARE CENTER,MORGAN HILL,CA,3,1,5,,For profit - Limited Liability company,54.1,Bronze,64.1,Silver
+555713,MEADOWOOD A HEALTH AND REHABILITATION CENTER,STOCKTON,CA,4,4,4,,Non profit - Corporation,72.6,Gold,82.6,Gold
+555715,COLONIAL GARDENS NURSING HOME,PICO RIVERA,CA,1,3,1,,For profit - Limited Liability company,23.7,Not Credentialed,33.7,Not Credentialed
+555716,PARK VIEW NURSING AND SUBACUTE,RESEDA,CA,2,2,4,,For profit - Limited Liability company,55.7,Silver,65.7,Silver
+555717,WINDSOR CARE CENTER OF SACRAMENTO,SACRAMENTO,CA,2,1,5,,For profit - Limited Liability company,34.1,Not Credentialed,44.1,Bronze
+555718,ROWNTREE GARDENS,STANTON,CA,4,4,5,,Non profit - Church related,75.3,Gold,85.3,Platinum
+555719,IMPERIAL CREST HEALTH CARE CENTER,HAWTHORNE,CA,3,2,4,,For profit - Corporation,55.9,Silver,65.9,Silver
+555723,SANTA FE POST-ACUTE,VISTA,CA,1,1,4,,For profit - Limited Liability company,39.7,Not Credentialed,49.7,Bronze
+555726,MAR VISTA COUNTRY VILLA HEALTHCARE & WELLNESS,LOS ANGELES,CA,2,2,3,,For profit - Limited Liability company,38.2,Not Credentialed,48.2,Bronze
+555727,LAUREL CREEK HEALTH CENTER,FAIRFIELD,CA,4,5,4,,Non profit - Other,68.9,Silver,78.9,Gold
+555728,SAN FRANCISCO TOWERS,SAN FRANCISCO,CA,5,5,5,,Non profit - Corporation,90.2,Platinum,100,Platinum
+555729,ARCADIA CARE CENTER,ARCADIA,CA,2,3,2,,For profit - Limited Liability company,47,Bronze,57,Silver
+555730,FOOTHILL REGIONAL MEDICAL CENTER D/P SNF,TUSTIN,CA,4,,,,For profit - Corporation,47.5,Bronze,57.5,Silver
+555731,DEPT OF STATE HOSPITALS - METROPOLITAN  SNF,NORWALK,CA,2,5,4,,Government - State,35.2,Not Credentialed,45.2,Bronze
+555732,"SANTA FE HEIGHTS HEALTHCARE CENTER, LLC",COMPTON,CA,1,3,4,,For profit - Individual,37.5,Not Credentialed,47.5,Bronze
+555733,THE PAVILION AT SUNNY HILLS,FULLERTON,CA,2,4,4,,For profit - Partnership,62.7,Silver,72.7,Gold
+555734,CHILDRENS HC ORG NO CA -PEDIATRIC HOSPITAL D/P SNF,CAMPBELL,CA,5,,5,,For profit - Limited Liability company,51.4,Bronze,61.4,Silver
+555735,RICHMOND POST ACUTE CARE,RICHMOND,CA,5,5,5,,For profit - Limited Liability company,74.8,Gold,84.8,Gold
+555736,GOLDEN SONORA CARE CENTER,SONORA,CA,1,3,1,,For profit - Limited Liability company,28.2,Not Credentialed,38.2,Not Credentialed
+555737,BAYSHIRE SAN DIMAS POST-ACUTE,SAN DIMAS,CA,3,3,5,,For profit - Corporation,32.3,Not Credentialed,42.3,Bronze
+555738,Terrace Post Acute,VAN NUYS,CA,1,3,4,,For profit - Corporation,40.8,Bronze,50.8,Bronze
+555739,THE SPRINGS AT PACIFIC REGENT,SAN DIEGO,CA,5,3,5,,For profit - Limited Liability company,63,Silver,73,Gold
+555740,VISTA REAL POST ACUTE,BEAUMONT,CA,4,4,5,,For profit - Limited Liability company,74.1,Gold,84.1,Gold
+555742,DESERT MOUNTAIN CARE CENTER,INDIO,CA,4,2,4,,For profit - Limited Liability company,70.3,Gold,80.3,Gold
+555744,SIENA SKILLED NURSING AND REHABILITATION CENTER,AUBURN,CA,5,5,4,,For profit - Limited Liability company,78.5,Gold,88.5,Platinum
+555745,BAYSHIRE CARLSBAD,CARLSBAD,CA,5,3,5,,For profit - Limited Liability company,60.9,Silver,70.9,Gold
+555746,BAYSHIRE TORREY PINES POST-ACUTE,SAN DIEGO,CA,4,3,4,,For profit - Limited Liability company,44.3,Bronze,54.3,Bronze
+555747,MURRIETA HEALTH AND REHABILITATION CENTER,MURRIETA,CA,2,3,4,,For profit - Limited Liability company,55.1,Silver,65.1,Silver
+555748,BERKLEY EAST HEALTHCARE CENTER,SANTA MONICA,CA,2,2,5,,For profit - Limited Liability company,49.7,Bronze,59.7,Silver
+555749,COVENANT VILLAGE CARE CENTER,TURLOCK,CA,5,4,5,,Non profit - Corporation,81.5,Gold,91.5,Platinum
+555751,Newport Subacute Healthcare Center,COSTA MESA,CA,1,2,4,,For profit - Corporation,33.2,Not Credentialed,43.2,Bronze
+555753,HEALTHBRIDGE CHILDREN'S HOSPITAL - ORANGE D/P SNF,ORANGE,CA,4,3,,,For profit - Limited Liability company,53.8,Bronze,63.8,Silver
+555754,VILLAGE SQUARE HEALTHCARE CENTER,SAN MARCOS,CA,4,3,3,,For profit - Partnership,67.4,Silver,77.4,Gold
+555755,GREEN ACRES HEALTHCARE CENTER,ROSEMEAD,CA,1,4,3,,For profit - Corporation,37.7,Not Credentialed,47.7,Bronze
+555757,MILPITAS CARE CENTER,MILPITAS,CA,2,3,4,,For profit - Corporation,47.8,Bronze,57.8,Silver
+555758,NEW BETHANY SKILLED NURSING,LOS BANOS,CA,2,4,3,,Non profit - Corporation,53.1,Bronze,63.1,Silver
+555762,Samarkand Skilled Nursing Facility,Santa Barbara,CA,5,4,4,,Non profit - Corporation,83.1,Gold,93.1,Platinum
+555763,SAN JUAN HILLS HEALTHCARE CENTER,SAN JUAN CAPISTRANO,CA,4,3,5,,For profit - Limited Liability company,50.5,Bronze,60.5,Silver
+555764,PALOMAR HEIGHTS POST ACUTE,ESCONDIDO,CA,3,3,5,,For profit - Limited Liability company,58.6,Silver,68.6,Silver
+555765,THE HILLS POST ACUTE,SANTA ANA,CA,2,3,3,,For profit - Corporation,47.7,Bronze,57.7,Silver
+555766,SIERRA VIEW MEDICAL CENTER,PORTERVILLE,CA,4,3,4,,For profit - Corporation,59.4,Silver,69.4,Silver
+555767,BELLAKEN SKILLED NURSING CENTER,OAKLAND,CA,5,2,5,,For profit - Corporation,80.8,Gold,90.8,Platinum
+555768,BAYSHIRE YORBA LINDA POST-ACUTE,YORBA LINDA,CA,4,3,5,,For profit - Individual,49,Bronze,59,Silver
+555769,UNIVERSITY RETIREMENT COMMUNITY AT DAVIS,DAVIS,CA,5,5,5,,Non profit - Other,83.4,Gold,93.4,Platinum
+555770,Camarillo Healthcare Center,Camarillo,CA,5,3,5,,For profit - Corporation,80.7,Gold,90.7,Platinum
+555771,BROOKDALE RIVERWALK SNF (CA),BAKERSFIELD,CA,1,4,3,,For profit - Corporation,44.2,Bronze,54.2,Bronze
+555772,Joshua Tree Post Acute,Yucca Valley,CA,4,2,2,,For profit - Limited Liability company,50.7,Bronze,60.7,Silver
+555773,Indian Canyon Post Acute,Yucca Valley,CA,4,3,3,,For profit - Limited Liability company,67.7,Silver,77.7,Gold
+555775,BAYSHIRE RANCHO MIRAGE,RANCHO MIRAGE,CA,4,2,4,,For profit - Individual,46.1,Bronze,56.1,Silver
+555776,GRIDLEY POST ACUTE,GRIDLEY,CA,4,4,3,,For profit - Limited Liability company,63.3,Silver,73.3,Gold
+555777,Bishop Care Center,Bishop,CA,3,2,3,,For profit - Limited Liability company,55.4,Silver,65.4,Silver
+555780,VILLA DEL RIO GARDENS,BELL GARDENS,CA,2,1,,,For profit - Corporation,37.6,Not Credentialed,47.6,Bronze
+555781,VILLA DEL RIO,BELL GARDENS,CA,1,3,,SFF Candidate,For profit - Corporation,15.8,Not Credentialed,25.8,Not Credentialed
+555785,COURTYARD CARE CENTER,SIGNAL HILL,CA,3,3,5,,For profit - Corporation,65.8,Silver,75.8,Gold
+555786,OCEAN PARK HEALTHCARE,SANTA MONICA,CA,2,3,2,,For profit - Limited Liability company,43,Bronze,53,Bronze
+555787,"WHITTIER NURSING AND WELLNESS CENTER, INC",WHITTIER,CA,5,3,5,,For profit - Corporation,73.2,Gold,83.2,Gold
+555790,CEDAR CREST NURSING AND REHABILITATION CENTER,SUNNYVALE,CA,4,4,5,,For profit - Limited Liability company,78.7,Gold,88.7,Platinum
+555791,THE GARDENS HEALTHCARE CENTER,NORTHRIDGE,CA,3,2,5,,For profit - Limited Liability company,40.3,Bronze,50.3,Bronze
+555792,SUNNYVALE POST-ACUTE CENTER,SUNNYVALE,CA,2,2,5,,For profit - Limited Liability company,54.9,Bronze,64.9,Silver
+555793,VI AT LA JOLLA VILLAGE,SAN DIEGO,CA,5,5,5,,For profit - Limited Liability company,89.5,Platinum,99.5,Platinum
+555794,Sherwood Oaks Post Acute,Thousand Oaks,CA,5,3,5,,For profit - Limited Liability company,80.7,Gold,90.7,Platinum
+555795,VETERANS HOME OF CALIFORNIA - CHULA VISTA,CHULA VISTA,CA,5,5,4,,Government - State,63.4,Silver,73.4,Gold
+555796,MISSION CARE CENTER,ROSEMEAD,CA,5,2,5,,For profit - Corporation,76.9,Gold,86.9,Platinum
+555797,GORDON LANE CARE CENTER,FULLERTON,CA,2,3,4,,For profit - Limited Liability company,57.3,Silver,67.3,Silver
+555798,WOODSIDE HEALTHCARE CENTER,SACRAMENTO,CA,4,4,4,,For profit - Corporation,75.3,Gold,85.3,Platinum
+555799,THE RIDGE POST ACUTE,SAN JOSE,CA,3,1,5,,For profit - Limited Liability company,62.5,Silver,72.5,Gold
+555801,PINE CREEK CARE CENTER,ROSEVILLE,CA,5,2,5,,For profit - Corporation,76.2,Gold,86.2,Platinum
+555802,COUNTRY CREST POST-ACUTE,OROVILLE,CA,4,2,5,,For profit - Limited Liability company,68.2,Silver,78.2,Gold
+555804,VICTORIA POST ACUTE CARE,EL CAJON,CA,4,4,5,,For profit - Corporation,74.3,Gold,84.3,Gold
+555805,BEL VISTA HEALTHCARE CENTER,LONG BEACH,CA,4,2,5,,For profit - Corporation,62,Silver,72,Gold
+555806,GLENBROOK,CARLSBAD,CA,5,5,5,,For profit - Limited Liability company,84.3,Gold,94.3,Platinum
+555808,SANTA MONICA REHABILITATION CENTER,SANTA MONICA,CA,1,1,3,SFF Candidate,For profit - Limited Liability company,25.8,Not Credentialed,35.8,Not Credentialed
+555809,ALL SAINT'S SUBACUTE & TRANSITIONAL CARE,SAN LEANDRO,CA,1,2,4,,For profit - Limited Liability company,37.3,Not Credentialed,47.3,Bronze
+555813,DEVONSHIRE OAKS NURSING CENTER,REDWOOD CITY,CA,3,1,4,,For profit - Corporation,59.2,Silver,69.2,Silver
+555815,TOTALLY KIDS SPECIALTY HEALTHCARE - SUN VALLEY,SUN VALLEY,CA,4,4,5,,For profit - Corporation,59,Silver,69,Silver
+555816,LAWNDALE HEALTHCARE & WELLNESS CENTRE LLC,LAWNDALE,CA,1,4,4,,For profit - Limited Liability company,40.6,Bronze,50.6,Bronze
+555819,ELMWOOD CARE CENTER,BERKELEY,CA,3,4,3,,For profit - Individual,62.4,Silver,72.4,Gold
+555822,CANYON OAKS NURSING AND REHABILITATION CENTER,CANOGA PARK,CA,3,4,5,,For profit - Limited Liability company,69.4,Silver,79.4,Gold
+555823,INTERCOMMUNITY CARE CENTER,LONG BEACH,CA,2,2,5,,Non profit - Corporation,24,Not Credentialed,34,Not Credentialed
+555825,SAN MARINO HEALTHCARE CENTER,SAN GABRIEL,CA,4,3,5,,For profit - Corporation,73.3,Gold,83.3,Gold
+555826,"THE REDWOODS, A COMMUNITY OF SENIORS",MILL VALLEY,CA,1,1,3,,Non profit - Corporation,24.3,Not Credentialed,34.3,Not Credentialed
+555827,ATHERTON PARK POST-ACUTE,MENLO PARK,CA,4,3,5,,For profit - Limited Liability company,72.3,Gold,82.3,Gold
+555830,Lompoc Skilled Nursing & Rehabilitation Center,Lompoc,CA,4,4,3,,For profit - Limited Liability company,66.5,Silver,76.5,Gold
+555831,HERMAN HEALTH CARE CENTER,SAN JOSE,CA,1,4,,,For profit - Limited Liability company,26.2,Not Credentialed,36.2,Not Credentialed
+555832,CLARA BALDWIN STOCKER HOME FOR WOMEN,WEST COVINA,CA,2,1,5,,Non profit - Other,27.4,Not Credentialed,37.4,Not Credentialed
+555835,VI AT PALO ALTO,PALO ALTO,CA,5,5,5,,For profit - Limited Liability company,88.5,Platinum,98.5,Platinum
+555836,ARBOL HEALTHCARE CENTER OF SANTA ROSA,SANTA ROSA,CA,4,4,3,,For profit - Limited Liability company,67.1,Silver,77.1,Gold
+555838,"CAMDEN POSTACUTE CARE, INC",CAMPBELL,CA,3,2,2,,For profit - Limited Liability company,55.2,Silver,65.2,Silver
+555839,DREIER'S NURSING CARE CENTER,GLENDALE,CA,2,3,3,,For profit - Corporation,41.3,Bronze,51.3,Bronze
+555841,BAYWOOD POST ACUTE,CAMPBELL,CA,4,3,5,,For profit - Limited Liability company,70.7,Gold,80.7,Gold
+555842,JONES CONVALESCENT HOSPITAL,SAN LEANDRO,CA,4,3,4,,For profit - Corporation,55.3,Silver,65.3,Silver
+555843,MASONIC HOME,UNION CITY,CA,4,5,1,,Non profit - Corporation,59.8,Silver,69.8,Silver
+555844,NOVATO HEALTHCARE CENTER,NOVATO,CA,1,4,1,,For profit - Individual,26.5,Not Credentialed,36.5,Not Credentialed
+555846,JOYCE EISENBERG KEEFER MEDICAL CENTER D/P SNF,RESEDA,CA,5,5,5,,Non profit - Corporation,88,Platinum,98,Platinum
+555848,PROVIDENCE LITTLE COMP OF MARY SUBACUTE CARE CTR,SAN PEDRO,CA,3,4,4,,Non profit - Corporation,49.7,Bronze,59.7,Silver
+555849,VISTA DEL SOL CARE CENTER,LOS ANGELES,CA,2,4,4,,For profit - Limited Liability company,47.9,Bronze,57.9,Silver
+555850,ALHAMBRA HOSPITAL MED CTR DP/SNF,ALHAMBRA,CA,4,3,4,,For profit - Partnership,58.7,Silver,68.7,Silver
+555851,BAY AREA HEALTHCARE CENTER,OAKLAND,CA,5,5,3,,For profit - Partnership,71.7,Gold,81.7,Gold
+555852,PARK AVENUE HEALTHCARE & WELLNESS CENTER,POMONA,CA,1,3,1,,For profit - Limited Liability company,23.3,Not Credentialed,33.3,Not Credentialed
+555853,Veterans Home Of California - Barstow,BARSTOW,CA,5,5,5,,Government - State,68.8,Silver,78.8,Gold
+555854,Mesa Glen Care Center,GLENDORA,CA,1,3,2,SFF Candidate,For profit - Individual,25.2,Not Credentialed,35.2,Not Credentialed
+555855,BAYWOOD COURT HEALTH CENTER,CASTRO VALLEY,CA,5,5,5,,Non profit - Corporation,89.4,Platinum,99.4,Platinum
+555856,PENINSULA POST-ACUTE,BURLINGAME,CA,3,2,5,,For profit - Limited Liability company,42.4,Bronze,52.4,Bronze
+555857,Oakview Skilled Nursing,Thousand Oaks,CA,5,4,5,,For profit - Partnership,88.8,Platinum,98.8,Platinum
+555859,KINDRED HOSPITAL BREA D/P SNF,BREA,CA,5,4,5,,For profit - Corporation,86,Platinum,96,Platinum
+555861,GRAND OAKS CARE,TULARE,CA,2,2,4,,For profit - Limited Liability company,48,Bronze,58,Silver
+555862,VILLA SCALABRINI SPECIAL CARE,SUN VALLEY,CA,3,3,4,,Non profit - Church related,49.4,Bronze,59.4,Silver
+555865,HUNTINGTON HEALTHCARE CENTER,LOS ANGELES,CA,3,4,1,,For profit - Corporation,46.3,Bronze,56.3,Silver
+555866,SIERRA VISTA HEALTHCARE,FRESNO,CA,1,4,4,,For profit - Limited Liability company,45.4,Bronze,55.4,Silver
+555867,FOREST HILL MANOR HEALTH CENTER,PACIFIC GROVE,CA,3,4,4,,For profit - Limited Liability company,45.8,Bronze,55.8,Silver
+555869,LAUREL HEIGHTS COMMUNITY CARE,SAN FRANCISCO,CA,5,4,5,,For profit - Corporation,56.8,Silver,66.8,Silver
+555870,BELLA VISTA HEALTH CENTER,LEMON GROVE,CA,5,3,4,,For profit - Limited Liability company,78.6,Gold,88.6,Platinum
+555871,SOMERSET SUBACUTE AND CARE,EL CAJON,CA,3,2,4,,For profit - Corporation,56.2,Silver,66.2,Silver
+555872,CHAPARRAL HOUSE,BERKELEY,CA,5,4,5,,Non profit - Corporation,81.1,Gold,91.1,Platinum
+555873,SOUTH BAY POST ACUTE CARE,CHULA VISTA,CA,5,4,5,,For profit - Limited Liability company,86.1,Platinum,96.1,Platinum
+555874,SOUTHERN CALIFORNIA HOSP AT CULVER CITY D/P SNF,CULVER CITY,CA,2,1,5,,For profit - Limited Liability company,29.7,Not Credentialed,39.7,Not Credentialed
+555875,Channel Islands Post Acute,Santa Barbara,CA,4,4,,,For profit - Corporation,60.9,Silver,70.9,Gold
+555876,Alta Healthcare Center of Camarillo,Camarillo,CA,4,4,3,,For profit - Limited Liability company,54.1,Bronze,64.1,Silver
+555877,RIDGECREST REGIONAL TRANSITIONAL CARE AND REHABILI,RIDGECREST,CA,2,3,2,,Non profit - Corporation,39.3,Not Credentialed,49.3,Bronze
+555878,"GRANITE HILLS HEALTHCARE & WELLNESS CENTRE, LLC",EL CAJON,CA,2,2,4,,For profit - Limited Liability company,52.4,Bronze,62.4,Silver
+555879,ALL SAINT'S MAUBERT,SAN LEANDRO,CA,1,3,1,,For profit - Limited Liability company,28.5,Not Credentialed,38.5,Not Credentialed
+555880,CLEAR VIEW CONVALESCENT CENTER,GARDENA,CA,5,4,5,,For profit - Corporation,67.2,Silver,77.2,Gold
+555881,CLEAR VIEW SANITARIUM,GARDENA,CA,5,4,4,,For profit - Corporation,66.9,Silver,76.9,Gold
+555883,WEST ANAHEIM MEDICAL CENTER D/P SNF,ANAHEIM,CA,5,5,4,,For profit - Corporation,68.4,Silver,78.4,Gold
+555884,"RIVERSIDE HEIGHTS HEALTHCARE CENTER, LLC",RIVERSIDE,CA,5,4,4,,For profit - Partnership,65,Silver,75,Gold
+555885,SHERMAN OAKS HOSPITAL SNF DP,SHERMAN OAKS,CA,4,4,5,,For profit - Corporation,59.7,Silver,69.7,Silver
+555887,LAKESIDE SPECIAL CARE CENTER,LAKESIDE,CA,5,5,5,,For profit - Limited Liability company,69.1,Silver,79.1,Gold
+555889,MOUNTAIN MANOR SENIOR RESIDENCE,CARMICHAEL,CA,3,5,4,,For profit - Corporation,54.7,Bronze,64.7,Silver
+555890,Hillcrest Nursing Home,San Bernardino,CA,5,1,5,,For profit - Corporation,73.9,Gold,83.9,Gold
+555891,VETERANS HOME OF CALIFORNIA - REDDING,REDDING,CA,5,5,4,,Government - State,61.4,Silver,71.4,Gold
+555892,Rolling Hills Care Center,SELMA,CA,4,2,5,,For profit - Limited Liability company,49.1,Bronze,59.1,Silver
+555893,PASADENA NURSING CENTER,PASADENA,CA,2,3,4,,For profit - Limited Liability company,45.2,Bronze,55.2,Silver
+555894,FOOTHILL HEIGHTS CARE CENTER,PASADENA,CA,3,2,4,,For profit - Limited Liability company,53.4,Bronze,63.4,Silver
+555895,CREEKVIEW SKILLED NURSING,PLEASANTON,CA,5,5,5,,For profit - Limited Liability company,90,Platinum,100,Platinum
+555896,"Arrowhead Healthcare Center, LLC",San Bernardino,CA,5,4,5,,For profit - Limited Liability company,62.2,Silver,72.2,Gold
+555897,"MONTEREY HEALTHCARE & WELLNESS CENTRE, LP",ROSEMEAD,CA,3,5,4,,For profit - Individual,60.8,Silver,70.8,Gold
+555899,STRATFORD VILLA POST-ACUTE,LIVERMORE,CA,5,2,5,,For profit - Limited Liability company,66.2,Silver,76.2,Gold
+555900,VETERANS HOME OF CALIFORNIA - FRESNO,FRESNO,CA,5,5,5,,Government - State,66.6,Silver,76.6,Gold
+555901,ANBERRY TRANSITIONAL CARE,MERCED,CA,2,3,4,,For profit - Partnership,58.5,Silver,68.5,Silver
+555902,HEIGHT STREET SKILLED CARE,BAKERSFIELD,CA,1,3,2,,For profit - Limited Liability company,32,Not Credentialed,42,Bronze
+555903,THE GARDENS OF EL MONTE,EL MONTE,CA,2,2,4,,For profit - Individual,51.7,Bronze,61.7,Silver
+555904,THE ELLISON JOHN TRANSITIONAL CARE CENTER,LANCASTER,CA,1,3,4,,For profit - Individual,36.9,Not Credentialed,46.9,Bronze
+555905,"SERENETHOS CARE CENTER, LLC",HAYWARD,CA,4,3,4,,For profit - Limited Liability company,55.2,Silver,65.2,Silver
+555906,MEADOWBROOK VILLAGE CHRISTIAN RETIREMENT COMMUNITY,ESCONDIDO,CA,5,4,3,,Non profit - Corporation,77.2,Gold,87.2,Platinum
+555907,TRINITY HOSPITAL SKILLED NURSING FACILITY,WEAVERVILLE,CA,4,1,2,,For profit - Individual,48.6,Bronze,58.6,Silver
+555908,SOUTH PASADENA CARE CENTER,SOUTH PASADENA,CA,2,2,3,,For profit - Limited Liability company,41.4,Bronze,51.4,Bronze
+555909,COLUSA MEDICAL CENTER - SNF,COLUSA,CA,4,1,,,For profit - Limited Liability company,53.1,Bronze,63.1,Silver
+555910,Trellis Chino,Chino,CA,5,2,5,,For profit - Limited Liability company,61.5,Silver,71.5,Gold
+555911,GLENDALE ADVENTIST MEDICAL CENTER DP/SNF,GLENDALE,CA,5,5,4,,For profit - Partnership,71.3,Gold,81.3,Gold
+555912,KERN RIVER TRANSITIONAL CARE,BAKERSFIELD,CA,1,2,4,,For profit - Limited Liability company,39.4,Not Credentialed,49.4,Bronze
+555913,ADVANCED HEALTH CARE OF SACRAMENTO,NORTH SACRAMENTO,CA,4,4,4,,For profit - Limited Liability company,56.4,Silver,66.4,Silver
+555914,WE CARE SKILLED NURSING FACILITY,HAYWARD,CA,5,4,5,,For profit - Corporation,80.2,Gold,90.2,Platinum
+555915,THE SPRINGS HEALTH AND REHABILITATION CENTER,MURRIETA,CA,3,3,3,,For profit - Partnership,57.2,Silver,67.2,Silver
+555916,O'CONNOR HOSPITAL D/P SNF,SAN JOSE,CA,5,5,4,,Government - County,70.9,Gold,80.9,Gold
+555917,VETERANS HOME OF CALIFORNIA - WEST LOS ANGELES,LOS ANGELES,CA,3,5,4,,Government - State,56.1,Silver,66.1,Silver
+555918,FOWLER CARE CENTER,FOWLER,CA,4,3,5,,For profit - Limited Liability company,48.8,Bronze,58.8,Silver
+555919,IMPERIAL MANOR,IMPERIAL,CA,3,1,5,,For profit - Limited Liability company,32.4,Not Credentialed,42.4,Bronze
+555920,EVERGREEN CARE CENTER,FRESNO,CA,2,2,3,,For profit - Limited Liability company,47.1,Bronze,57.1,Silver
+555921,RANCHO BELLAGIO POST ACUTE,MORENO VALLEY,CA,2,2,4,,For profit - Limited Liability company,53.4,Bronze,63.4,Silver
+555922,ORCHARDS SKILLED NURSING,LADERA RANCH,CA,5,4,5,,For profit - Limited Liability company,83.4,Gold,93.4,Platinum
+555923,TEMECULA HEALTHCARE CENTER,TEMECULA,CA,2,3,4,,For profit - Limited Liability company,52.9,Bronze,62.9,Silver
+555924,BETHEL LUTHERAN HOME,SELMA,CA,2,1,2,,Non profit - Corporation,41.6,Bronze,51.6,Bronze
+555926,SHADELANDS POST ACUTE,WALNUT CREEK,CA,5,2,5,,For profit - Limited Liability company,61.5,Silver,71.5,Gold
+555927,PIH HEALTH GOOD SAMARITAN HOSPITAL D/P SNF,LOS ANGELES,CA,5,5,2,,Non profit - Corporation,68.2,Silver,78.2,Gold
+555928,RIDGEVIEW SKILLED NURSING FACILITY,SAN DIEGO,CA,4,4,3,,For profit - Individual,51.3,Bronze,61.3,Silver
+555929,LAGUNA HONDA HOSPITAL & REHABILITATION CTR D/P SNF,SAN FRANCISCO,CA,3,5,3,,For profit - Individual,52.9,Bronze,62.9,Silver
+555932,CITRUS HEIGHTS HEALTH CENTER,COVINA,CA,5,5,5,,Non profit - Corporation,65.6,Silver,75.6,Gold
+555933,CHINESE HOSPITAL D/P SNF,SAN FRANCISCO,CA,,,,,Non profit - Corporation,30.5,Not Credentialed,40.5,Bronze
+555935,Stonehaven Senior Living,FRESNO,CA,,,,,For profit - Limited Liability company,28.1,Not Credentialed,38.1,Not Credentialed
