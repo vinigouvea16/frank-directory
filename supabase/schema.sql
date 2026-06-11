@@ -36,6 +36,11 @@ create table facilities (
   ownership_changes       integer default 0,
   chain_name              text,
   years_in_operation      integer,
+  staff_turnover_rate     numeric,    -- Total nursing staff turnover (%)
+  rn_turnover_rate        numeric,    -- Registered Nurse turnover (%)
+  most_recent_survey_date date,       -- Date of most recent standard health survey
+  recent_deficiency_count integer,    -- Total deficiencies from most recent survey cycle
+  infection_citation_count integer,   -- Citations from infection control inspections
   latitude                numeric,
   longitude               numeric,
   last_cms_update         date,
@@ -93,6 +98,27 @@ create table facility_claims (
   status          text default 'pending',  -- 'pending' | 'approved' | 'rejected'
   submitted_at    timestamptz default now()
 );
+
+-- ─────────────────────────────────────────
+-- facility_inspections (Phase 3 — inspection narrative layer)
+-- Schema placeholder. Population via CMS Form 2567 ingestion pipeline
+-- and LLM summarization is deferred to Phase 3.
+-- ─────────────────────────────────────────
+create table facility_inspections (
+  id                 uuid primary key default gen_random_uuid(),
+  ccn                text not null references facilities(ccn),
+  survey_date        date,
+  deficiency_count   integer,
+  scope_severity     text,         -- CMS scope/severity grid value (A–L)
+  narrative_raw      text,         -- raw Form 2567 text
+  narrative_summary  text,         -- LLM-generated plain-language summary (Phase 3)
+  narrative_flags    jsonb,        -- structured flags: abuse, neglect, falls, staffing (Phase 3)
+  processed_at       timestamptz,
+  created_at         timestamptz default now()
+);
+
+create index facility_inspections_ccn_idx on facility_inspections (ccn);
+create index facility_inspections_survey_date_idx on facility_inspections (survey_date desc);
 
 -- ─────────────────────────────────────────
 -- founding_member_interest

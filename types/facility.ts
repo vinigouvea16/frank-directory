@@ -14,6 +14,7 @@ export interface Facility {
   cms_staffing_rating: number | null
   cms_qm_rating: number | null
   rn_hours_per_resident: number | null
+  total_nurse_hours: number | null
   total_penalty_count: number
   total_fines_amount: number
   payment_denials: number
@@ -21,6 +22,11 @@ export interface Facility {
   abuse_icon: boolean
   chain_name: string | null
   years_in_operation: number | null
+  staff_turnover_rate: number | null
+  rn_turnover_rate: number | null
+  most_recent_survey_date: string | null
+  recent_deficiency_count: number | null
+  infection_citation_count: number | null
   latitude: number | null
   longitude: number | null
   last_cms_update: string | null
