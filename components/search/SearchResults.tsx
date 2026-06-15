@@ -32,7 +32,7 @@ export function SearchResults({ facilities, location }: SearchResultsProps) {
       <div className="mb-4 flex flex-wrap gap-2">
         <button
           onClick={() => setActiveBand(null)}
-          className="text-xs px-3 py-1 rounded-sm border transition-colors"
+          className={`text-xs px-3 py-1 rounded-sm border transition-colors ${activeBand === null ? "border-primary font-semibold" : ""}`}
           style={{ background: activeBand === null ? "hsl(var(--foreground))" : "", color: activeBand === null ? "hsl(var(--background))" : "" }}
         >
           All
@@ -40,12 +40,16 @@ export function SearchResults({ facilities, location }: SearchResultsProps) {
         {ALL_BANDS.map((band) => {
           const count = facilities.filter((f) => f.fti_band === band).length
           if (count === 0) return null
+          const isActive = activeBand === band
           return (
             <button
               key={band}
-              onClick={() => setActiveBand(activeBand === band ? null : band)}
-              className="text-xs px-3 py-1 rounded-sm border transition-colors hover:border-foreground"
-              style={{ fontWeight: activeBand === band ? 600 : 400 }}
+              onClick={() => setActiveBand(isActive ? null : band)}
+              className={`text-xs px-3 py-1 rounded-sm border transition-colors hover:border-foreground ${
+                isActive
+                  ? "font-semibold border-primary" // active styles
+                  : "font-normal"   // inactive styles
+              }`}
             >
               {band} ({count})
             </button>
