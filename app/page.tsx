@@ -3,7 +3,7 @@ import { FoundingMemberCTA } from "@/components/founding/FoundingMemberCTA"
 
 export default function HomePage() {
   return (
-    <main className="flex min-h-[calc(100vh-9rem)] flex-col items-center justify-center px-4">
+    <main className="flex lg:min-h-[calc(100vh-9rem)] min-h-[70vh] flex-col items-center justify-center px-4">
       <div className="flex flex-col items-center gap-6 text-center">
         <div className="space-y-2">
           <h1 className="text-6xl font-bold tracking-tighter">frank.</h1>
@@ -22,7 +22,7 @@ export default function HomePage() {
         </p>
       </div>
 
-      <div className="absolute bottom-8">
+      <div className="absolute lg:bottom-[10%] bottom-1/6 w-3/4 text-center lg:w-full">
         <FoundingMemberCTA />
       </div>
     </main>
