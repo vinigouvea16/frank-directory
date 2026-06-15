@@ -1,18 +1,39 @@
 "use client"
 
 import { useState } from "react"
+import { z } from "zod"
 import { Button } from "@/components/ui/button"
 import { Input } from "@/components/ui/input"
 import { Dialog, DialogContent, DialogHeader, DialogTitle, DialogDescription } from "@/components/ui/dialog"
+
+const schema = z.object({
+  name: z.string().min(3, "Name is required"),
+  email: z.string().email("Enter a valid email address"),
+  facility_name: z.string().optional(),
+})
+
+type FormErrors = Partial<Record<keyof z.infer<typeof schema>, string>>
 
 export function FoundingMemberCTA() {
   const [open, setOpen] = useState(false)
   const [done, setDone] = useState(false)
   const [submitting, setSubmitting] = useState(false)
+  const [errors, setErrors] = useState<FormErrors>({})
   const [form, setForm] = useState({ name: "", email: "", facility_name: "" })
 
   async function handleSubmit(e: React.FormEvent) {
     e.preventDefault()
+    const result = schema.safeParse(form)
+    if (!result.success) {
+      const fieldErrors: FormErrors = {}
+      for (const issue of result.error.issues) {
+        const key = issue.path[0] as keyof FormErrors
+        if (!fieldErrors[key]) fieldErrors[key] = issue.message
+      }
+      setErrors(fieldErrors)
+      return
+    }
+    setErrors({})
     setSubmitting(true)
     try {
       await fetch("/api/founding-member", {
@@ -24,6 +45,11 @@ export function FoundingMemberCTA() {
     } finally {
       setSubmitting(false)
     }
+  }
+
+  function setField<K extends keyof typeof form>(key: K, value: string) {
+    setForm((f) => ({ ...f, [key]: value }))
+    setErrors((e) => ({ ...e, [key]: undefined }))
   }
 
   return (
@@ -39,10 +65,10 @@ export function FoundingMemberCTA() {
       </p>
 
       <Dialog open={open} onOpenChange={setOpen}>
-        <DialogContent className="max-w-sm">
+        <DialogContent className="max-w-[90%] lg:max-w-md rounded-none">
           <DialogHeader>
-            <DialogTitle>Founding member interest</DialogTitle>
-            <DialogDescription>
+            <DialogTitle className="lg:text-lg">Founding member interest</DialogTitle>
+            <DialogDescription className="lg:text-sm">
               Lock in $199/mo forever. 50 slots available. We&apos;ll reach out with next steps.
             </DialogDescription>
           </DialogHeader>
@@ -52,26 +78,32 @@ export function FoundingMemberCTA() {
               You&apos;re on the list — we&apos;ll be in touch soon.
             </p>
           ) : (
-            <form onSubmit={handleSubmit} className="space-y-3 mt-2">
-              <Input
-                placeholder="Your name *"
-                required
-                value={form.name}
-                onChange={(e) => setForm((f) => ({ ...f, name: e.target.value }))}
-              />
-              <Input
-                type="email"
-                placeholder="Your email *"
-                required
-                value={form.email}
-                onChange={(e) => setForm((f) => ({ ...f, email: e.target.value }))}
-              />
-              <Input
+            <form onSubmit={handleSubmit} noValidate className="space-y-3 mt-2">
+              <div className="space-y-1">
+                <Input 
+                className="rounded-none"
+                  placeholder="Your name"
+                  value={form.name}
+                  onChange={(e) => setField("name", e.target.value)}
+                />
+                {errors.name && <p className="pl-2 text-xs text-destructive">{errors.name}</p>}
+              </div>
+              <div className="space-y-1">
+                <Input 
+                className="rounded-none"
+                  placeholder="Your email"
+                  value={form.email}
+                  onChange={(e) => setField("email", e.target.value)}
+                />
+                {errors.email && <p className="pl-2 text-xs text-destructive">{errors.email}</p>}
+              </div>
+              <Input 
+              className="rounded-none"
                 placeholder="Facility name"
                 value={form.facility_name}
-                onChange={(e) => setForm((f) => ({ ...f, facility_name: e.target.value }))}
+                onChange={(e) => setField("facility_name", e.target.value)}
               />
-              <Button type="submit" className="w-full" disabled={submitting}>
+              <Button type="submit" className="w-full rounded-none mt-3" size="lg" disabled={submitting}>
                 {submitting ? "Submitting…" : "Reserve my slot"}
               </Button>
             </form>
