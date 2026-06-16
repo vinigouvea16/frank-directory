@@ -25,5 +25,5 @@ export function isCaliforniaZip(zip: string): boolean {
   return result?.state === "CA"
 }
 
-export const RADIUS_OPTIONS = [1, 5, 20] as const
+export const RADIUS_OPTIONS = [1, 5, 10, 15, 20, 25] as const
 export type RadiusMiles = (typeof RADIUS_OPTIONS)[number]

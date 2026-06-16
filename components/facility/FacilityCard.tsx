@@ -9,7 +9,7 @@ interface FacilityCardProps {
 }
 
 export function FacilityCard({ facility }: FacilityCardProps) {
-  const bandHex = facility.fti_band ? FTI_BANDS[facility.fti_band].hex : "#E5E7EB"
+  const bandHex = facility.fti_band ? (FTI_BANDS[facility.fti_band]?.hex ?? "#E5E7EB") : "#E5E7EB"
 
   return (
     <Link href={`/facility/${facility.ccn}`} className="block group">

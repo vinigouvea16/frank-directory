@@ -101,7 +101,6 @@ The marketing site (whatsfrank.com) is a separate repo. This directory assumes t
 - **FTI algorithm calibration:** 833/1162 facilities diverge significantly from Ron's pre-scored CSV. Ron needs to share the real scoring formula, clarify what triggers the enforcement flag (active-only vs. historical), and explain 162 facilities missing from the CMS data. See `reference_files/fti_alignment_for_ron.md` and `reference_files/fti_comparison_report.txt`.
 - **Bronze band threshold:** Currently set to 45–54 (provisional). Pending confirmation from Ron and the Board. To update: change the CASE thresholds in `supabase/functions.sql` → `calculate_fti()` and run `recalculate_all_fti()` in the Supabase SQL editor.
 - **Legal disclaimer copy:** Footer and facility pages use placeholder text. Ron's attorney needs to provide the final approved copy before go-live.
-- **Care Navigator URL:** `components/facility/CareNavigatorCTA.tsx` currently links to `https://whatsfrank.com`. Update to the specific purchase page URL when Ron provides it.
 
 ---
 

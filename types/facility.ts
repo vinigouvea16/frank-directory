@@ -48,7 +48,7 @@ export interface FTIScore {
   calculated_at: string
 }
 
-export type FTIBand = "Platinum" | "Gold" | "Silver" | "Bronze" | "Needs Attention"
+export type FTIBand = "Platinum" | "Gold" | "Silver" | "Needs Attention"
 
 export interface FacilityWithScore extends Facility {
   fti_score: number | null

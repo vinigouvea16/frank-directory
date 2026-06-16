@@ -121,6 +121,28 @@ create index facility_inspections_ccn_idx on facility_inspections (ccn);
 create index facility_inspections_survey_date_idx on facility_inspections (survey_date desc);
 
 -- ─────────────────────────────────────────
+-- facility_fti_history
+-- Snapshot of fti_scores taken before each monthly recalculation.
+-- Powers the monthly change report sent to Ron.
+-- ─────────────────────────────────────────
+create table facility_fti_history (
+  ccn               text not null references facilities(ccn),
+  fti_score         numeric,
+  fti_band          text,
+  f1_tenure         numeric,
+  f2_regulatory     numeric,
+  f3_references     numeric,
+  f4_financial      numeric,
+  f5_staffing       numeric,
+  f6_flags          numeric,
+  enforcement_flag  boolean,
+  recorded_at       date not null default current_date,
+  primary key (ccn, recorded_at)
+);
+
+create index facility_fti_history_date_idx on facility_fti_history (recorded_at desc);
+
+-- ─────────────────────────────────────────
 -- founding_member_interest
 -- ─────────────────────────────────────────
 create table founding_member_interest (

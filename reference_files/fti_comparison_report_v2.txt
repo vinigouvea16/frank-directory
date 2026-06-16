@@ -1,0 +1,1207 @@
+FTI Recalculation — Updated Formula (June 16 2026)
+Formula: F1 tenure | F2 regulatory | F3 QM proxy | F4=7 provisional | F5 survey recency | F6=10
+──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+Total facilities in CMS California data : 1164
+Facilities in Ron's spreadsheet         : 1162
+Matched (in both)                        : 1160
+  Exact match (< 0.5 pts diff)           : 20
+  Close (0.5 – 5 pts diff)               : 177
+  Significant divergence (≥ 5 pts)       : 963
+In Ron's sheet but not in CMS data       : 2
+In CMS data but not in Ron's sheet       : 4
+Enforcement flag triggered               : 212
+
+Band distribution (our new scores):
+  Platinum                 0
+  Gold                   817
+  Silver                 129
+  Needs Attention        218
+──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+
+CCN      Facility                                      Ron   Ours    Diff  Ron Band           Our Band           Status
+──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+05A024   CRESTWOOD MANOR                              60.9   79.0   +18.1  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+05A027   Sierra Vista                                 62.7   78.0   +15.3  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+05A110   GRACE HOME INC.                              55.2   79.0   +23.8  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+05A134   LANDMARK MEDICAL CENTER                      37.2   78.0   +40.8  Not Credentialed   Gold               ⚠ SCORE DIFF + BAND DIFF
+05A137   LAUREL PARK BEHAVIORAL HEALTH CENTER         43.7   80.0   +36.3  Bronze             Gold               ⚠ SCORE DIFF + BAND DIFF
+05A147   Merced Behavioral Center                     68.6   79.0   +10.4  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+05A192   THE ROYAL HOME                               53.7   80.0   +26.3  Bronze             Gold               ⚠ SCORE DIFF + BAND DIFF
+05A208   Shandin Hills Behavior Therapy Center        58.9   82.0   +23.1  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+05A263   RIVERSIDE BEHAVIORAL HEALTHCARE CENTER       61.5   82.0   +20.5  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+05A264   VISTA PACIFICA CENTER                        55.4   82.0   +26.6  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+05A269   MEADOWBROOK BEHAVIORAL HEALTH CENTER         36.6   75.0   +38.4  Not Credentialed   Gold               ⚠ SCORE DIFF + BAND DIFF
+05A277   INSPIRE BEHAVIORAL HEALTH                    39.2   78.0   +38.8  Not Credentialed   Gold               ⚠ SCORE DIFF + BAND DIFF
+05A290   ST. ANNE'S HOME                              48.6   76.0   +27.4  Bronze             Gold               ⚠ SCORE DIFF + BAND DIFF
+05A292   HELEN BERNARDY CENTER D/P SNF                67.3   71.0    +3.7  Silver             Gold               ~ within 5pts
+05A315   HAYES CONVALESCENT HOSPITAL                  62.6   79.0   +16.4  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+05A340   CRESTWOOD MANOR - 104                        60.1   78.0   +17.9  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+05A355   LA PAZ GEROPSYCHIATRIC CENTER                40.2   78.0   +37.8  Bronze             Gold               ⚠ SCORE DIFF + BAND DIFF
+05A357   DEPT OF STATE HOSPITALS - NAPA D/P SNF       70.4   82.0   +11.6  Gold               Gold               ⚠ SCORE DIFF
+05A360   PENN MAR HEALTHCARE CENTER                   29.1   73.0   +43.9  Not Credentialed   Gold               ⚠ SCORE DIFF + BAND DIFF
+05A364   VILLA SIENA                                  45.5   70.0   +24.5  Bronze             Gold               ⚠ SCORE DIFF + BAND DIFF
+05A371   Crestwood Wellness and Recovery Center       48.7   80.0   +31.3  Bronze             Gold               ⚠ SCORE DIFF + BAND DIFF
+05A396   GARFIELD NEUROBEHAVIORAL CENTER              53.3   80.0   +26.7  Bronze             Gold               ⚠ SCORE DIFF + BAND DIFF
+05A408   CRESTWOOD TREATMENT CENTER                   69.7   79.0    +9.3  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+05A427   CRESTWOOD MANOR - FREMONT                    65.5   72.0    +6.5  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+55001    Redlands Healthcare Center                   78.2   79.0    +0.8  Gold               Gold               ~ within 5pts
+55002    COUNTRY MANOR HEALTHCARE                     42.8   75.0   +32.2  Bronze             Gold               ⚠ SCORE DIFF + BAND DIFF
+55003    EUREKA REHABILITATION & WELLNESS CENTER,     36.0   67.0   +31.0  Not Credentialed   Silver             ⚠ SCORE DIFF + BAND DIFF
+55008    EDGEMOOR HOSPITAL                            69.4   77.0    +7.6  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+55011    RIVER VIEW POST ACUTE                        53.6    0.0   -53.6  Bronze             Needs Attention    ⚠ SCORE DIFF + BAND DIFF
+55013    EISENBERG VILLAGE                            54.7   75.0   +20.3  Bronze             Gold               ⚠ SCORE DIFF + BAND DIFF
+55014    FAIRFIELD POST-ACUTE REHAB                   75.6   82.0    +6.4  Gold               Gold               ⚠ SCORE DIFF
+55016    MOUNT SAN ANTONIO GARDENS                    55.9   82.0   +26.1  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+55017    REDWOOD GROVE POST ACUTE                     62.9   77.0   +14.1  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+55022    Mary Health of the Sick Convalescent & N     87.9   79.0    -8.9  Platinum           Gold               ⚠ SCORE DIFF + BAND DIFF
+55028    Los Banos Post Acute                         44.9   78.0   +33.1  Bronze             Gold               ⚠ SCORE DIFF + BAND DIFF
+55032    THE EARLWOOD                                 36.9   73.0   +36.1  Not Credentialed   Gold               ⚠ SCORE DIFF + BAND DIFF
+55034    MOTION PICTURE AND T.V. HOSP D/P SNF         43.5   75.0   +31.5  Bronze             Gold               ⚠ SCORE DIFF + BAND DIFF
+55036    Maple Healthcare Center                      30.6    0.0   -30.6  Not Credentialed   Needs Attention    ⚠ SCORE DIFF + BAND DIFF
+55039    GOOD SAMARITAN REHAB AND CARE CENTER         76.4   75.0    -1.4  Gold               Gold               ~ within 5pts
+55041    The Beach Post-Acute                         54.3   66.0   +11.7  Bronze             Silver             ⚠ SCORE DIFF + BAND DIFF
+55042    ALTA VISTA HEALTHCARE & WELLNESS CENTRE      69.9   82.0   +12.1  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+55045    RIVIERA HEALTHCARE CENTER                    55.9   73.0   +17.1  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+55047    PALMS CARE CENTER                            65.2   79.0   +13.8  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+55049    PLEASANT HILL POST ACUTE                     73.4   80.0    +6.6  Gold               Gold               ⚠ SCORE DIFF
+55052    CALIFORNIA POST-ACUTE CARE                   28.3   49.0   +20.7  Not Credentialed   Needs Attention    ⚠ SCORE DIFF + BAND DIFF
+55056    PINE GROVE HEALTHCARE & WELLNESS CENTRE,     67.2   78.0   +10.8  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+55060    WESTWOOD POST ACUTE CARE                     40.1   69.0   +28.9  Bronze             Silver             ⚠ SCORE DIFF + BAND DIFF
+55064    COTTONWOOD CANYON HEALTHCARE CENTER          60.8   70.0    +9.2  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+55067    PALOMAR VISTA HEALTHCARE CENTER              60.5   78.0   +17.5  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+55070    SEACREST POST-ACUTE CARE  CENTER             28.6    0.0   -28.6  Not Credentialed   Needs Attention    ⚠ SCORE DIFF + BAND DIFF
+55072    ROSECRANS CARE CENTER                        47.1   73.0   +25.9  Bronze             Gold               ⚠ SCORE DIFF + BAND DIFF
+55074    VILLA CORONADO D/P SNF                       88.2   82.0    -6.2  Platinum           Gold               ⚠ SCORE DIFF + BAND DIFF
+55076    Spring Valley Post Acute LLC                 26.1   56.0   +29.9  Not Credentialed   Silver             ⚠ SCORE DIFF + BAND DIFF
+55077    CORAL COVE POST ACUTE                        35.5    0.0   -35.5  Not Credentialed   Needs Attention    ⚠ SCORE DIFF + BAND DIFF
+55078    PARKWAY HILLS NURSING & REHABILITATION       58.9   75.0   +16.1  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+55079    Mission View Health Center                   92.8   82.0   -10.8  Platinum           Gold               ⚠ SCORE DIFF + BAND DIFF
+55084    RIVERBANK POST-ACUTE                         35.4    0.0   -35.4  Not Credentialed   Needs Attention    ⚠ SCORE DIFF + BAND DIFF
+55085    MORAGA POST ACUTE                            76.9   79.0    +2.1  Gold               Gold               ~ within 5pts
+55092    YUBA CITY POST ACUTE                         79.5   82.0    +2.5  Gold               Gold               ~ within 5pts
+55093    SOUTH MARIN HEALTH & WELLNESS CENTER         76.2   80.0    +3.8  Gold               Gold               ~ within 5pts
+55099    Creekside Healthcare Center                  73.9   76.0    +2.1  Gold               Gold               ~ within 5pts
+55104    SUNSET MANOR CONV HOSP                       61.7   78.0   +16.3  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+55105    ROYAL VISTA CARE CENTER                      33.8   72.0   +38.2  Not Credentialed   Gold               ⚠ SCORE DIFF + BAND DIFF
+55107    BANCROFT HEALTHCARE CENTER                   50.5    0.0   -50.5  Bronze             Needs Attention    ⚠ SCORE DIFF + BAND DIFF
+55109    DRIFTWOOD HEALTHCARE CENTER - SANTA CRUZ     64.8   82.0   +17.2  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+55111    FOUNTAIN VIEW SUBACUTE AND NURSING CENTE     55.8    0.0   -55.8  Silver             Needs Attention    ⚠ SCORE DIFF + BAND DIFF
+55114    Arbor Hills Nursing Center                   59.8   77.0   +17.2  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+55115    HOLLENBECK PALMS                             72.5   80.0    +7.5  Gold               Gold               ⚠ SCORE DIFF
+55116    LINDA MAR CARE CENTER                        83.7   79.0    -4.7  Gold               Gold               ~ within 5pts
+55119    WEST PICO TERRACE HEALTHCARE & WELLNESS      69.3   75.0    +5.7  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+55121    PELICAN RIDGE POST ACUTE                     56.2   78.0   +21.8  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+55123    BEACHSIDE POST ACUTE                         75.0   80.0    +5.0  Gold               Gold               ⚠ SCORE DIFF
+55126    CHINO VALLEY HEALTH CARE CENTE               62.4   73.0   +10.6  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+55129    Grand Terrace Health Care Center             73.8   82.0    +8.2  Gold               Gold               ⚠ SCORE DIFF
+55135    MONTROSE HEALTHCARE CENTER                   69.1   80.0   +10.9  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+55136    BERKLEY WEST HEALTHCARE CENTER               55.0   71.0   +16.0  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+55141    Madera Post Acute Center                     40.0   73.0   +33.0  Bronze             Gold               ⚠ SCORE DIFF + BAND DIFF
+55142    MAGNOLIA GARDENS CONVALESCENT HOSPITAL       57.4   78.0   +20.6  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+55146    NORTH VALLEY NURSING CENTER                  44.3    0.0   -44.3  Bronze             Needs Attention    ⚠ SCORE DIFF + BAND DIFF
+55147    MADERA REHABILITATION & NURSING CENTER       44.8    0.0   -44.8  Bronze             Needs Attention    ⚠ SCORE DIFF + BAND DIFF
+55150    DIABLO VALLEY POST ACUTE                     84.3   73.0   -11.3  Gold               Gold               ⚠ SCORE DIFF
+55153    MONTEBELLO CARE CENTER                       35.3   70.0   +34.7  Not Credentialed   Gold               ⚠ SCORE DIFF + BAND DIFF
+55155    OCEAN POINTE HEALTHCARE CENTER               46.1    0.0   -46.1  Bronze             Needs Attention    ⚠ SCORE DIFF + BAND DIFF
+55156    ST PAUL'S TOWERS                             87.2   79.0    -8.2  Platinum           Gold               ⚠ SCORE DIFF + BAND DIFF
+55157    VIRGIL REHABILITATION & SKILLED NURSING      44.3    0.0   -44.3  Bronze             Needs Attention    ⚠ SCORE DIFF + BAND DIFF
+55160    PAVILION ON PICO HEALTHCARE & WELLNESS C     67.2   78.0   +10.8  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+55161    GARDEN CREST REHABILITATION CENTER           50.2   78.0   +27.8  Bronze             Gold               ⚠ SCORE DIFF + BAND DIFF
+55162    MONTEREY PARK CONV HOSP                      73.3   78.0    +4.7  Gold               Gold               ~ within 5pts
+55163    MONTECITO HEIGHTS HEALTHCARE & WELLNESS      63.2   78.0   +14.8  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+55167    VERNON HEALTHCARE CENTER                     33.9    0.0   -33.9  Not Credentialed   Needs Attention    ⚠ SCORE DIFF + BAND DIFF
+55168    SOCAL POST-ACUTE CARE                        70.0   80.0   +10.0  Gold               Gold               ⚠ SCORE DIFF
+55169    JEWISH HOME & REHAB CENTER D/P SNF           66.9   79.0   +12.1  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+55170    PICO RIVERA HEALTHCARE CENTER                57.1   74.0   +16.9  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+55173    Folsom Care Center                           87.8   79.0    -8.8  Platinum           Gold               ⚠ SCORE DIFF + BAND DIFF
+55175    LAWTON SKILLED NURSING & REHABILITATION      83.0   79.0    -4.0  Gold               Gold               ~ within 5pts
+55181    SAN GABRIEL CONV CENTER                      49.9   75.0   +25.1  Bronze             Gold               ⚠ SCORE DIFF + BAND DIFF
+55182    LEMON GROVE CARE AND REHABILITATION CENT     63.6   73.0    +9.4  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+55183    Heritage Gardens Health Care Center          39.0   79.0   +40.0  Not Credentialed   Gold               ⚠ SCORE DIFF + BAND DIFF
+55185    GARDEN CITY HEALTHCARE CENTER                32.5   70.0   +37.5  Not Credentialed   Gold               ⚠ SCORE DIFF + BAND DIFF
+55187    GARDEN VIEW POST ACUTE REHABILITATION        74.7   80.0    +5.3  Gold               Gold               ⚠ SCORE DIFF
+55188    BROOKSIDE SKILLED NURSING HOSPITAL           77.7   76.0    -1.7  Gold               Gold               ~ within 5pts
+55189    GREENFIELD CARE CENTER OF FAIRFIELD          18.8    0.0   -18.8  Not Credentialed   Needs Attention    ⚠ SCORE DIFF + BAND DIFF
+55191    GOLDEN MADERA CARE CENTER                    62.1   66.0    +3.9  Silver             Silver             ~ within 5pts
+55192    PROVIDENCE ST ELIZABETH CARE CENTER          44.7   60.0   +15.3  Bronze             Silver             ⚠ SCORE DIFF + BAND DIFF
+55196    MARYCREST MANOR                              84.0   82.0    -2.0  Gold               Gold               ~ within 5pts
+55199    HORIZON HEALTH & SUBACUTE CENTER             58.0   70.0   +12.0  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+55201    OAK GROVE POST ACUTE                         21.2   51.0   +29.8  Not Credentialed   Needs Attention    ⚠ SCORE DIFF + BAND DIFF
+55202    ROSEMEAD HEALTHCARE CENTER                   31.4   70.0   +38.6  Not Credentialed   Gold               ⚠ SCORE DIFF + BAND DIFF
+55203    SUNNY VILLAGE CARE CENTER                    50.8   72.0   +21.2  Bronze             Gold               ⚠ SCORE DIFF + BAND DIFF
+55204    OAKWOOD GARDENS CARE CENTER                  68.9   79.0   +10.1  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+55206    PLAZA HEALTHCARE CENTER                      27.2   65.0   +37.8  Not Credentialed   Silver             ⚠ SCORE DIFF + BAND DIFF
+55208    SEAVIEW REHABILITATION & WELLNESS CENTER     60.3   80.0   +19.7  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+55210    THE TERRACES AT LOS ALTOS HEALTH FACILIT     75.5   80.0    +4.5  Gold               Gold               ~ within 5pts
+55211    IDYLWOOD CARE CENTER                         67.6   74.0    +6.4  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+55212    THE VINEYARDS HEALTHCARE CENTER              82.8   79.0    -3.8  Gold               Gold               ~ within 5pts
+55213    Rialto Post Acute Center                     49.2    0.0   -49.2  Bronze             Needs Attention    ⚠ SCORE DIFF + BAND DIFF
+55215    OAKLAND HEALTHCARE & WELLNESS CENTER         81.0   80.0    -1.0  Gold               Gold               ~ within 5pts
+55222    SPRINGS ROAD HEALTHCARE                      71.9   69.0    -2.9  Gold               Silver             ~ within 5pts
+55223    SAN JACINTO VALLEY POST ACUTE                80.5   82.0    +1.5  Gold               Gold               ~ within 5pts
+55237    VICTORIA HEALTHCARE AND REHABILITATION C     77.8   80.0    +2.2  Gold               Gold               ~ within 5pts
+55239    EAST BAY POST-ACUTE                          55.6   78.0   +22.4  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+55240    WATSONVILLE NURSING CENTER                   59.2   75.0   +15.8  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+55241    WILLOW PASS HEALTHCARE CENTER                38.8    0.0   -38.8  Not Credentialed   Needs Attention    ⚠ SCORE DIFF + BAND DIFF
+55242    FAIRMONT REHABILITATION HOSPITAL             76.4   77.0    +0.6  Gold               Gold               ~ within 5pts
+55247    COUNTRY OAKS CARE CENTER                     50.4   75.0   +24.6  Bronze             Gold               ⚠ SCORE DIFF + BAND DIFF
+55249    MERCED NURSING & REHABILITATION CTR          73.9   80.0    +6.1  Gold               Gold               ⚠ SCORE DIFF
+55252    ORANGE HEALTHCARE & WELLNESS CENTRE, LLC     72.3   78.0    +5.7  Gold               Gold               ⚠ SCORE DIFF
+55253    ST. JOHN OF GOD RETIREMENT                   45.0    0.0   -45.0  Bronze             Needs Attention    ⚠ SCORE DIFF + BAND DIFF
+55255    CORONA HEALTH CARE CENTER                    60.3   78.0   +17.7  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+55256    Lompoc Valley Medical Center Comprehensi     76.5   82.0    +5.5  Gold               Gold               ⚠ SCORE DIFF
+55258    Community Subacute and Transitional Care     68.1   82.0   +13.9  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+55259    MONROVIA POST ACUTE                          66.6   75.0    +8.4  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+55261    PILGRIM PLACE HEALTH SERVICES CENTER         66.3   78.0   +11.7  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+55262    LOMITA POST-ACUTE CARE CENTER                66.4   78.0   +11.6  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+55268    SONOMA POST ACUTE                            62.9   77.0   +14.1  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+55271    LA SIERRA CARE CENTER                        59.2   75.0   +15.8  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+55276    MISSION VALLEY POST ACUTE                    83.0   79.0    -4.0  Gold               Gold               ~ within 5pts
+55280    CENTRAL GARDENS POST ACUTE                   81.9   79.0    -2.9  Gold               Gold               ~ within 5pts
+55282    POMONA VISTA CARE CENTER                     60.6   78.0   +17.4  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+55283    JOHN C. FREMONT HEALTHCARE DISTRICT DP/S     59.5   80.0   +20.5  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+55286    KEARNY MESA CONVALESCENT AND NURSING HOM     79.2   77.0    -2.2  Gold               Gold               ~ within 5pts
+55287    VALLEY PALMS CARE CENTER                     43.0    0.0   -43.0  Bronze             Needs Attention    ⚠ SCORE DIFF + BAND DIFF
+55288    AUTUMN HILLS HEALTH CARE CENTER              57.0    0.0   -57.0  Silver             Needs Attention    ⚠ SCORE DIFF + BAND DIFF
+55289    LODI CREEK POST ACUTE                        63.1   80.0   +16.9  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+55292    SHIELDS RICHMOND NURSING CENTER              80.9   80.0    -0.9  Gold               Gold               ~ within 5pts
+55293    SANTA ANITA CONVALESCENT HOSPITAL            28.5    0.0   -28.5  Not Credentialed   Needs Attention    ⚠ SCORE DIFF + BAND DIFF
+55296    CEDARWOOD POST ACUTE                         68.9   82.0   +13.1  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+55297    THE SPRINGS POST-ACUTE                       49.3    0.0   -49.3  Bronze             Needs Attention    ⚠ SCORE DIFF + BAND DIFF
+55298    FALLBROOK SKILLED NURSING                    71.1   82.0   +10.9  Gold               Gold               ⚠ SCORE DIFF
+55299    Loma Linda Post Acute                        65.2   82.0   +16.8  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+55303    CANTERBURY WOODS                             65.9   77.0   +11.1  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+55304    BROOKSIDE CARE CENTER                        48.0   75.0   +27.0  Bronze             Gold               ⚠ SCORE DIFF + BAND DIFF
+55305    SHERWOOD HEALTHCARE CENTER                   74.6   77.0    +2.4  Gold               Gold               ~ within 5pts
+55307    Desert Canyon Post Acute, LLC                49.3    0.0   -49.3  Bronze             Needs Attention    ⚠ SCORE DIFF + BAND DIFF
+55308    Elk Grove Post Acute                         55.1   70.0   +14.9  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+55310    MARIN POST ACUTE                             54.8   78.0   +23.2  Bronze             Gold               ⚠ SCORE DIFF + BAND DIFF
+55311    KATHERINE HEALTHCARE                         59.3   75.0   +15.7  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+55315    CAMINO RIDGE POST-ACUTE                      55.4   73.0   +17.6  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+55316    MOUNTAIN VIEW HEALTHCARE CENTER              59.6   73.0   +13.4  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+55318    SKYLINE HEALTHCARE CENTER - SAN JOSE         46.6   69.0   +22.4  Bronze             Silver             ⚠ SCORE DIFF + BAND DIFF
+55322    THE PAVILION AT OCEAN POINT                  42.9   75.0   +32.1  Bronze             Gold               ⚠ SCORE DIFF + BAND DIFF
+55328    UNIVERSITY CARE CENTER                       76.7   82.0    +5.3  Gold               Gold               ⚠ SCORE DIFF
+55329    VILLA SERENA HEALTHCARE CENTER               65.3   77.0   +11.7  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+55330    ADVANCED REHAB CENTER OF TUSTIN              35.5   67.0   +31.5  Not Credentialed   Silver             ⚠ SCORE DIFF + BAND DIFF
+55331    SAN RAFAEL HEALTHCARE & WELLNESS CENTER,     45.7    0.0   -45.7  Bronze             Needs Attention    ⚠ SCORE DIFF + BAND DIFF
+55335    LA PALOMA HEALTHCARE CENTER                  77.4   82.0    +4.6  Gold               Gold               ~ within 5pts
+55338    SAGE POST ACUTE                              47.0   72.0   +25.0  Bronze             Gold               ⚠ SCORE DIFF + BAND DIFF
+55341    Pasadena Palace TCU                          30.9   67.0   +36.1  Not Credentialed   Silver             ⚠ SCORE DIFF + BAND DIFF
+55342    Thousand Oaks Post Acute, LLC                58.0   73.0   +15.0  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+55344    CLAREMONT HEIGHTS POST ACUTE                 52.0   78.0   +26.0  Bronze             Gold               ⚠ SCORE DIFF + BAND DIFF
+55350    CULVER WEST HEALTH CENTER                    41.9   63.0   +21.1  Bronze             Silver             ⚠ SCORE DIFF + BAND DIFF
+55353    SHORELINE HEALTHCARE CENTER                  50.5   73.0   +22.5  Bronze             Gold               ⚠ SCORE DIFF + BAND DIFF
+55356    OCEANVIEW POST ACUTE                         61.6    0.0   -61.6  Silver             Needs Attention    ⚠ SCORE DIFF + BAND DIFF
+55360    OAKPARK HEALTHCARE CENTER                    72.5   80.0    +7.5  Gold               Gold               ⚠ SCORE DIFF
+55361    VISTA PACIFICA CONVALESCENT HOSPITAL         47.4   74.0   +26.6  Bronze             Gold               ⚠ SCORE DIFF + BAND DIFF
+55364    LONG BEACH HEALTHCARE CENTER                 39.5    0.0   -39.5  Not Credentialed   Needs Attention    ⚠ SCORE DIFF + BAND DIFF
+55367    MONROVIA GARDENS HEALTHCARE CENTER           38.7   75.0   +36.3  Not Credentialed   Gold               ⚠ SCORE DIFF + BAND DIFF
+55372    VALLEY VIEW POST ACUTE                       48.8    0.0   -48.8  Bronze             Needs Attention    ⚠ SCORE DIFF + BAND DIFF
+55374    Upland Rehabilitation and Care Center        84.4   80.0    -4.4  Gold               Gold               ~ within 5pts
+55376    HUNTINGTON DRIVE HEALTH AND REHABILITATI     64.6   78.0   +13.4  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+55387    EDGEWATER SKILLED NURSING CENTER             39.8    0.0   -39.8  Not Credentialed   Needs Attention    ⚠ SCORE DIFF + BAND DIFF
+55388    SAN JOSE HEALTHCARE & WELLNESS CENTER        73.6   75.0    +1.4  Gold               Gold               ~ within 5pts
+55394    CLAREMONT CARE CENTER                        72.9   80.0    +7.1  Gold               Gold               ⚠ SCORE DIFF
+55401    MEADOWBROOK POST ACUTE                       22.1   78.0   +55.9  Not Credentialed   Gold               ⚠ SCORE DIFF + BAND DIFF
+55402    River City Post Acute                        39.9   75.0   +35.1  Not Credentialed   Gold               ⚠ SCORE DIFF + BAND DIFF
+55407    CUPERTINO HEALTHCARE & WELLNESS CENTER       60.3   78.0   +17.7  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+55408    BELLFLOWER POST ACUTE                        54.4   72.0   +17.6  Bronze             Gold               ⚠ SCORE DIFF + BAND DIFF
+55409    COMMUNITY CARE AND REHABILITATION CENTER     69.8   78.0    +8.2  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+55410    BRIGHTON POST ACUTE                          73.0    0.0   -73.0  Gold               Needs Attention    ⚠ SCORE DIFF + BAND DIFF
+55412    VACAVILLE RANCH POST ACUTE                   57.5   62.0    +4.5  Silver             Silver             ~ within 5pts
+55417    SAYLOR LANE HEALTHCARE CENTER                58.8   73.0   +14.2  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+55423    MANNING GARDENS CARE CENTER, INC             60.2   75.0   +14.8  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+55430    WHITTIER HILLS HEALTH CARE CTR               56.3   75.0   +18.7  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+55434    HAYWARD GARDENS POST ACUTE                   65.9   74.0    +8.1  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+55435    THE VILLAS AT SARATOGA SKILLED NSG & ASS     49.4   70.0   +20.6  Bronze             Gold               ⚠ SCORE DIFF + BAND DIFF
+55438    THE GROVE POST-ACUTE                         67.6   75.0    +7.4  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+55441    IVY CREEK HEALTHCARE & WELLNESS CENTRE       67.8   78.0   +10.2  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+55443    WEST VALLEY POST ACUTE                       47.9    0.0   -47.9  Bronze             Needs Attention    ⚠ SCORE DIFF + BAND DIFF
+55446    ROCK CREEK CARE CENTER                       72.7   82.0    +9.3  Gold               Gold               ⚠ SCORE DIFF
+55448    DINUBA HEALTHCARE                            65.7   79.0   +13.3  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+55449    COVINA REHABILITATION CENTER                 38.9    0.0   -38.9  Not Credentialed   Needs Attention    ⚠ SCORE DIFF + BAND DIFF
+55454    VINEYARDS AT FOWLER                          50.5   78.0   +27.5  Bronze             Gold               ⚠ SCORE DIFF + BAND DIFF
+55457    INTERCOMMUNITY HEALTHCARE & REHABILITATI     45.4   73.0   +27.6  Bronze             Gold               ⚠ SCORE DIFF + BAND DIFF
+55459    BUENA VISTA CARE CENTER                      63.6   78.0   +14.4  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+55461    CALIFORNIA POST ACUTE                        36.4    0.0   -36.4  Not Credentialed   Needs Attention    ⚠ SCORE DIFF + BAND DIFF
+55462    HAZEL HAWKINS MEMORIAL HOSPITAL D/P SNF      73.4   82.0    +8.6  Gold               Gold               ⚠ SCORE DIFF
+55466    THE SEQUOIAS                                 84.1   77.0    -7.1  Gold               Gold               ⚠ SCORE DIFF
+55473    NEW VISTA POST-ACUTE CARE CENTER             18.3    0.0   -18.3  Not Credentialed   Needs Attention    ⚠ SCORE DIFF + BAND DIFF
+55474    WOODCREST POST ACUTE & REHABILITATION        57.5   77.0   +19.5  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+55475    MAIN WEST POSTACUTE CARE                     72.8   77.0    +4.2  Gold               Gold               ~ within 5pts
+55480    THE CALIFORNIAN PASADENA HEALTHCARE          53.5   78.0   +24.5  Bronze             Gold               ⚠ SCORE DIFF + BAND DIFF
+55481    VIENNA NURSING AND REHABILITATION CENTER     76.0   75.0    -1.0  Gold               Gold               ~ within 5pts
+55488    LA MESA HEALTHCARE CENTER                    79.7   80.0    +0.3  Gold               Gold               ✓ exact
+55489    SHASTA VIEW CARE CENTER                      29.9   57.0   +27.1  Not Credentialed   Silver             ⚠ SCORE DIFF + BAND DIFF
+55491    Oak Ridge Healthcare Center                  83.1   77.0    -6.1  Gold               Gold               ⚠ SCORE DIFF
+55493    MID-TOWN OAKS POST-ACUTE                     65.9   75.0    +9.1  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+55497    THE PINES AT PLACERVILLE HEALTHCARE CENT     57.2   75.0   +17.8  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+55499    ROCKY POINT CARE CENTER                      66.2   75.0    +8.8  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+55500    Valley Vista Post Acute                      73.9   78.0    +4.1  Gold               Gold               ~ within 5pts
+555004   PLAYA DEL REY CENTER                         30.5    0.0   -30.5  Not Credentialed   Needs Attention    ⚠ SCORE DIFF + BAND DIFF
+555010   LONG BEACH POST ACUTE                        81.6   77.0    -4.6  Gold               Gold               ~ within 5pts
+555011   VINELAND POST ACUTE                          64.3   78.0   +13.7  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+555012   VALLEY VILLAGE CARE CENTER                   57.1   75.0   +17.9  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+555016   ST JOHN KRONSTADT CONVALESCENT CENTER        59.8   80.0   +20.2  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+555017   RIVERWALK POST ACUTE                         59.3   78.0   +18.7  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+555019   TEMPLE PARK CONVALESCENT HOSPITAL            41.3    0.0   -41.3  Bronze             Needs Attention    ⚠ SCORE DIFF + BAND DIFF
+555021   THE GROVE POST ACUTE                         83.2   80.0    -3.2  Gold               Gold               ~ within 5pts
+555022   SENECA DISTRICT HOSPITAL D/P SNF             41.5   75.0   +33.5  Bronze             Gold               ⚠ SCORE DIFF + BAND DIFF
+555023   Casa Dorinda                                 60.8   77.0   +16.2  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+555025   University Post Acute                        63.4   82.0   +18.6  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+555027   BEACHSIDE NURSING CENTER                     77.8   80.0    +2.2  Gold               Gold               ~ within 5pts
+555028   PALOS VERDES HEALTH CARE CENTER              20.4    0.0   -20.4  Not Credentialed   Needs Attention    ⚠ SCORE DIFF + BAND DIFF
+555030   COLLEGE VISTA POST-ACUTE                     46.4   75.0   +28.6  Bronze             Gold               ⚠ SCORE DIFF + BAND DIFF
+555034   SAN MATEO MEDICAL CENTER D/P SNF             40.1    0.0   -40.1  Bronze             Needs Attention    ⚠ SCORE DIFF + BAND DIFF
+555035   PARK ANAHEIM HEALTHCARE CENTER               60.5   75.0   +14.5  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+555039   FIRESIDE HEALTH CARE CENTER                  55.9    0.0   -55.9  Silver             Needs Attention    ⚠ SCORE DIFF + BAND DIFF
+55504    OVERLAND TERRACE HEALTHCARE & WELLNESS C     63.4   75.0   +11.6  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+555040   LOTUS CARE CENTER                            48.5   80.0   +31.5  Bronze             Gold               ⚠ SCORE DIFF + BAND DIFF
+555045   THE HILLS HEALTHCARE CENTER                  71.1   77.0    +5.9  Gold               Gold               ⚠ SCORE DIFF
+555049   LODI NURSING & REHABILITATION                73.0   77.0    +4.0  Gold               Gold               ~ within 5pts
+55505    ARROYO VISTA NURSING CENTER                  78.4   79.0    +0.6  Gold               Gold               ~ within 5pts
+555053   VALLEY VIEW CARE CENTER                      49.4    0.0   -49.4  Bronze             Needs Attention    ⚠ SCORE DIFF + BAND DIFF
+555054   PACIFIC POST ACUTE                           78.0   79.0    +1.0  Gold               Gold               ~ within 5pts
+555055   BALDWIN GARDENS NURSING CENTER               47.2   67.0   +19.8  Bronze             Silver             ⚠ SCORE DIFF + BAND DIFF
+555057   LAS FLORES CONVALESCENT HOSPITAL             28.3    0.0   -28.3  Not Credentialed   Needs Attention    ⚠ SCORE DIFF + BAND DIFF
+555060   WINDSOR THE RIDGE REHABILITATION CENTER      77.9   82.0    +4.1  Gold               Gold               ~ within 5pts
+555061   GOOD SHEPHERD HEALTH CARE CENTER OF SANT     51.9   73.0   +21.1  Bronze             Gold               ⚠ SCORE DIFF + BAND DIFF
+555065   VIEW PARK CONVALESCENT CENTER                48.5   73.0   +24.5  Bronze             Gold               ⚠ SCORE DIFF + BAND DIFF
+555066   Greenfield Care Center of Fillmore, LLC      69.4   77.0    +7.6  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+555067   MCCLURE POST ACUTE                           82.5   82.0    -0.5  Gold               Gold               ~ within 5pts
+555068   WHITE BLOSSOM CARE CENTER                    62.6   74.0   +11.4  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+555069   WESTERN CONVALESCENT HOSPITAL                45.5   78.0   +32.5  Bronze             Gold               ⚠ SCORE DIFF + BAND DIFF
+555070   SOUTHLAND                                    50.6   70.0   +19.4  Bronze             Gold               ⚠ SCORE DIFF + BAND DIFF
+555071   SUNNYVIEW CARE CENTER                        49.7   73.0   +23.3  Bronze             Gold               ⚠ SCORE DIFF + BAND DIFF
+555074   PROVIDENCE HOLY CROSS MED CTR D/P SNF        29.2   67.0   +37.8  Not Credentialed   Silver             ⚠ SCORE DIFF + BAND DIFF
+555076   STILLWATER POST-ACUTE                        39.6   70.0   +30.4  Not Credentialed   Gold               ⚠ SCORE DIFF + BAND DIFF
+55508    JACOB HEALTHCARE CENTER                      78.2   77.0    -1.2  Gold               Gold               ~ within 5pts
+555080   TRACY NURSING AND REHABILITATION CENTER      62.2   78.0   +15.8  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+555081   Del Mar Convalescent Hospital                80.4   82.0    +1.6  Gold               Gold               ~ within 5pts
+555082   VALLEY POINTE NURSING & REHABILITATION C     72.6   77.0    +4.4  Gold               Gold               ~ within 5pts
+555083   MANZANITA HEALTHCARE CENTER                  55.6   77.0   +21.4  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+555084   DESERT SPRINGS HEALTHCARE & WELLNESS CEN     63.0    0.0   -63.0  Silver             Needs Attention    ⚠ SCORE DIFF + BAND DIFF
+555085   CLAREMONT MANOR CARE CENTER                  53.8   78.0   +24.2  Bronze             Gold               ⚠ SCORE DIFF + BAND DIFF
+555088   FIDELITY HEALTH CARE                         82.4   80.0    -2.4  Gold               Gold               ~ within 5pts
+555089   Meadows Ridge Care Center                    53.8   77.0   +23.2  Bronze             Gold               ⚠ SCORE DIFF + BAND DIFF
+555090   PACIFIC COAST POST ACUTE                     73.5   74.0    +0.5  Gold               Gold               ~ within 5pts
+555093   Citrus Post-Acute                            57.2   78.0   +20.8  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+555095   VETERANS HOME OF CALIFORNIA - YOUNTVILLE     70.4   79.0    +8.6  Gold               Gold               ⚠ SCORE DIFF
+555098   GREENHAVEN HEALTHCARE CENTER                 61.5   78.0   +16.5  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+555099   LAKEWOOD HEALTHCARE CENTER                   27.5    0.0   -27.5  Not Credentialed   Needs Attention    ⚠ SCORE DIFF + BAND DIFF
+55510    REDDING POST ACUTE                           80.8   82.0    +1.2  Gold               Gold               ~ within 5pts
+555103   FRENCH PARK CARE CENTER                      57.6   78.0   +20.4  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+555104   CONCORD POST ACUTE                           72.2   82.0    +9.8  Gold               Gold               ⚠ SCORE DIFF
+555105   NOBLE CARE CENTER                            40.5   75.0   +34.5  Bronze             Gold               ⚠ SCORE DIFF + BAND DIFF
+555106   SANTA FE LODGE                               51.5   75.0   +23.5  Bronze             Gold               ⚠ SCORE DIFF + BAND DIFF
+555107   VICTORIA CARE CENTER                         77.3   79.0    +1.7  Gold               Gold               ~ within 5pts
+555108   Inland Christian Home                        66.4   82.0   +15.6  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+555112   EL RANCHO VISTA HEALTH CARE CENTER           77.1   77.0    -0.1  Gold               Gold               ✓ exact
+555113   LAKE PARK HEALTHCARE CENTER                  36.9   67.0   +30.1  Not Credentialed   Silver             ⚠ SCORE DIFF + BAND DIFF
+555114   DRIFTWOOD HEALTHCARE CENTER                  46.9   73.0   +26.1  Bronze             Gold               ⚠ SCORE DIFF + BAND DIFF
+555115   MAJESTIC MOUNTAIN CARE CENTER                24.2    0.0   -24.2  Not Credentialed   Needs Attention    ⚠ SCORE DIFF + BAND DIFF
+555116   ROSEWOOD HEALTH FACILITY                     70.3    0.0   -70.3  Gold               Needs Attention    ⚠ SCORE DIFF + BAND DIFF
+555117   SKYLINE HEALTHCARE CENTER - LA               27.7    0.0   -27.7  Not Credentialed   Needs Attention    ⚠ SCORE DIFF + BAND DIFF
+555118   ALMOND VISTA HEALTHCARE                      39.5   68.0   +28.5  Not Credentialed   Silver             ⚠ SCORE DIFF + BAND DIFF
+555119   SAINT VINCENT HEALTHCARE                     55.3   70.0   +14.7  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+55512    WOLF CREEK CARE CENTER                       71.5   82.0   +10.5  Gold               Gold               ⚠ SCORE DIFF
+555120   VINEYARD POST ACUTE                          53.0   73.0   +20.0  Bronze             Gold               ⚠ SCORE DIFF + BAND DIFF
+555122   McKinley Park Care Center                    68.0   78.0   +10.0  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+555125   LINWOOD MEADOWS CARE CENTER                  65.1   78.0   +12.9  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+555126   ARARAT CONVALESCENT HOSPITAL                 67.3   75.0    +7.7  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+555127   HILLCREST POST ACUTE                         82.1   82.0    -0.1  Gold               Gold               ✓ exact
+555128   DOWNEY COMMUNITY HEALTH CENTER               43.5   70.0   +26.5  Bronze             Gold               ⚠ SCORE DIFF + BAND DIFF
+555130   MAYWOOD SKILLED NURSING & WELLNESS CENTR     45.8   70.0   +24.2  Bronze             Gold               ⚠ SCORE DIFF + BAND DIFF
+555132   VALLEY VISTA NURSING AND TRANSITIONAL CA     29.6    0.0   -29.6  Not Credentialed   Needs Attention    ⚠ SCORE DIFF + BAND DIFF
+555134   MOUNT MIGUEL COVENANT VILLAGE                76.0   82.0    +6.0  Gold               Gold               ⚠ SCORE DIFF
+555135   HIGHLAND SPRINGS CARE CENTER                 39.8    0.0   -39.8  Not Credentialed   Needs Attention    ⚠ SCORE DIFF + BAND DIFF
+555136   POWAY HEALTHCARE CENTER                      79.3   82.0    +2.7  Gold               Gold               ~ within 5pts
+555139   MIRACLE MILE HEALTHCARE CENTER, LLC          26.5    0.0   -26.5  Not Credentialed   Needs Attention    ⚠ SCORE DIFF + BAND DIFF
+555140   BRADLEY COURT                                69.5   79.0    +9.5  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+555141   TOWN & COUNTRY                               81.7   80.0    -1.7  Gold               Gold               ~ within 5pts
+555143   WESTLAND HOUSE                               65.4   82.0   +16.6  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+555144   ST. PAULS HEALTH CARE CENTER                 52.5   75.0   +22.5  Bronze             Gold               ⚠ SCORE DIFF + BAND DIFF
+555146   REDWOOD TERRACE HEALTH CENTER                75.2   76.0    +0.8  Gold               Gold               ~ within 5pts
+555147   OAK RIVER REHAB                              80.5   79.0    -1.5  Gold               Gold               ~ within 5pts
+555151   WILLOWS POST ACUTE                           67.3   80.0   +12.7  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+555153   FAIR OAKS HEALTHCARE CENTER                  70.5   73.0    +2.5  Gold               Gold               ~ within 5pts
+555156   WEBSTER HOUSE                                82.8   79.0    -3.8  Gold               Gold               ~ within 5pts
+555158   EL CENTRO POST-ACUTE CARE                    55.9   70.0   +14.1  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+55516    CHICO TERRACE CARE CENTER                    46.1   65.0   +18.9  Bronze             Silver             ⚠ SCORE DIFF + BAND DIFF
+555160   CITY CREEK POST ACUTE                        67.7   69.0    +1.3  Silver             Silver             ~ within 5pts
+555161   NAPA VALLEY CARE CENTER                      60.7   73.0   +12.3  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+555162   Mountain View Post Acute                     74.3   82.0    +7.7  Gold               Gold               ⚠ SCORE DIFF
+555163   Shoreline Care Center                        32.2   64.0   +31.8  Not Credentialed   Silver             ⚠ SCORE DIFF + BAND DIFF
+555164   ARBOR REHABILITATION & NURSING CENTER        55.8   78.0   +22.2  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+555165   HIGHLAND PARK SKILLED NURSING AND WELLNE     63.4   78.0   +14.6  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+55517    WOODLANDS HEALTHCARE CENTER                  74.2   76.0    +1.8  Gold               Gold               ~ within 5pts
+555170   ARVIN POST ACUTE                             24.4   65.0   +40.6  Not Credentialed   Silver             ⚠ SCORE DIFF + BAND DIFF
+555179   NORTH POINT HEALTHCARE & WELLNESS CENTRE     81.1   82.0    +0.9  Gold               Gold               ~ within 5pts
+55518    NEWPORT NURSING AND REHABILITATION CENTE     75.0   80.0    +5.0  Gold               Gold               ⚠ SCORE DIFF
+555180   GOLD COUNTRY HEALTH CENTER                   61.2   75.0   +13.8  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+555184   HEARTWOOD AVENUE HEALTHCARE                  66.5   74.0    +7.5  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+555186   LINCOLN SQUARE POST ACUTE CARE               75.0   75.0    +0.0  Gold               Gold               ✓ exact
+555187   CATALINA ISLAND MEDICAL CENTER D/P SNF       44.4   72.0   +27.6  Bronze             Gold               ⚠ SCORE DIFF + BAND DIFF
+555189   MERCY RETIREMENT & CARE CENTER               55.7   74.0   +18.3  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+55519    DOWNEY POST ACUTE                            69.8   75.0    +5.2  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+555190   ENGLISH OAKS CONVALESCENT & REHABILITATI     64.7   75.0   +10.3  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+555195   Del Rosa Villa                               50.6   75.0   +24.4  Bronze             Gold               ⚠ SCORE DIFF + BAND DIFF
+555199   Coast Care Convalescent Center               81.5   82.0    +0.5  Gold               Gold               ~ within 5pts
+555200   ALMOND VIEW CARE CENTER                      67.3   79.0   +11.7  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+555204   CHILDRENS HC ORG NO CA SARATOGA PEDIATRI     52.2   82.0   +29.8  Bronze             Gold               ⚠ SCORE DIFF + BAND DIFF
+555206   BOULDER CREEK POST ACUTE                     73.9   77.0    +3.1  Gold               Gold               ~ within 5pts
+555207   PINERS NURSING HOME                          39.9   72.0   +32.1  Not Credentialed   Gold               ⚠ SCORE DIFF + BAND DIFF
+555208   WESTGATE GARDENS CARE CENTER                 63.1   70.0    +6.9  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+555209   ADVENTIST HEALTH SONORA - D/P SNF            56.2   79.0   +22.8  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+555211   EXTENDED CARE HOSPITAL OF WESTMINSTER        63.6   80.0   +16.4  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+555213   Cedar Pine Post Acute                        30.6   73.0   +42.4  Not Credentialed   Gold               ⚠ SCORE DIFF + BAND DIFF
+555214   PROFESSIONAL POST ACUTE CENTER               27.4   63.0   +35.6  Not Credentialed   Silver             ⚠ SCORE DIFF + BAND DIFF
+555216   SHARP CHULA VISTA MED CTR SNF                62.9   71.0    +8.1  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+555217   PACIFICA HOSPITAL OF THE VALLEY DP SNF       23.9   73.0   +49.1  Not Credentialed   Gold               ⚠ SCORE DIFF + BAND DIFF
+555218   ST ANDREWS                                   62.2   80.0   +17.8  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+555219   Auburn Oaks Care Center                      63.8   80.0   +16.2  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+555220   Vineyard Hills Health Center                 86.9   82.0    -4.9  Platinum           Gold               ~ within 5pts
+555221   SURPRISE VALLEY COMMUNITY HOSPITAL D/P S     44.5   82.0   +37.5  Bronze             Gold               ⚠ SCORE DIFF + BAND DIFF
+555222   LAKEPORT POST ACUTE                          68.7   82.0   +13.3  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+555223   St. John's Hospital Camarillo D/P SNF        68.4   82.0   +13.6  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+555226   THE SPRINGS HEALTHCARE CENTER AT THE CAR     78.0   82.0    +4.0  Gold               Gold               ~ within 5pts
+555227   Villa Marin                                  59.0   77.0   +18.0  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+555229   VALLEY HEALTHCARE CENTER                     24.4   58.0   +33.6  Not Credentialed   Silver             ⚠ SCORE DIFF + BAND DIFF
+55523    GLENDALE POST ACUTE CENTER                   29.2    0.0   -29.2  Not Credentialed   Needs Attention    ⚠ SCORE DIFF + BAND DIFF
+555231   TAHOE FOREST HOSPITAL D/P SNF                87.2   82.0    -5.2  Platinum           Gold               ⚠ SCORE DIFF + BAND DIFF
+555235   AHMC SETON MEDICAL CENTER                    31.4    0.0   -31.4  Not Credentialed   Needs Attention    ⚠ SCORE DIFF + BAND DIFF
+555236   Marian Regional Medical Center D/P SNF       87.4   82.0    -5.4  Platinum           Gold               ⚠ SCORE DIFF + BAND DIFF
+555237   SAN GABRIEL VALLEY MEDICAL CTR D/P SNF       65.7   80.0   +14.3  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+555240   Turlock Nursing & Rehabilitation Center      71.1   79.0    +7.9  Gold               Gold               ⚠ SCORE DIFF
+555244   ANBERRY NURSING AND REHABILITATION CENTE     82.2   82.0    -0.2  Gold               Gold               ✓ exact
+555245   NORTH PARK POST-ACUTE                        65.3   80.0   +14.7  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+555246   VISTA VIEW POST ACUTE                        68.6   80.0   +11.4  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+555247   RANCHO MIRAGE HEALTH AND REHABILITATION      64.9   77.0   +12.1  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+555249   SEA CLIFF HEALTHCARE CENTER                  57.5   78.0   +20.5  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+55525    CRENSHAW NURSING HOME                        40.9    0.0   -40.9  Bronze             Needs Attention    ⚠ SCORE DIFF + BAND DIFF
+555251   Knolls West Post Acute LLC                   52.9   72.0   +19.1  Bronze             Gold               ⚠ SCORE DIFF + BAND DIFF
+555254   MEDICAL HILL HEALTHCARE CENTER               82.8   82.0    -0.8  Gold               Gold               ~ within 5pts
+555255   EAST LOS ANGELES DOCTORS HOSP                69.2   82.0   +12.8  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+555256   THE REHABILITATION CENTER OF BAKERSFIELD     35.7   70.0   +34.3  Not Credentialed   Gold               ⚠ SCORE DIFF + BAND DIFF
+555257   Palm Terrace Healthcare & Rehabilitation     67.5    0.0   -67.5  Silver             Needs Attention    ⚠ SCORE DIFF + BAND DIFF
+555258   VALLEY OF THE MOON POST ACUTE                83.0   79.0    -4.0  Gold               Gold               ~ within 5pts
+555259   MAINPLACE POST ACUTE                         65.8   73.0    +7.2  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+55526    INGLEWOOD HEALTH CARE CENTER                 50.4    0.0   -50.4  Bronze             Needs Attention    ⚠ SCORE DIFF + BAND DIFF
+555260   BAKERSFIELD POST ACUTE                       35.7    0.0   -35.7  Not Credentialed   Needs Attention    ⚠ SCORE DIFF + BAND DIFF
+555261   ACC CARE CENTER                              55.1   70.0   +14.9  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+555263   CASTLE MANOR NURSING & REHABILITATION CE     76.4    0.0   -76.4  Gold               Needs Attention    ⚠ SCORE DIFF + BAND DIFF
+555265   UNIVERSITY POST-ACUTE REHAB                  82.3   82.0    -0.3  Gold               Gold               ✓ exact
+555266   SUN MAR NURSING CENTER                       86.0   80.0    -6.0  Platinum           Gold               ⚠ SCORE DIFF + BAND DIFF
+555268   SPRING LAKE VILLAGE                          78.6   82.0    +3.4  Gold               Gold               ~ within 5pts
+55527    LOS PALOS POST-ACUTE CARE CENTER             54.4    0.0   -54.4  Bronze             Needs Attention    ⚠ SCORE DIFF + BAND DIFF
+555272   Atherton Baptist Home                        57.5   82.0   +24.5  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+555273   MANCHESTER HEALTHCARE CENTER                 18.3    0.0   -18.3  Not Credentialed   Needs Attention    ⚠ SCORE DIFF + BAND DIFF
+555276   SAN BRUNO SKILLED NURSING                    70.2   80.0    +9.8  Gold               Gold               ⚠ SCORE DIFF
+555281   OROVILLE HOSPITAL POST-ACUTE CENTER          37.7    0.0   -37.7  Not Credentialed   Needs Attention    ⚠ SCORE DIFF + BAND DIFF
+555283   CRYSTAL RIDGE CARE CENTER                    69.4   80.0   +10.6  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+555286   NEW ORANGE HILLS                             55.7    0.0   -55.7  Silver             Needs Attention    ⚠ SCORE DIFF + BAND DIFF
+555287   DIAMOND RIDGE HEALTHCARE CENTER              58.5   70.0   +11.5  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+555290   STANFORD COURT SKILLED NURSING & REHAB C     82.5   82.0    -0.5  Gold               Gold               ~ within 5pts
+555292   ALHAMBRA POST ACUTE                          72.6   77.0    +4.4  Gold               Gold               ~ within 5pts
+555295   REGENTS POINT - WINDCREST                    83.5   80.0    -3.5  Gold               Gold               ~ within 5pts
+555297   HEMET HILLS POST ACUTE                       36.2    0.0   -36.2  Not Credentialed   Needs Attention    ⚠ SCORE DIFF + BAND DIFF
+555301   THE VILLAS AT POWAY                          72.1   64.0    -8.1  Gold               Silver             ⚠ SCORE DIFF + BAND DIFF
+555304   ARBOR POST ACUTE                             35.3    0.0   -35.3  Not Credentialed   Needs Attention    ⚠ SCORE DIFF + BAND DIFF
+555306   KEI-AI SOUTH BAY HEALTHCARE CENTER           52.8   73.0   +20.2  Bronze             Gold               ⚠ SCORE DIFF + BAND DIFF
+555307   CLEARWATER HEALTHCARE CENTER                 58.3   78.0   +19.7  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+555308   TRABUCO HILLS POST ACUTE                     58.9   75.0   +16.1  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+555309   SUNDANCE CREEK POST ACUTE                    43.7   75.0   +31.3  Bronze             Gold               ⚠ SCORE DIFF + BAND DIFF
+55531    BEACHSIDE POST ACUTE                         59.4   82.0   +22.6  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+555312   WHITE MEMORIAL MEDICAL CTR DP                45.8   66.0   +20.2  Bronze             Silver             ⚠ SCORE DIFF + BAND DIFF
+555313   THE REHABILITATION CENTER OF OAKLAND         36.0   70.0   +34.0  Not Credentialed   Gold               ⚠ SCORE DIFF + BAND DIFF
+555316   Copper Ridge Care Center                     83.5   82.0    -1.5  Gold               Gold               ~ within 5pts
+555318   VILLA RANCHO BERNARDO CARE CENTER            78.0   79.0    +1.0  Gold               Gold               ~ within 5pts
+555319   SUNRISE POST ACUTE                           44.8   73.0   +28.2  Bronze             Gold               ⚠ SCORE DIFF + BAND DIFF
+555323   AVIARA HEALTHCARE CENTER                     55.2   78.0   +22.8  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+555326   CARMEL MOUNTAIN REHABILITATION & HEALTHC     66.6   78.0   +11.4  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+555328   FOUNTAIN VALLEY POST ACUTE                   72.7   80.0    +7.3  Gold               Gold               ⚠ SCORE DIFF
+555329   LA PALMA NURSING CENTER                      75.3   80.0    +4.7  Gold               Gold               ~ within 5pts
+555330   RIVERSIDE POSTACUTE CARE                     16.1    0.0   -16.1  Not Credentialed   Needs Attention    ⚠ SCORE DIFF + BAND DIFF
+555331   VALENCIA GARDENS HEALTH CARE CENTER          81.8   82.0    +0.2  Gold               Gold               ✓ exact
+555333   LINCOLN MEADOWS CARE CENTER                  74.8   79.0    +4.2  Gold               Gold               ~ within 5pts
+555337   CITRUS HEIGHTS POST ACUTE                    76.8   80.0    +3.2  Gold               Gold               ~ within 5pts
+555338   BRIGHTON CARE CENTER                         40.5   72.0   +31.5  Bronze             Gold               ⚠ SCORE DIFF + BAND DIFF
+555339   DESERT SPRINGS POST ACUTE                    36.2    0.0   -36.2  Not Credentialed   Needs Attention    ⚠ SCORE DIFF + BAND DIFF
+55534    THE REUTLINGER COMMUNITY                     69.9   76.0    +6.1  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+555340   MARINA POINTE HEALTHCARE & SUBACUTE          58.1   75.0   +16.9  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+555341   CANYON CREEK POST-ACUTE                      59.8   68.0    +8.2  Silver             Silver             ⚠ SCORE DIFF
+555342   SUNNY VIEW MANOR                             76.0   77.0    +1.0  Gold               Gold               ~ within 5pts
+555343   SARATOGA RETIREMENT COMMUNITY HEALTH CEN     86.8   79.0    -7.8  Platinum           Gold               ⚠ SCORE DIFF + BAND DIFF
+555344   BRUCEVILLE TERRACE - D/P SNF OF METHODIS     83.0   77.0    -6.0  Gold               Gold               ⚠ SCORE DIFF
+555347   NORTH STARR POSTACUTE CARE                   71.5   77.0    +5.5  Gold               Gold               ⚠ SCORE DIFF
+555348   GRANADA POST ACUTE                           50.6   76.0   +25.4  Bronze             Gold               ⚠ SCORE DIFF + BAND DIFF
+555349   Vacaville Convalescent and Rehabilitatio     69.8   77.0    +7.2  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+555350   Madison Grove Post Acute                     38.7    0.0   -38.7  Not Credentialed   Needs Attention    ⚠ SCORE DIFF + BAND DIFF
+555352   GRACE HEALTHCARE CENTER                      25.2    0.0   -25.2  Not Credentialed   Needs Attention    ⚠ SCORE DIFF + BAND DIFF
+555353   VILLA HEALTH CARE CENTER                     76.5   82.0    +5.5  Gold               Gold               ⚠ SCORE DIFF
+555354   DELTA HEALTHCARE & WELLNESS CENTER, LP       76.7   80.0    +3.3  Gold               Gold               ~ within 5pts
+555355   VINTAGE FAIRE NURSING & REHABILITATION C     55.0   78.0   +23.0  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+555356   QUARTZ HILL POST ACUTE                       58.6   72.0   +13.4  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+555358   FRUITVALE HEALTHCARE CENTER                  50.7   59.0    +8.3  Bronze             Silver             ⚠ SCORE DIFF + BAND DIFF
+555362   CASA DE LAS CAMPANAS                         51.6   78.0   +26.4  Bronze             Gold               ⚠ SCORE DIFF + BAND DIFF
+555363   LINCOLN GLEN SKILLED NURSING                 59.6   75.0   +15.4  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+555364   SHIELDS NURSING CENTER                       68.3   80.0   +11.7  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+555365   PALM TERRACE CARE CENTER                     71.1   80.0    +8.9  Gold               Gold               ⚠ SCORE DIFF
+555368   CENTURY VILLA, INC                           54.8   70.0   +15.2  Bronze             Gold               ⚠ SCORE DIFF + BAND DIFF
+555371   Bayside Care Center                          87.7   82.0    -5.7  Platinum           Gold               ⚠ SCORE DIFF + BAND DIFF
+555374   MAYFLOWER CARE CENTER                        54.8   75.0   +20.2  Bronze             Gold               ⚠ SCORE DIFF + BAND DIFF
+555375   SUNSET VILLA POST ACUTE                      44.0    0.0   -44.0  Bronze             Needs Attention    ⚠ SCORE DIFF + BAND DIFF
+555376   DANVILLE POST-ACUTE REHAB                    74.5   77.0    +2.5  Gold               Gold               ~ within 5pts
+555379   Asistencia Villa Healthcare Center           51.7   70.0   +18.3  Bronze             Gold               ⚠ SCORE DIFF + BAND DIFF
+55538    BONNIE BRAE SKILLED NURSING                  60.4   82.0   +21.6  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+555380   Encino Hospital Medical Center D/P SNF       48.5   77.0   +28.5  Bronze             Gold               ⚠ SCORE DIFF + BAND DIFF
+555381   ALAMEDA HOSPITAL D/P SNF                     48.2   77.0   +28.8  Bronze             Gold               ⚠ SCORE DIFF + BAND DIFF
+555383   BLYTHE POST ACUTE LLC                        47.7   75.0   +27.3  Bronze             Gold               ⚠ SCORE DIFF + BAND DIFF
+555387   CREEKSIDE CENTER                             59.1   75.0   +15.9  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+555388   BEACH CREEK POST-ACUTE                       80.4   80.0    -0.4  Gold               Gold               ✓ exact
+55539    ARTESIA CHRISTIAN HOME INC.                  39.4    0.0   -39.4  Not Credentialed   Needs Attention    ⚠ SCORE DIFF + BAND DIFF
+555390   CORONA REGIONAL MEDICAL CENTER D/P SNF       66.2   79.0   +12.8  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+555391   FREEDOM VILLAGE HEALTHCARE CENTER            65.2   78.0   +12.8  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+555394   Buena Vista Care Center                      49.8   70.0   +20.2  Bronze             Gold               ⚠ SCORE DIFF + BAND DIFF
+555395   EL ENCANTO HEALTHCARE CENTER                 67.3   80.0   +12.7  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+555396   KAWEAH HEALTH SKILLED NURSING CENTER         82.6   82.0    -0.6  Gold               Gold               ~ within 5pts
+555397   THE REHABILITATION CENTER OF LOS ANGELES     38.2   73.0   +34.8  Not Credentialed   Gold               ⚠ SCORE DIFF + BAND DIFF
+555398   Hayward Post Acute                           73.8   82.0    +8.2  Gold               Gold               ⚠ SCORE DIFF
+555399   AVONDALE VILLA POST-ACUTE                    75.9   82.0    +6.1  Gold               Gold               ⚠ SCORE DIFF
+55540    SANTA MONICA HEALTH CARE CENTER              58.3    0.0   -58.3  Silver             Needs Attention    ⚠ SCORE DIFF + BAND DIFF
+555400   NORTH POINTE CARE CENTER                     56.3    0.0   -56.3  Silver             Needs Attention    ⚠ SCORE DIFF + BAND DIFF
+555403   MONTEREY PALMS HEALTH CARE CENTER            67.3   77.0    +9.7  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+555404   RIVERSIDE VILLAGE HEALTHCARE CENTER          59.6   78.0   +18.4  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+55541    ROYAL TERRACE HEALTHCARE                     48.8   78.0   +29.2  Bronze             Gold               ⚠ SCORE DIFF + BAND DIFF
+555410   WEST GARDENA POST ACUTE                      42.8   70.0   +27.2  Bronze             Gold               ⚠ SCORE DIFF + BAND DIFF
+555416   GLENDORA CANYON TRANSITIONAL CARE UNIT       43.9   75.0   +31.1  Bronze             Gold               ⚠ SCORE DIFF + BAND DIFF
+555417   DESERT REGIONAL MEDICAL CENTER D/P SNF       47.1    0.0   -47.1  Bronze             Needs Attention    ⚠ SCORE DIFF + BAND DIFF
+555418   ST FRANCIS HEALTHCARE CENTER                 83.1   82.0    -1.1  Gold               Gold               ~ within 5pts
+55542    MISSION CARE CENTER                          60.4   79.0   +18.6  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+555420   MODOC MEDICAL CENTER D/P SNF                 55.1   76.0   +20.9  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+555421   Stonebrook Post Acute                        76.5   76.0    -0.5  Gold               Gold               ~ within 5pts
+555424   THE DOROTHY & JOSEPH GOLDBERG HEALTHCARE     86.5   80.0    -6.5  Platinum           Gold               ⚠ SCORE DIFF + BAND DIFF
+555425   VISTA KNOLL SPECIALIZED CARE FACILITY        84.8   82.0    -2.8  Gold               Gold               ~ within 5pts
+555426   FRESNO POSTACUTE CARE                        52.6   75.0   +22.4  Bronze             Gold               ⚠ SCORE DIFF + BAND DIFF
+555427   OCEAN VIEW POST ACUTE                        81.4   80.0    -1.4  Gold               Gold               ~ within 5pts
+555429   VILLA GARDENS HEALTH CARE UNIT               76.0   82.0    +6.0  Gold               Gold               ⚠ SCORE DIFF
+555430   FOUNTAINS, THE                               83.6   82.0    -1.6  Gold               Gold               ~ within 5pts
+555431   COUNTRY HILLS POST ACUTE                     48.2   66.0   +17.8  Bronze             Silver             ⚠ SCORE DIFF + BAND DIFF
+555432   SOLHEIM SENIOR COMMUNITY                     60.7   72.0   +11.3  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+555433   EASTERN PLUMAS HOSPITAL- PORTOLA CAMPUS      38.6   67.0   +28.4  Not Credentialed   Silver             ⚠ SCORE DIFF + BAND DIFF
+555435   The Canyons Post-Acute                       41.1    0.0   -41.1  Bronze             Needs Attention    ⚠ SCORE DIFF + BAND DIFF
+555438   KEI-AI LOS ANGELES HEALTHCARE CENTER         35.7    0.0   -35.7  Not Credentialed   Needs Attention    ⚠ SCORE DIFF + BAND DIFF
+55544    HARVARD CREEK POST ACUTE                     79.5   78.0    -1.5  Gold               Gold               ~ within 5pts
+555441   MEMORIAL HOSPITAL OF GARDENA D/P SNF         55.1    0.0   -55.1  Silver             Needs Attention    ⚠ SCORE DIFF + BAND DIFF
+555442   CAPITAL POST ACUTE                           56.9   78.0   +21.1  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+555443   Hi-Desert Medical Center D/P SNF             66.7   78.0   +11.3  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+555444   SUNNYVALE GARDENS POST ACUTE                 56.9    0.0   -56.9  Silver             Needs Attention    ⚠ SCORE DIFF + BAND DIFF
+555445   ANAHEIM CREST NURSING CENTER                 79.8   80.0    +0.2  Gold               Gold               ✓ exact
+555446   ROSSMOOR POST ACUTE                          83.9   79.0    -4.9  Gold               Gold               ~ within 5pts
+555450   AMERICAN RIVER CENTER                        77.2   79.0    +1.8  Gold               Gold               ~ within 5pts
+555456   ANTELOPE VALLEY CARE CENTER                  34.7    0.0   -34.7  Not Credentialed   Needs Attention    ⚠ SCORE DIFF + BAND DIFF
+555458   Glenwood Care Center                         89.2   82.0    -7.2  Platinum           Gold               ⚠ SCORE DIFF + BAND DIFF
+555459   GRAMERCY COURT                               76.5   82.0    +5.5  Gold               Gold               ⚠ SCORE DIFF
+555461   MARINA GARDEN NURSING CENTER                 60.2   76.0   +15.8  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+555462   VILLA VALENCIA HEALTHCARE CENTER             53.7   75.0   +21.3  Bronze             Gold               ⚠ SCORE DIFF + BAND DIFF
+555463   THE VILLAGE HEALTHCARE CENTER                51.1   74.0   +22.9  Bronze             Gold               ⚠ SCORE DIFF + BAND DIFF
+555466   ASHBY CARE CENTER                            34.3    0.0   -34.3  Not Credentialed   Needs Attention    ⚠ SCORE DIFF + BAND DIFF
+555467   Mountains Community Hosp DP/SNF              66.4   82.0   +15.6  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+555468   BEAR VALLEY COMMUNITY HOSPITAL               48.8   77.0   +28.2  Bronze             Gold               ⚠ SCORE DIFF + BAND DIFF
+555470   CRYSTAL CREEK POST-ACUTE                     57.5   78.0   +20.5  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+555473   ALTA GARDENS CARE CENTER                     80.5   73.0    -7.5  Gold               Gold               ⚠ SCORE DIFF
+555476   Apple Valley Care Center                     75.0   77.0    +2.0  Gold               Gold               ~ within 5pts
+555478   Victoria Care Center                         83.6   79.0    -4.6  Gold               Gold               ~ within 5pts
+555479   DELANO DISTRICT SKILLED NURSING FACILITY     35.4   67.0   +31.6  Not Credentialed   Silver             ⚠ SCORE DIFF + BAND DIFF
+55548    PASADENA PARK HEALTHCARE AND WELLNESS CE     61.2   72.0   +10.8  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+555483   VISTA MANOR NURSING CENTER                   87.1   79.0    -8.1  Platinum           Gold               ⚠ SCORE DIFF + BAND DIFF
+555485   KINGS HEALTHCARE & WELLNESS CENTER LP        75.6   74.0    -1.6  Gold               Gold               ~ within 5pts
+555486   ALAMEDA HEALTHCARE & WELLNESS CENTER         48.3    0.0   -48.3  Bronze             Needs Attention    ⚠ SCORE DIFF + BAND DIFF
+555487   MISSION DE LA CASA                           59.3   73.0   +13.7  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+555490   Meadowood Nursing Center                     36.8   73.0   +36.2  Not Credentialed   Gold               ⚠ SCORE DIFF + BAND DIFF
+555492   OAK GLEN POST ACUTE                          60.3    0.0   -60.3  Silver             Needs Attention    ⚠ SCORE DIFF + BAND DIFF
+555494   Cedar Mountain Post Acute                    61.0   79.0   +18.0  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+555496   RIVERWOOD HEALTH CARE                        65.5   62.0    -3.5  Silver             Silver             ~ within 5pts
+555499   REDWOOD HEALTHCARE CENTER LLC                71.5   79.0    +7.5  Gold               Gold               ⚠ SCORE DIFF
+555503   ROYAL OAKS MANOR-BRADBURY OAKS               62.7    0.0   -62.7  Silver             Needs Attention    ⚠ SCORE DIFF + BAND DIFF
+55551    SEQUOIA TRANSITIONAL CARE                    66.1    0.0   -66.1  Silver             Needs Attention    ⚠ SCORE DIFF + BAND DIFF
+555513   PALM VILLAGE RETIREMENT COMM.                76.2   80.0    +3.8  Gold               Gold               ~ within 5pts
+555514   Heritage Park Nursing Center                 83.4   82.0    -1.4  Gold               Gold               ~ within 5pts
+555515   PARK VISTA AT MORNINGSIDE                    84.8   75.0    -9.8  Gold               Gold               ⚠ SCORE DIFF
+555516   JEROLD PHELPS COMM HOSP SNF                  42.9   72.0   +29.1  Bronze             Gold               ⚠ SCORE DIFF + BAND DIFF
+555517   KERN VALLEY HEALTHCARE DISTRICT DP SNF       40.2    0.0   -40.2  Bronze             Needs Attention    ⚠ SCORE DIFF + BAND DIFF
+555519   THE CARE CENTER ON HAZELTINE, LLC            64.9    0.0   -64.9  Silver             Needs Attention    ⚠ SCORE DIFF + BAND DIFF
+555520   LEISURE COURT NURSING CENTER                 72.7   77.0    +4.3  Gold               Gold               ~ within 5pts
+555521   Rancho Mesa Care Center                      77.0   82.0    +5.0  Gold               Gold               ⚠ SCORE DIFF
+555522   COMMUNITY HOSPITAL OF SAN BERNARDINO DP      49.7   75.0   +25.3  Bronze             Gold               ⚠ SCORE DIFF + BAND DIFF
+555524   HEALTH CARE CTR AT THE FORUM AT RANCHO S     82.9   80.0    -2.9  Gold               Gold               ~ within 5pts
+555527   SOUTHERN INYO HOSPITAL D/P SNF               43.1   66.0   +22.9  Bronze             Silver             ⚠ SCORE DIFF + BAND DIFF
+555530   CHOWCHILLA MEMORIAL HEALTHCARE DISTRICT      35.9   62.0   +26.1  Not Credentialed   Silver             ⚠ SCORE DIFF + BAND DIFF
+555533   DRIFTWOOD HEALTHCARE CENTER - HAYWARD        57.5   59.0    +1.5  Silver             Silver             ~ within 5pts
+555535   RIVER VALLEY CARE CENTER                     67.1   78.0   +10.9  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+555536   PARK REGENCY CARE CENTER                     62.8   80.0   +17.2  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+555538   EDEN VALLEY CARE CENTER                      54.2   66.0   +11.8  Bronze             Silver             ⚠ SCORE DIFF + BAND DIFF
+555539   COALINGA REGIONAL MEDICAL CTR DP/SNF         32.0   77.0   +45.0  Not Credentialed   Gold               ⚠ SCORE DIFF + BAND DIFF
+555542   PIONEER HOUSE                                54.7   78.0   +23.3  Bronze             Gold               ⚠ SCORE DIFF + BAND DIFF
+555545   THE COVE AT LA JOLLA                         80.5   82.0    +1.5  Gold               Gold               ~ within 5pts
+555547   THE TERRACES OF LOS GATOS                    82.1   74.0    -8.1  Gold               Gold               ⚠ SCORE DIFF
+555554   Coastal Oaks Special Care Center             76.8   82.0    +5.2  Gold               Gold               ⚠ SCORE DIFF
+555555   Eskaton Village Care Center                  81.6   77.0    -4.6  Gold               Gold               ~ within 5pts
+555557   PIONEERS MEMORIAL SKILLED NURSING CENTER     38.5    0.0   -38.5  Not Credentialed   Needs Attention    ⚠ SCORE DIFF + BAND DIFF
+555565   ARTESIA PALMS CARE CENTER                    19.6    0.0   -19.6  Not Credentialed   Needs Attention    ⚠ SCORE DIFF + BAND DIFF
+555566   CORONA POST ACUTE CENTER                     57.7   75.0   +17.3  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+555567   SOUTH COAST GLOBAL MEDICAL CENTER D/P SN     37.2   80.0   +42.8  Not Credentialed   Gold               ⚠ SCORE DIFF + BAND DIFF
+55557    Creekside Post Acute                         60.0   75.0   +15.0  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+555570   OAKLAND HEIGHTS NURSING AND REHABILITATI     75.5   77.0    +1.5  Gold               Gold               ~ within 5pts
+555572   GROSSMONT HOSPITAL D/P SNF                   70.0   82.0   +12.0  Gold               Gold               ⚠ SCORE DIFF
+555574   STONEY POINT HEALTHCARE CENTER               48.4    0.0   -48.4  Bronze             Needs Attention    ⚠ SCORE DIFF + BAND DIFF
+555578   HOLIDAY MANOR CARE CENTER                    59.1   72.0   +12.9  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+555579   Ararat Nursing Facility                      25.2    0.0   -25.2  Not Credentialed   Needs Attention    ⚠ SCORE DIFF + BAND DIFF
+555583   MACLAY HEALTHCARE CENTER                     40.0    0.0   -40.0  Bronze             Needs Attention    ⚠ SCORE DIFF + BAND DIFF
+555585   THE SHORES POST-ACUTE                        67.2   75.0    +7.8  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+555587   TOTALLY KIDS REHABILITATION HOSPITAL - D     65.5   79.0   +13.5  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+555588   VIBRA HOSPITAL OF NORTHERN CALIFORNIA D/     60.6   82.0   +21.4  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+555589   WHITTIER HOSPITAL MEDICAL CTR D/P SNF        60.8   74.0   +13.2  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+55559    BAY CREST CARE CENTER                        21.7    0.0   -21.7  Not Credentialed   Needs Attention    ⚠ SCORE DIFF + BAND DIFF
+555590   HEALDSBURG HOSPITAL D/P SNF                  45.0   63.0   +18.0  Bronze             Silver             ⚠ SCORE DIFF + BAND DIFF
+555592   San Luis Transitional Care                   71.6   82.0   +10.4  Gold               Gold               ⚠ SCORE DIFF
+555595   SMITH RANCH SKILLED NURSING & REHABILITA     66.9   82.0   +15.1  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+555596   PARKSIDE HEALTH AND WELLNESS CENTER          68.4   82.0   +13.6  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+555599   TORRANCE MEMORIAL MED CTR SNF/DP             67.4   82.0   +14.6  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+555605   GLENHAVEN HEALTHCARE                         56.7   70.0   +13.3  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+555609   GLENDALE HEALTHCARE CENTER                   77.5   82.0    +4.5  Gold               Gold               ~ within 5pts
+555610   EMANATE HEALTH INTER-COMMUNITY HOSPITAL-     68.6   82.0   +13.4  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+555611   MORTON BAKAR CENTER                          69.9   79.0    +9.1  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+555613   THE GROVE CARE AND WELLNESS                  81.9   79.0    -2.9  Gold               Gold               ~ within 5pts
+555616   ARARAT POST ACUTE                            75.3   75.0    -0.3  Gold               Gold               ✓ exact
+555619   Arroyo Grande Care Center                    88.5   82.0    -6.5  Platinum           Gold               ⚠ SCORE DIFF + BAND DIFF
+55562    NILES CANYON POST ACUTE                      74.8   77.0    +2.2  Gold               Gold               ~ within 5pts
+555623   HEMET VALLEY HEALTHCARE CENTER               47.7   69.0   +21.3  Bronze             Silver             ⚠ SCORE DIFF + BAND DIFF
+555625   CALIFORNIA PARK POST ACUTE                   71.6   79.0    +7.4  Gold               Gold               ⚠ SCORE DIFF
+55563    Santa Maria Post Acute                       59.9   75.0   +15.1  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+555630   HILLCREST HEIGHTS HEALTHCARE CENTER          63.9   70.0    +6.1  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+555634   GREATER EL MONTE COMMUNITY HOS               58.4   69.0   +10.6  Silver             Silver             ⚠ SCORE DIFF
+555635   COURTYARD CARE CENTER                        65.0   77.0   +12.0  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+555638   LOS ANGELES COMM HOSPITAL                    44.5   69.0   +24.5  Bronze             Silver             ⚠ SCORE DIFF + BAND DIFF
+555639   THE MEADOWS OF NAPA VALLEY                   86.2   79.0    -7.2  Platinum           Gold               ⚠ SCORE DIFF + BAND DIFF
+555642   Redlands Comm Hosp D/p Snf                   67.0   82.0   +15.0  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+555645   AUBURN RAVINE HEALTHCARE CENTER              76.8   82.0    +5.2  Gold               Gold               ⚠ SCORE DIFF
+555649   WEST COVINA MEDICAL CENTER D/P SNF           42.0   73.0   +31.0  Bronze             Gold               ⚠ SCORE DIFF + BAND DIFF
+55565    Waterman Canyon Post Acute                   69.3   82.0   +12.7  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+555651   STANLEY HEALTHCARE CENTER                    39.7   75.0   +35.3  Not Credentialed   Gold               ⚠ SCORE DIFF + BAND DIFF
+555652   WILLOW CREEK HEALTHCARE CENTER               56.1    0.0   -56.1  Silver             Needs Attention    ⚠ SCORE DIFF + BAND DIFF
+555654   PRESBYTERIAN INTERCOMM HOSP DP/SNF           70.9   79.0    +8.1  Gold               Gold               ⚠ SCORE DIFF
+555657   BELMONT HEALTHCARE CENTER                    76.3   79.0    +2.7  Gold               Gold               ~ within 5pts
+555658   RIVER WALK CARE CENTER                       42.0    0.0   -42.0  Bronze             Needs Attention    ⚠ SCORE DIFF + BAND DIFF
+555659   SAN DIEGO POST-ACUTE CENTER                  30.7    0.0   -30.7  Not Credentialed   Needs Attention    ⚠ SCORE DIFF + BAND DIFF
+55566    Coastal View Healthcare Center               79.3   77.0    -2.3  Gold               Gold               ~ within 5pts
+555660   ZUCKERBERG SAN FRANCISCO GENERAL HOSP &      69.3   82.0   +12.7  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+555663   LINDSAY GARDENS NURSING & REHABILITATION     73.1   80.0    +6.9  Gold               Gold               ⚠ SCORE DIFF
+555667   GARDEN PARK CARE CENTER                      73.2   80.0    +6.8  Gold               Gold               ⚠ SCORE DIFF
+555668   NORWALK SKILLED NURSING & WELLNESS CENTR     33.9   65.0   +31.1  Not Credentialed   Silver             ⚠ SCORE DIFF + BAND DIFF
+555671   TERRACE VIEW CARE CENTER                     83.9   80.0    -3.9  Gold               Gold               ~ within 5pts
+555673   ASBURY PARK NURSING & REHABILITATION CEN     67.8   78.0   +10.2  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+555677   HAWTHORNE HEALTHCARE & WELLNESS CENTRE,      54.8   70.0   +15.2  Bronze             Gold               ⚠ SCORE DIFF + BAND DIFF
+55568    SIERRA VALLEY REHAB CENTER                   59.6   72.0   +12.4  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+555682   MARYSVILLE POST-ACUTE                        70.5   82.0   +11.5  Gold               Gold               ⚠ SCORE DIFF
+555684   LEGACY POST ACUTE CARE                       81.8   79.0    -2.8  Gold               Gold               ~ within 5pts
+555686   STUDIO CITY REHABILITATION CENTER            39.9   69.0   +29.1  Not Credentialed   Silver             ⚠ SCORE DIFF + BAND DIFF
+555688   ANAHEIM POINT                                44.6   75.0   +30.4  Bronze             Gold               ⚠ SCORE DIFF + BAND DIFF
+555690   ALAMEDA CARE CENTER                          45.4   73.0   +27.6  Bronze             Gold               ⚠ SCORE DIFF + BAND DIFF
+555698   BARTON HOSPITAL D/P SNF                      87.8    0.0   -87.8  Platinum           Needs Attention    ⚠ SCORE DIFF + BAND DIFF
+55570    ST ELIZABETH HEALTHCARE CENTER               68.8   75.0    +6.2  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+555700   BEVERLY HILLS REHABILITATION CENTRE          52.0   78.0   +26.0  Bronze             Gold               ⚠ SCORE DIFF + BAND DIFF
+555701   Simi Healthcare Center                       57.9   73.0   +15.1  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+555702   THE ORCHARDS POST-ACUTE                      34.4   64.0   +29.6  Not Credentialed   Silver             ⚠ SCORE DIFF + BAND DIFF
+555703   RIDGEWAY POST ACUTE                          38.3   70.0   +31.7  Not Credentialed   Gold               ⚠ SCORE DIFF + BAND DIFF
+555706   DEL AMO GARDENS CARE CENTER                  66.8    0.0   -66.8  Silver             Needs Attention    ⚠ SCORE DIFF + BAND DIFF
+555707   IMPERIAL CARE CENTER                         17.5    0.0   -17.5  Not Credentialed   Needs Attention    ⚠ SCORE DIFF + BAND DIFF
+555709   CHAPMAN GLOBAL MEDICAL CENTER D/P SNF        55.5   69.0   +13.5  Silver             Silver             ⚠ SCORE DIFF
+55571    BUENA PARK NURSING CENTER                    63.8    0.0   -63.8  Silver             Needs Attention    ⚠ SCORE DIFF + BAND DIFF
+555710   TICE VALLEY POST ACUTE                       81.6   82.0    +0.4  Gold               Gold               ✓ exact
+555711   COMMUNITY CARE ON PALM                       57.1   73.0   +15.9  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+555712   MORGAN HILL HEALTHCARE CENTER                54.1   77.0   +22.9  Bronze             Gold               ⚠ SCORE DIFF + BAND DIFF
+555713   MEADOWOOD A HEALTH AND REHABILITATION CE     72.6   77.0    +4.4  Gold               Gold               ~ within 5pts
+555715   COLONIAL GARDENS NURSING HOME                23.7   65.0   +41.3  Not Credentialed   Silver             ⚠ SCORE DIFF + BAND DIFF
+555716   PARK VIEW NURSING AND SUBACUTE               55.7   78.0   +22.3  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+555717   WINDSOR CARE CENTER OF SACRAMENTO            34.1   75.0   +40.9  Not Credentialed   Gold               ⚠ SCORE DIFF + BAND DIFF
+555718   ROWNTREE GARDENS                             75.3   80.0    +4.7  Gold               Gold               ~ within 5pts
+555719   IMPERIAL CREST HEALTH CARE CENTER            55.9   70.0   +14.1  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+555723   SANTA FE POST-ACUTE                          39.7    0.0   -39.7  Not Credentialed   Needs Attention    ⚠ SCORE DIFF + BAND DIFF
+555726   MAR VISTA COUNTRY VILLA HEALTHCARE & WEL     38.2   62.0   +23.8  Not Credentialed   Silver             ⚠ SCORE DIFF + BAND DIFF
+555727   LAUREL CREEK HEALTH CENTER                   68.9   74.0    +5.1  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+555728   SAN FRANCISCO TOWERS                         90.2   82.0    -8.2  Platinum           Gold               ⚠ SCORE DIFF + BAND DIFF
+555729   ARCADIA CARE CENTER                          47.0   67.0   +20.0  Bronze             Silver             ⚠ SCORE DIFF + BAND DIFF
+55573    Kingsburg Center                             52.8   75.0   +22.2  Bronze             Gold               ⚠ SCORE DIFF + BAND DIFF
+555730   FOOTHILL REGIONAL MEDICAL CENTER D/P SNF     47.5   72.0   +24.5  Bronze             Gold               ⚠ SCORE DIFF + BAND DIFF
+555731   DEPT OF STATE HOSPITALS - METROPOLITAN       35.2    0.0   -35.2  Not Credentialed   Needs Attention    ⚠ SCORE DIFF + BAND DIFF
+555732   SANTA FE HEIGHTS HEALTHCARE CENTER, LLC      37.5    0.0   -37.5  Not Credentialed   Needs Attention    ⚠ SCORE DIFF + BAND DIFF
+555733   THE PAVILION AT SUNNY HILLS                  62.7   78.0   +15.3  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+555734   CHILDRENS HC ORG NO CA -PEDIATRIC HOSPIT     51.4   74.0   +22.6  Bronze             Gold               ⚠ SCORE DIFF + BAND DIFF
+555735   RICHMOND POST ACUTE CARE                     74.8   63.0   -11.8  Gold               Silver             ⚠ SCORE DIFF + BAND DIFF
+555736   GOLDEN SONORA CARE CENTER                    28.2    0.0   -28.2  Not Credentialed   Needs Attention    ⚠ SCORE DIFF + BAND DIFF
+555737   BAYSHIRE SAN DIMAS POST-ACUTE                32.3   59.0   +26.7  Not Credentialed   Silver             ⚠ SCORE DIFF + BAND DIFF
+555738   Terrace Post Acute                           40.8    0.0   -40.8  Bronze             Needs Attention    ⚠ SCORE DIFF + BAND DIFF
+555739   THE SPRINGS AT PACIFIC REGENT                63.0   82.0   +19.0  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+555740   VISTA REAL POST ACUTE                        74.1    0.0   -74.1  Gold               Needs Attention    ⚠ SCORE DIFF + BAND DIFF
+555742   DESERT MOUNTAIN CARE CENTER                  70.3   80.0    +9.7  Gold               Gold               ⚠ SCORE DIFF
+555744   Siena Skilled Nursing & Rehabilitation C     78.5   77.0    -1.5  Gold               Gold               ~ within 5pts
+555745   BAYSHIRE CARLSBAD                            60.9   79.0   +18.1  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+555746   BAYSHIRE TORREY PINES POST-ACUTE             44.3   59.0   +14.7  Bronze             Silver             ⚠ SCORE DIFF + BAND DIFF
+555747   MURRIETA HEALTH AND REHABILITATION CENTE     55.1   78.0   +22.9  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+555748   BERKLEY EAST HEALTHCARE CENTER               49.7    0.0   -49.7  Bronze             Needs Attention    ⚠ SCORE DIFF + BAND DIFF
+555749   COVENANT VILLAGE CARE CENTER                 81.5   82.0    +0.5  Gold               Gold               ~ within 5pts
+55575    PACIFIC HAVEN SUBACUTE AND HEALTHCARE CE     75.4   80.0    +4.6  Gold               Gold               ~ within 5pts
+555751   Newport Subacute Healthcare Center           33.2   78.0   +44.8  Not Credentialed   Gold               ⚠ SCORE DIFF + BAND DIFF
+555753   HEALTHBRIDGE CHILDREN'S HOSPITAL - ORANG     53.8   69.0   +15.2  Bronze             Silver             ⚠ SCORE DIFF + BAND DIFF
+555754   VILLAGE SQUARE HEALTHCARE CENTER             67.4   82.0   +14.6  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+555755   GREEN ACRES HEALTHCARE CENTER                37.7    0.0   -37.7  Not Credentialed   Needs Attention    ⚠ SCORE DIFF + BAND DIFF
+555757   MILPITAS CARE CENTER                         47.8    0.0   -47.8  Bronze             Needs Attention    ⚠ SCORE DIFF + BAND DIFF
+555758   NEW BETHANY SKILLED NURSING                  53.1   72.0   +18.9  Bronze             Gold               ⚠ SCORE DIFF + BAND DIFF
+555762   Samarkand Skilled Nursing Facility           83.1   82.0    -1.1  Gold               Gold               ~ within 5pts
+555763   SAN JUAN HILLS HEALTHCARE CENTER             50.5   75.0   +24.5  Bronze             Gold               ⚠ SCORE DIFF + BAND DIFF
+555764   PALOMAR HEIGHTS POST ACUTE                   58.6    0.0   -58.6  Silver             Needs Attention    ⚠ SCORE DIFF + BAND DIFF
+555765   THE HILLS POST ACUTE                         47.7   73.0   +25.3  Bronze             Gold               ⚠ SCORE DIFF + BAND DIFF
+555766   SIERRA VIEW MEDICAL CENTER                   59.4   82.0   +22.6  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+555767   BELLAKEN SKILLED NURSING CENTER              80.8   79.0    -1.8  Gold               Gold               ~ within 5pts
+555768   BAYSHIRE YORBA LINDA POST-ACUTE              49.0   75.0   +26.0  Bronze             Gold               ⚠ SCORE DIFF + BAND DIFF
+555769   UNIVERSITY RETIREMENT COMMUNITY AT DAVIS     83.4    0.0   -83.4  Gold               Needs Attention    ⚠ SCORE DIFF + BAND DIFF
+555770   Camarillo Healthcare Center                  80.7   77.0    -3.7  Gold               Gold               ~ within 5pts
+555771   Bayshire Riverwalk Post-Acute                44.2    0.0   -44.2  Bronze             Needs Attention    ⚠ SCORE DIFF + BAND DIFF
+555772   Joshua Tree Post Acute                       50.7    0.0   -50.7  Bronze             Needs Attention    ⚠ SCORE DIFF + BAND DIFF
+555773   Indian Canyon Post Acute                     67.7   76.0    +8.3  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+555775   BAYSHIRE RANCHO MIRAGE                       46.1   72.0   +25.9  Bronze             Gold               ⚠ SCORE DIFF + BAND DIFF
+555776   GRIDLEY POST ACUTE                           63.3   77.0   +13.7  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+555777   Bishop Care Center                           55.4   79.0   +23.6  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+555780   VILLA DEL RIO GARDENS                        37.6   64.0   +26.4  Not Credentialed   Silver             ⚠ SCORE DIFF + BAND DIFF
+555781   VILLA DEL RIO                                15.8    0.0   -15.8  Not Credentialed   Needs Attention    ⚠ SCORE DIFF + BAND DIFF
+555785   COURTYARD CARE CENTER                        65.8   78.0   +12.2  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+555786   OCEAN PARK HEALTHCARE                        43.0   67.0   +24.0  Bronze             Silver             ⚠ SCORE DIFF + BAND DIFF
+555787   WHITTIER NURSING AND WELLNESS CENTER, IN     73.2    0.0   -73.2  Gold               Needs Attention    ⚠ SCORE DIFF + BAND DIFF
+555790   CEDAR CREST NURSING AND REHABILITATION C     78.7   80.0    +1.3  Gold               Gold               ~ within 5pts
+555791   THE GARDENS HEALTHCARE CENTER                40.3   78.0   +37.7  Bronze             Gold               ⚠ SCORE DIFF + BAND DIFF
+555792   SUNNYVALE POST-ACUTE CENTER                  54.9   75.0   +20.1  Bronze             Gold               ⚠ SCORE DIFF + BAND DIFF
+555793   VI AT LA JOLLA VILLAGE                       89.5   82.0    -7.5  Platinum           Gold               ⚠ SCORE DIFF + BAND DIFF
+555794   Sherwood Oaks Post Acute                     80.7   79.0    -1.7  Gold               Gold               ~ within 5pts
+555795   Veterans Home Of California - Chula Vist     63.4   77.0   +13.6  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+555796   MISSION CARE CENTER                          76.9   77.0    +0.1  Gold               Gold               ✓ exact
+555797   GORDON LANE CARE CENTER                      57.3   78.0   +20.7  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+555798   WOODSIDE HEALTHCARE CENTER                   75.3   79.0    +3.7  Gold               Gold               ~ within 5pts
+555799   THE RIDGE POST ACUTE                         62.5   82.0   +19.5  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+555801   PINE CREEK CARE CENTER                       76.2   82.0    +5.8  Gold               Gold               ⚠ SCORE DIFF
+555802   COUNTRY CREST POST-ACUTE                     68.2   80.0   +11.8  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+555804   VICTORIA POST ACUTE CARE                     74.3   82.0    +7.7  Gold               Gold               ⚠ SCORE DIFF
+555805   BEL VISTA HEALTHCARE CENTER                  62.0   75.0   +13.0  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+555806   GLENBROOK                                    84.3   77.0    -7.3  Gold               Gold               ⚠ SCORE DIFF
+555808   SANTA MONICA REHABILITATION CENTER           25.8    0.0   -25.8  Not Credentialed   Needs Attention    ⚠ SCORE DIFF + BAND DIFF
+555809   ALL SAINT'S SUBACUTE & TRANSITIONAL CARE     37.3   69.0   +31.7  Not Credentialed   Silver             ⚠ SCORE DIFF + BAND DIFF
+55581    JURUPA HILLS POST ACUTE                      41.6   73.0   +31.4  Bronze             Gold               ⚠ SCORE DIFF + BAND DIFF
+555813   DEVONSHIRE OAKS NURSING CENTER               59.2   77.0   +17.8  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+555815   TOTALLY KIDS SPECIALTY HEALTHCARE - SUN      59.0   80.0   +21.0  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+555816   LAWNDALE HEALTHCARE & WELLNESS CENTRE LL     40.6    0.0   -40.6  Bronze             Needs Attention    ⚠ SCORE DIFF + BAND DIFF
+555819   ELMWOOD CARE CENTER                          62.4    0.0   -62.4  Silver             Needs Attention    ⚠ SCORE DIFF + BAND DIFF
+555822   CANYON OAKS NURSING AND REHABILITATION C     69.4   75.0    +5.6  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+555823   INTERCOMMUNITY CARE CENTER                   24.0    0.0   -24.0  Not Credentialed   Needs Attention    ⚠ SCORE DIFF + BAND DIFF
+555825   SAN MARINO HEALTHCARE CENTER                 73.3   78.0    +4.7  Gold               Gold               ~ within 5pts
+555826   THE REDWOODS, A COMMUNITY OF SENIORS         24.3    0.0   -24.3  Not Credentialed   Needs Attention    ⚠ SCORE DIFF + BAND DIFF
+555827   ATHERTON PARK POST-ACUTE                     72.3   79.0    +6.7  Gold               Gold               ⚠ SCORE DIFF
+555830   Lompoc Skilled Nursing & Rehabilitation      66.5   69.0    +2.5  Silver             Silver             ~ within 5pts
+555831   HERMAN HEALTH CARE CENTER                    26.2    0.0   -26.2  Not Credentialed   Needs Attention    ⚠ SCORE DIFF + BAND DIFF
+555832   CLARA BALDWIN STOCKER HOME FOR WOMEN         27.4   73.0   +45.6  Not Credentialed   Gold               ⚠ SCORE DIFF + BAND DIFF
+555835   VI AT PALO ALTO                              88.5   82.0    -6.5  Platinum           Gold               ⚠ SCORE DIFF + BAND DIFF
+555836   ARBOL HEALTHCARE CENTER OF SANTA ROSA        67.1   82.0   +14.9  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+555838   CAMDEN POSTACUTE CARE, INC                   55.2   75.0   +19.8  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+555839   DREIER'S NURSING CARE CENTER                 41.3    0.0   -41.3  Bronze             Needs Attention    ⚠ SCORE DIFF + BAND DIFF
+555841   BAYWOOD POST ACUTE                           70.7   78.0    +7.3  Gold               Gold               ⚠ SCORE DIFF
+555842   JONES CONVALESCENT HOSPITAL                  55.3   76.0   +20.7  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+555843   MASONIC HOME                                 59.8   66.0    +6.2  Silver             Silver             ⚠ SCORE DIFF
+555844   NOVATO HEALTHCARE CENTER                     26.5    0.0   -26.5  Not Credentialed   Needs Attention    ⚠ SCORE DIFF + BAND DIFF
+555846   JOYCE EISENBERG KEEFER MEDICAL CENTER D/     88.0   80.0    -8.0  Platinum           Gold               ⚠ SCORE DIFF + BAND DIFF
+555848   PROVIDENCE LITTLE COMP OF MARY SUBACUTE      49.7   77.0   +27.3  Bronze             Gold               ⚠ SCORE DIFF + BAND DIFF
+555849   VISTA DEL SOL CARE CENTER                    47.9    0.0   -47.9  Bronze             Needs Attention    ⚠ SCORE DIFF + BAND DIFF
+55585    CAPISTRANO BEACH CARE CENTER                 55.6   78.0   +22.4  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+555850   ALHAMBRA HOSPITAL MED CTR DP/SNF             58.7   82.0   +23.3  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+555851   BAY AREA HEALTHCARE CENTER                   71.7   76.0    +4.3  Gold               Gold               ~ within 5pts
+555852   PARK AVENUE HEALTHCARE & WELLNESS CENTER     23.3   61.0   +37.7  Not Credentialed   Silver             ⚠ SCORE DIFF + BAND DIFF
+555853   Veterans Home Of California - Barstow        68.8   82.0   +13.2  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+555854   Mesa Glen Care Center                        25.2    0.0   -25.2  Not Credentialed   Needs Attention    ⚠ SCORE DIFF + BAND DIFF
+555855   BAYWOOD COURT HEALTH CENTER                  89.4   79.0   -10.4  Platinum           Gold               ⚠ SCORE DIFF + BAND DIFF
+555856   PENINSULA POST-ACUTE                         42.4   82.0   +39.6  Bronze             Gold               ⚠ SCORE DIFF + BAND DIFF
+555857   Oakview Skilled Nursing                      88.8   79.0    -9.8  Platinum           Gold               ⚠ SCORE DIFF + BAND DIFF
+555859   KINDRED HOSPITAL BREA D/P SNF                86.0   78.0    -8.0  Platinum           Gold               ⚠ SCORE DIFF + BAND DIFF
+555861   GRAND OAKS CARE                              48.0   78.0   +30.0  Bronze             Gold               ⚠ SCORE DIFF + BAND DIFF
+555862   VILLA SCALABRINI SPECIAL CARE                49.4   82.0   +32.6  Bronze             Gold               ⚠ SCORE DIFF + BAND DIFF
+555865   HUNTINGTON HEALTHCARE CENTER                 46.3   67.0   +20.7  Bronze             Silver             ⚠ SCORE DIFF + BAND DIFF
+555866   SIERRA VISTA HEALTHCARE                      45.4   73.0   +27.6  Bronze             Gold               ⚠ SCORE DIFF + BAND DIFF
+555867   FOREST HILL MANOR HEALTH CENTER              45.8   75.0   +29.2  Bronze             Gold               ⚠ SCORE DIFF + BAND DIFF
+555869   LAUREL HEIGHTS COMMUNITY CARE                56.8   77.0   +20.2  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+555870   BELLA VISTA HEALTH CENTER                    78.6   78.0    -0.6  Gold               Gold               ~ within 5pts
+555871   Somerset Subacute and Care                   56.2   66.0    +9.8  Silver             Silver             ⚠ SCORE DIFF
+555872   CHAPARRAL HOUSE                              81.1   73.0    -8.1  Gold               Gold               ⚠ SCORE DIFF
+555873   SOUTH BAY POST ACUTE CARE                    86.1   78.0    -8.1  Platinum           Gold               ⚠ SCORE DIFF + BAND DIFF
+555874   SOUTHERN CALIFORNIA HOSP AT CULVER CITY      29.7    0.0   -29.7  Not Credentialed   Needs Attention    ⚠ SCORE DIFF + BAND DIFF
+555875   Channel Islands Post Acute                   60.9   68.0    +7.1  Silver             Silver             ⚠ SCORE DIFF
+555876   Alta Healthcare Center of Camarillo          54.1   73.0   +18.9  Bronze             Gold               ⚠ SCORE DIFF + BAND DIFF
+555877   RIDGECREST REGIONAL TRANSITIONAL CARE AN     39.3    0.0   -39.3  Not Credentialed   Needs Attention    ⚠ SCORE DIFF + BAND DIFF
+555878   GRANITE HILLS HEALTHCARE & WELLNESS CENT     52.4   71.0   +18.6  Bronze             Gold               ⚠ SCORE DIFF + BAND DIFF
+555879   ALL SAINT'S MAUBERT                          28.5   59.0   +30.5  Not Credentialed   Silver             ⚠ SCORE DIFF + BAND DIFF
+555880   CLEAR VIEW CONVALESCENT CENTER               67.2   78.0   +10.8  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+555881   CLEAR VIEW SANITARIUM                        66.9   78.0   +11.1  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+555883   WEST ANAHEIM MEDICAL CENTER D/P SNF          68.4   67.0    -1.4  Silver             Silver             ~ within 5pts
+555884   RIVERSIDE HEIGHTS HEALTHCARE CENTER, LLC     65.0   78.0   +13.0  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+555885   SHERMAN OAKS HOSPITAL SNF DP                 59.7   76.0   +16.3  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+555887   LAKESIDE SPECIAL CARE CENTER                 69.1   75.0    +5.9  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+555889   MOUNTAIN MANOR SENIOR RESIDENCE              54.7   66.0   +11.3  Bronze             Silver             ⚠ SCORE DIFF + BAND DIFF
+555890   Hillcrest Nursing Home                       73.9   78.0    +4.1  Gold               Gold               ~ within 5pts
+555891   Veterans Home Of California - Redding        61.4   73.0   +11.6  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+555892   Rolling Hills Care Center                    49.1   73.0   +23.9  Bronze             Gold               ⚠ SCORE DIFF + BAND DIFF
+555893   PASADENA NURSING CENTER                      45.2   69.0   +23.8  Bronze             Silver             ⚠ SCORE DIFF + BAND DIFF
+555894   FOOTHILL HEIGHTS CARE CENTER                 53.4   69.0   +15.6  Bronze             Silver             ⚠ SCORE DIFF + BAND DIFF
+555895   CREEKVIEW SKILLED NURSING                    90.0   75.0   -15.0  Platinum           Gold               ⚠ SCORE DIFF + BAND DIFF
+555896   Arrowhead Healthcare Center, LLC             62.2   73.0   +10.8  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+555897   MONTEREY HEALTHCARE & WELLNESS CENTRE, L     60.8   66.0    +5.2  Silver             Silver             ⚠ SCORE DIFF
+555899   STRATFORD VILLA POST-ACUTE                   66.2   63.0    -3.2  Silver             Silver             ~ within 5pts
+555900   VETERANS HOME OF CALIFORNIA - FRESNO         66.6   74.0    +7.4  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+555901   ANBERRY TRANSITIONAL CARE                    58.5   67.0    +8.5  Silver             Silver             ⚠ SCORE DIFF
+555902   HEIGHT STREET SKILLED CARE                   32.0   59.0   +27.0  Not Credentialed   Silver             ⚠ SCORE DIFF + BAND DIFF
+555903   THE GARDENS OF EL MONTE                      51.7    0.0   -51.7  Bronze             Needs Attention    ⚠ SCORE DIFF + BAND DIFF
+555904   THE ELLISON JOHN TRANSITIONAL CARE CENTE     36.9    0.0   -36.9  Not Credentialed   Needs Attention    ⚠ SCORE DIFF + BAND DIFF
+555905   SERENETHOS CARE CENTER, LLC                  55.2   74.0   +18.8  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+555906   MEADOWBROOK VILLAGE CHRISTIAN RETIREMENT     77.2   74.0    -3.2  Gold               Gold               ~ within 5pts
+555907   TRINITY HOSPITAL SKILLED NURSING FACILIT     48.6   64.0   +15.4  Bronze             Silver             ⚠ SCORE DIFF + BAND DIFF
+555908   SOUTH PASADENA CARE CENTER                   41.4   57.0   +15.6  Bronze             Silver             ⚠ SCORE DIFF + BAND DIFF
+555909   COLUSA MEDICAL CENTER - SNF                  53.1   61.0    +7.9  Bronze             Silver             ⚠ SCORE DIFF + BAND DIFF
+555910   Trellis Chino                                61.5   74.0   +12.5  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+555911   GLENDALE ADVENTIST MEDICAL CENTER DP/SNF     71.3   74.0    +2.7  Gold               Gold               ~ within 5pts
+555912   KERN RIVER TRANSITIONAL CARE                 39.4   62.0   +22.6  Not Credentialed   Silver             ⚠ SCORE DIFF + BAND DIFF
+555913   Advanced Health Care of Sacramento           56.4   69.0   +12.6  Silver             Silver             ⚠ SCORE DIFF
+555914   WE CARE SKILLED NURSING FACILITY             80.2   69.0   -11.2  Gold               Silver             ⚠ SCORE DIFF + BAND DIFF
+555915   THE SPRINGS HEALTH AND REHABILITATION CE     57.2   69.0   +11.8  Silver             Silver             ⚠ SCORE DIFF
+555916   O'CONNOR HOSPITAL D/P SNF                    70.9   74.0    +3.1  Gold               Gold               ~ within 5pts
+555917   VETERANS HOME OF CALIFORNIA - WEST LOS A     56.1   72.0   +15.9  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+555918   FOWLER CARE CENTER                           48.8   69.0   +20.2  Bronze             Silver             ⚠ SCORE DIFF + BAND DIFF
+555919   IMPERIAL MANOR                               32.4    0.0   -32.4  Not Credentialed   Needs Attention    ⚠ SCORE DIFF + BAND DIFF
+555920   EVERGREEN CARE CENTER                        47.1   61.0   +13.9  Bronze             Silver             ⚠ SCORE DIFF + BAND DIFF
+555921   RANCHO BELLAGIO POST ACUTE                   53.4   69.0   +15.6  Bronze             Silver             ⚠ SCORE DIFF + BAND DIFF
+555922   ORCHARDS SKILLED NURSING                     83.4   74.0    -9.4  Gold               Gold               ⚠ SCORE DIFF
+555923   TEMECULA HEALTHCARE CENTER                   52.9   58.0    +5.1  Bronze             Silver             ⚠ SCORE DIFF + BAND DIFF
+555924   BETHEL LUTHERAN HOME                         41.6   57.0   +15.4  Bronze             Silver             ⚠ SCORE DIFF + BAND DIFF
+555926   SHADELANDS POST ACUTE                        61.5   64.0    +2.5  Silver             Silver             ~ within 5pts
+555927   PIH HEALTH GOOD SAMARITAN HOSPITAL D/P S     68.2   61.0    -7.2  Silver             Silver             ⚠ SCORE DIFF
+555928   RIDGEVIEW SKILLED NURSING FACILITY           51.3   52.0    +0.7  Bronze             Needs Attention    ~ within 5pts
+555929   LAGUNA HONDA HOSPITAL & REHABILITATION C     52.9   44.0    -8.9  Bronze             Needs Attention    ⚠ SCORE DIFF + BAND DIFF
+555932   CITRUS HEIGHTS HEALTH CENTER                 65.6   67.0    +1.4  Silver             Silver             ~ within 5pts
+555933   CHINESE HOSPITAL D/P SNF                     30.5   67.0   +36.5  Not Credentialed   Silver             ⚠ SCORE DIFF + BAND DIFF
+555935   Stonehaven Senior Living                     28.1   57.0   +28.9  Not Credentialed   Silver             ⚠ SCORE DIFF + BAND DIFF
+55597    Maywood Acres Healthcare                     74.4   82.0    +7.6  Gold               Gold               ⚠ SCORE DIFF
+55598    THE BRADLEY GARDENS                          47.8   78.0   +30.2  Bronze             Gold               ⚠ SCORE DIFF + BAND DIFF
+55601    PARKVIEW JULIAN HEALTHCARE CENTER            25.4    0.0   -25.4  Not Credentialed   Needs Attention    ⚠ SCORE DIFF + BAND DIFF
+55604    VISALIA POST ACUTE                           64.8   78.0   +13.2  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+55608    PRIMROSE POST-ACUTE                          49.6    0.0   -49.6  Bronze             Needs Attention    ⚠ SCORE DIFF + BAND DIFF
+55612    FEATHER RIVER CARE CENTER                    26.4    0.0   -26.4  Not Credentialed   Needs Attention    ⚠ SCORE DIFF + BAND DIFF
+55617    PASADENA GROVE HEALTH CENTER                 44.6   67.0   +22.4  Bronze             Silver             ⚠ SCORE DIFF + BAND DIFF
+55619    Las Colinas Post Acute                       47.5   70.0   +22.5  Bronze             Gold               ⚠ SCORE DIFF + BAND DIFF
+55622    BONITA HILLS POST ACUTE                      65.9   78.0   +12.1  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+55626    HEALTHCARE CENTRE OF FRESNO                  49.6    0.0   -49.6  Bronze             Needs Attention    ⚠ SCORE DIFF + BAND DIFF
+55632    Grossmont Post Acute Care                    76.6   77.0    +0.4  Gold               Gold               ✓ exact
+55640    GRASS VALLEY HEALTHCARE CENTER               63.6   78.0   +14.4  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+55645    THE WIN POST-ACUTE                           82.9   80.0    -2.9  Gold               Gold               ~ within 5pts
+55646    Palo Alto Post-Acute                         67.2   80.0   +12.8  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+55649    TULARE HEALTHCARE & WELLNESS CENTER, LP      45.4   78.0   +32.6  Bronze             Gold               ⚠ SCORE DIFF + BAND DIFF
+55650    Highland Care Center of Redlands             45.6   67.0   +21.4  Bronze             Silver             ⚠ SCORE DIFF + BAND DIFF
+55653    SOUTH COAST POST ACUTE                       59.6   75.0   +15.4  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+55656    OAKWOOD HEALTHCARE CENTER                    31.6    0.0   -31.6  Not Credentialed   Needs Attention    ⚠ SCORE DIFF + BAND DIFF
+55662    BETHANY HOME SOCIETY SAN JOAQUIN COUNTY      70.8   82.0   +11.2  Gold               Gold               ⚠ SCORE DIFF
+55664    YORK HEALTHCARE & WELLNESS CENTRE            47.8    0.0   -47.8  Bronze             Needs Attention    ⚠ SCORE DIFF + BAND DIFF
+55670    BROADWAY MANOR CARE CENTER                   40.2    0.0   -40.2  Bronze             Needs Attention    ⚠ SCORE DIFF + BAND DIFF
+55671    PARKVIEW HEALTHCARE CENTER                   39.4   80.0   +40.6  Not Credentialed   Gold               ⚠ SCORE DIFF + BAND DIFF
+55674    HEALTHCARE CENTER OF ORANGE COUNTY           43.2    0.0   -43.2  Bronze             Needs Attention    ⚠ SCORE DIFF + BAND DIFF
+55677    PITTSBURG SKILLED NURSING CENTER             33.9   64.0   +30.1  Not Credentialed   Silver             ⚠ SCORE DIFF + BAND DIFF
+55684    The Californian                              79.8   82.0    +2.2  Gold               Gold               ~ within 5pts
+55685    BRIGHTON PLACE SPRING VALLEY                 68.6   75.0    +6.4  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+55689    ST. CATHERINE HEALTHCARE                     66.9   78.0   +11.1  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+55693    Ontario Grove Healthcare & Wellness Cent     70.0   80.0   +10.0  Gold               Gold               ⚠ SCORE DIFF
+55697    COSTA DEL SOL HEALTHCARE                     59.6   73.0   +13.4  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+55704    ANGELS NURSING HEALTH CENTER                 63.0    0.0   -63.0  Silver             Needs Attention    ⚠ SCORE DIFF + BAND DIFF
+55706    THE ORCHARD - POST ACUTE CARE                59.5   73.0   +13.5  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+55707    Ontario Healthcare Center                    52.8   82.0   +29.2  Bronze             Gold               ⚠ SCORE DIFF + BAND DIFF
+55708    Arrowhead Springs Healthcare                 82.9   82.0    -0.9  Gold               Gold               ~ within 5pts
+55710    WEST HOLLYWOOD HEALTHCARE & WELLNESS CEN     72.4   80.0    +7.6  Gold               Gold               ⚠ SCORE DIFF
+55711    BRENTWOOD HEALTH CARE CENTER                 64.7   80.0   +15.3  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+55715    KYAKAMEENA CARE CENTER                       63.8   62.0    -1.8  Silver             Silver             ~ within 5pts
+55718    MONTCLAIR MANOR CARE CENTER                  66.7   75.0    +8.3  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+55719    Ventura Post Acute                           76.5   82.0    +5.5  Gold               Gold               ⚠ SCORE DIFF
+55728    SANTA CLARITA POST-ACUTE CARE CENTER         31.8    0.0   -31.8  Not Credentialed   Needs Attention    ⚠ SCORE DIFF + BAND DIFF
+55733    Valle Verde Health Facility                  86.3   82.0    -4.3  Platinum           Gold               ~ within 5pts
+55734    UKIAH POST ACUTE                             38.9   82.0   +43.1  Not Credentialed   Gold               ⚠ SCORE DIFF + BAND DIFF
+55735    DELTA OAKS POST ACUTE                        37.5   72.0   +34.5  Not Credentialed   Gold               ⚠ SCORE DIFF + BAND DIFF
+55737    SUNNY HILLS POST ACUTE                       45.4    0.0   -45.4  Bronze             Needs Attention    ⚠ SCORE DIFF + BAND DIFF
+55739    SALINAS VALLEY POST ACUTE                    54.2   78.0   +23.8  Bronze             Gold               ⚠ SCORE DIFF + BAND DIFF
+55742    HARBOR VILLA CARE CENTER                     50.4   70.0   +19.6  Bronze             Gold               ⚠ SCORE DIFF + BAND DIFF
+55744    ATLANTIC MEMORIAL HEALTHCARE CENTER          80.8   82.0    +1.2  Gold               Gold               ~ within 5pts
+55748    SUNSET PARK HEALTHCARE                       49.7   75.0   +25.3  Bronze             Gold               ⚠ SCORE DIFF + BAND DIFF
+55750    WESTWOOD POST ACUTE                          54.2   78.0   +23.8  Bronze             Gold               ⚠ SCORE DIFF + BAND DIFF
+55753    LONGWOOD MANOR CONV.HOSPITAL                 42.3    0.0   -42.3  Bronze             Needs Attention    ⚠ SCORE DIFF + BAND DIFF
+55755    SHARON CARE CENTER                           37.0   73.0   +36.0  Not Credentialed   Gold               ⚠ SCORE DIFF + BAND DIFF
+55756    CLOVERDALE HEALTHCARE CENTER                 86.0   82.0    -4.0  Platinum           Gold               ~ within 5pts
+55758    COTTAGE CREST POST ACUTE                     37.6   73.0   +35.4  Not Credentialed   Gold               ⚠ SCORE DIFF + BAND DIFF
+55760    ALHAMBRA HEALTHCARE & WELLNESS CENTRE, L     56.2   73.0   +16.8  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+55761    ENCINITAS NURSING AND REHABILITATION CEN     77.8   82.0    +4.2  Gold               Gold               ~ within 5pts
+55764    WHITTIER PACIFIC CARE CENTER                 52.9    0.0   -52.9  Bronze             Needs Attention    ⚠ SCORE DIFF + BAND DIFF
+55775    ORINDA CARE CENTER, LLC                      51.1   72.0   +20.9  Bronze             Gold               ⚠ SCORE DIFF + BAND DIFF
+55776    WESTVIEW HEALTHCARE CENTER                   66.4   78.0   +11.6  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+55795    BRIGHTON PLACE SAN DIEGO                     48.9   72.0   +23.1  Bronze             Gold               ⚠ SCORE DIFF + BAND DIFF
+55797    GILROY HEALTHCARE CENTER                     55.5   73.0   +17.5  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+55798    VASONA CREEK HEALTHCARE CENTER               66.3   77.0   +10.7  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+55799    VINEYARD CARE CENTER                         66.9   77.0   +10.1  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+55800    STONEBROOK HEALTH AND REHABILITATION         86.3   80.0    -6.3  Platinum           Gold               ⚠ SCORE DIFF + BAND DIFF
+55806    VILLA LAS PALMAS HEALTHCARE CENTER           57.8    0.0   -57.8  Silver             Needs Attention    ⚠ SCORE DIFF + BAND DIFF
+55807    SHASTA HEALTHCARE                            55.7   72.0   +16.3  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+55809    ST ANTHONY CARE CENTER                       72.2   74.0    +1.8  Gold               Gold               ~ within 5pts
+55816    CHAPMAN CARE CENTER                          74.6   80.0    +5.4  Gold               Gold               ⚠ SCORE DIFF
+55817    MONTE VISTA HEALTHCARE CENTER                39.6   67.0   +27.4  Not Credentialed   Silver             ⚠ SCORE DIFF + BAND DIFF
+55818    ROYAL GARDENS HEALTHCARE                     58.5   78.0   +19.5  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+55826    Valley Oaks Post Acute                       59.7   77.0   +17.3  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+55830    Villa Maria Post Acute                       86.7   82.0    -4.7  Platinum           Gold               ~ within 5pts
+55833    FULTON GARDENS POST ACUTE, LLC               58.9   75.0   +16.1  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+55839    SAN LUIS CARE CENTER                         55.2   70.0   +14.8  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+55845    LEISURE GLEN POST ACUTE CARE CENTER          71.7   82.0   +10.3  Gold               Gold               ⚠ SCORE DIFF
+55846    THE TERRACES AT SAN JOAQUIN GARDENS VILL     75.9   80.0    +4.1  Gold               Gold               ~ within 5pts
+55848    VICTORIAN POST ACUTE                         79.4   79.0    -0.4  Gold               Gold               ✓ exact
+55849    MODESTO POST ACUTE CENTER                    80.1   80.0    -0.1  Gold               Gold               ✓ exact
+55850    PINE RIDGE CARE CENTER                       70.8   75.0    +4.2  Gold               Gold               ~ within 5pts
+55853    REDWOOD COVE HEALTHCARE CENTER               60.9   78.0   +17.1  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+55854    SANTA ROSA POST ACUTE                        49.9    0.0   -49.9  Bronze             Needs Attention    ⚠ SCORE DIFF + BAND DIFF
+55855    ARDEN PARK POST ACUTE                        50.3   70.0   +19.7  Bronze             Gold               ⚠ SCORE DIFF + BAND DIFF
+55856    HIGH VALLEY LODGE                            61.5   80.0   +18.5  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+55858    RANCHO SECO CARE CENTER                      16.3   52.0   +35.7  Not Credentialed   Needs Attention    ⚠ SCORE DIFF + BAND DIFF
+55861    Ojai Health & Rehabilitation                 67.6   75.0    +7.4  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+55862    GOLDEN ROSE CARE CENTER                      21.5    0.0   -21.5  Not Credentialed   Needs Attention    ⚠ SCORE DIFF + BAND DIFF
+55866    PLUM TREE CARE CENTER                        74.9   75.0    +0.1  Gold               Gold               ✓ exact
+55869    VALLEY SKILLED NURSING CENTER                60.6   75.0   +14.4  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+55870    SUNRAY HEALTHCARE CENTER                     17.0    0.0   -17.0  Not Credentialed   Needs Attention    ⚠ SCORE DIFF + BAND DIFF
+55871    WINDSOR SKYLINE CARE CENTER                  60.9   74.0   +13.1  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+55872    Citrus Nursing Center                        72.3   77.0    +4.7  Gold               Gold               ~ within 5pts
+55873    COMMUNITY CARE CENTER                        71.0   79.0    +8.0  Gold               Gold               ⚠ SCORE DIFF
+55874    HAYWARD HEALTHCARE & WELLNESS CENTER         57.8   72.0   +14.2  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+55876    PRINCETON MANOR HEALTHCARE CENTER, LLC       73.6    0.0   -73.6  Gold               Needs Attention    ⚠ SCORE DIFF + BAND DIFF
+55884    CREEKSIDE POST-ACUTE                         64.0   74.0   +10.0  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+55885    Country Drive Post Acute                     71.6   80.0    +8.4  Gold               Gold               ⚠ SCORE DIFF
+55886    ROSEVILLE CARE CENTER                        67.8   78.0   +10.2  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+55887    River Bend Nursing Center                    53.8    0.0   -53.8  Bronze             Needs Attention    ⚠ SCORE DIFF + BAND DIFF
+55888    HUNTINGTON VALLEY HEALTHCARE CENTER          52.0    0.0   -52.0  Bronze             Needs Attention    ⚠ SCORE DIFF + BAND DIFF
+55890    MAGNOLIA POST ACUTE CARE                     58.6   69.0   +10.4  Silver             Silver             ⚠ SCORE DIFF
+55892    BERKELEY PINES SKILLED NURSING CENTER        31.2   72.0   +40.8  Not Credentialed   Gold               ⚠ SCORE DIFF + BAND DIFF
+55894    BROADWAY BY THE SEA                          33.8   64.0   +30.2  Not Credentialed   Silver             ⚠ SCORE DIFF + BAND DIFF
+55899    ROYAL PALMS POST ACUTE                       48.9    0.0   -48.9  Bronze             Needs Attention    ⚠ SCORE DIFF + BAND DIFF
+55906    RINALDI CONVALESCENT HOSPITAL                53.3    0.0   -53.3  Bronze             Needs Attention    ⚠ SCORE DIFF + BAND DIFF
+55910    COUNTRY MANOR LA MESA HEALTHCARE CENTER      73.5   79.0    +5.5  Gold               Gold               ⚠ SCORE DIFF
+55914    PLYMOUTH VILLAGE                             81.3   82.0    +0.7  Gold               Gold               ~ within 5pts
+55916    SEQUOIA VISTA                                39.3    0.0   -39.3  Not Credentialed   Needs Attention    ⚠ SCORE DIFF + BAND DIFF
+55917    HARVEST CROSSING POST ACUTE                  57.5   75.0   +17.5  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+55918    VILLA DEL SOL POST ACUTE                     47.7   78.0   +30.3  Bronze             Gold               ⚠ SCORE DIFF + BAND DIFF
+55919    APPLE VALLEY POST-ACUTE REHAB                74.5   79.0    +4.5  Gold               Gold               ~ within 5pts
+55922    COURTYARD HEALTH CARE CENTER                 42.1   78.0   +35.9  Bronze             Gold               ⚠ SCORE DIFF + BAND DIFF
+55929    CRYSTAL COVE CARE CENTER                     60.5   77.0   +16.5  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+55932    FOUR SEASONS HEALTHCARE & WELLNESS CENTE     31.2   60.0   +28.8  Not Credentialed   Silver             ⚠ SCORE DIFF + BAND DIFF
+55935    CERES POSTACUTE CARE                         44.8   78.0   +33.2  Bronze             Gold               ⚠ SCORE DIFF + BAND DIFF
+55952    TORRANCE CARE CENTER WEST, INC               50.4    0.0   -50.4  Bronze             Needs Attention    ⚠ SCORE DIFF + BAND DIFF
+55954    National City Post Acute                     66.9   73.0    +6.1  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+55955    CALIFORNIA HOME FOR THE AGED                 83.3   82.0    -1.3  Gold               Gold               ~ within 5pts
+55956    BRIDGEWOOD POST ACUTE                        66.0   78.0   +12.0  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+55957    Santa Paula Post Acute Center                73.1   79.0    +5.9  Gold               Gold               ⚠ SCORE DIFF
+55959    WATSONVILLE POST ACUTE CENTER                69.2   77.0    +7.8  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+55960    La Crescenta Healthcare Center               63.1   73.0    +9.9  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+55962    MONTEREY POST ACUTE                          61.5   75.0   +13.5  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+55963    THE AVENUES TRANSITIONAL CARE CENTER         66.3   75.0    +8.7  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+55964    FRIENDSHIP MANOR NURSING & REHAB CENTER      77.9   68.0    -9.9  Gold               Silver             ⚠ SCORE DIFF + BAND DIFF
+55968    GOLDEN HEIGHTS HEALTHCARE                    67.5   79.0   +11.5  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+55975    Hillcrest Manor Sanitarium                   48.4   79.0   +30.6  Bronze             Gold               ⚠ SCORE DIFF + BAND DIFF
+55977    KENNEDY CARE CENTER                          38.9    0.0   -38.9  Not Credentialed   Needs Attention    ⚠ SCORE DIFF + BAND DIFF
+55979    FRANCISCAN POST-ACUTE CARE CENTER            68.6   77.0    +8.4  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+55983    COVENTRY COURT HEALTH CENTER                 73.9   80.0    +6.1  Gold               Gold               ⚠ SCORE DIFF
+55984    ANAHEIM HEALTHCARE CENTER, LLC               57.9   73.0   +15.1  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+55987    BROADWAY VILLA POST ACUTE                    73.5   79.0    +5.5  Gold               Gold               ⚠ SCORE DIFF
+55988    GOLDEN MERCED CARE CENTER                    33.3   58.0   +24.7  Not Credentialed   Silver             ⚠ SCORE DIFF + BAND DIFF
+55989    HERITAGE MANOR                               53.4   73.0   +19.6  Bronze             Gold               ⚠ SCORE DIFF + BAND DIFF
+55991    Mission Park Healthcare Center               81.7   79.0    -2.7  Gold               Gold               ~ within 5pts
+55992    WEST COVINA HEALTHCARE CENTER                48.4    0.0   -48.4  Bronze             Needs Attention    ⚠ SCORE DIFF + BAND DIFF
+55995    North Long Beach Post Acute                  43.4    0.0   -43.4  Bronze             Needs Attention    ⚠ SCORE DIFF + BAND DIFF
+55996    COVENANT POST ACUTE                          53.9   77.0   +23.1  Bronze             Gold               ⚠ SCORE DIFF + BAND DIFF
+56007    Pacific Care Nursing Center                  54.8   69.0   +14.2  Bronze             Silver             ⚠ SCORE DIFF + BAND DIFF
+56008    GUARDIAN REHABILITATION HOSPITAL             70.4   73.0    +2.6  Gold               Gold               ~ within 5pts
+56010    SEAL BEACH HEALTH AND REHABILITATION CEN     46.1   73.0   +26.9  Bronze             Gold               ⚠ SCORE DIFF + BAND DIFF
+56014    BROOKFIELD HEALTHCARE CENTER                 71.1   82.0   +10.9  Gold               Gold               ⚠ SCORE DIFF
+56017    La Jolla Post-Acute                          58.9   79.0   +20.1  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+56019    GARDENA CONVALESCENT CENTER                  60.3   78.0   +17.7  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+56021    LONE TREE POST ACUTE                         71.9   77.0    +5.1  Gold               Gold               ⚠ SCORE DIFF
+56023    AVALON VILLA CARE CENTER                     35.9    0.0   -35.9  Not Credentialed   Needs Attention    ⚠ SCORE DIFF + BAND DIFF
+56024    Highland Palms Healthcare Center             76.5   79.0    +2.5  Gold               Gold               ~ within 5pts
+56026    EMPRESS CARE CENTER, LLC                     67.6   78.0   +10.4  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+56031    SUNLAND POST ACUTE                           29.9    0.0   -29.9  Not Credentialed   Needs Attention    ⚠ SCORE DIFF + BAND DIFF
+56035    SHAFTER NURSING CARE                         49.1   72.0   +22.9  Bronze             Gold               ⚠ SCORE DIFF + BAND DIFF
+56037    PACIFIC HILLS POST ACUTE                     82.3   80.0    -2.3  Gold               Gold               ~ within 5pts
+56039    MIRAGE POST ACUTE                            38.4   54.0   +15.6  Not Credentialed   Needs Attention    ⚠ SCORE DIFF + BAND DIFF
+56040    ESCONDIDO POST ACUTE                         73.2   80.0    +6.8  Gold               Gold               ⚠ SCORE DIFF
+56042    BAY VISTA HEALTHCARE & WELLNESS CENTRE,      46.4    0.0   -46.4  Bronze             Needs Attention    ⚠ SCORE DIFF + BAND DIFF
+56043    COLONIAL CARE CENTER                         23.4    0.0   -23.4  Not Credentialed   Needs Attention    ⚠ SCORE DIFF + BAND DIFF
+56048    PACIFIC COAST MANOR                          83.5   79.0    -4.5  Gold               Gold               ~ within 5pts
+56052    EDEN HEALTHCARE CENTER                       50.6   70.0   +19.4  Bronze             Gold               ⚠ SCORE DIFF + BAND DIFF
+56053    HAVEN POST ACUTE                             61.4    0.0   -61.4  Silver             Needs Attention    ⚠ SCORE DIFF + BAND DIFF
+56055    CARMEL HILLS CARE CENTER                     73.6   76.0    +2.4  Gold               Gold               ~ within 5pts
+56056    The Meadows on Sunset Post Acute             40.6   70.0   +29.4  Bronze             Gold               ⚠ SCORE DIFF + BAND DIFF
+56058    ALMADEN HEALTH AND REHABILITATION  CENTE     66.9   79.0   +12.1  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+56062    AMAYA SPRINGS HEALTH CARE CENTER             67.7   79.0   +11.3  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+56063    INFINITY CARE OF EAST LOS ANGELES            40.5   60.0   +19.5  Bronze             Silver             ⚠ SCORE DIFF + BAND DIFF
+56065    SANTA CRUZ POST ACUTE                        42.7   66.0   +23.3  Bronze             Silver             ⚠ SCORE DIFF + BAND DIFF
+56066    WOODLAND CARE CENTER                         39.5    0.0   -39.5  Not Credentialed   Needs Attention    ⚠ SCORE DIFF + BAND DIFF
+56069    SANTA CLARA POST ACUTE                       68.8   78.0    +9.2  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+56071    SEQUOIAS SAN FRANCISCO CONVALESCENT HOSP     69.2   79.0    +9.8  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+56072    PETALUMA POST-ACUTE REHABILITATION           86.5   82.0    -4.5  Platinum           Gold               ~ within 5pts
+56073    SACRAMENTO POST-ACUTE                        78.5   80.0    +1.5  Gold               Gold               ~ within 5pts
+56074    AUTUMN CREEK POST ACUTE                      35.3    0.0   -35.3  Not Credentialed   Needs Attention    ⚠ SCORE DIFF + BAND DIFF
+56076    ANAHEIM TERRACE CARE CENTER                  65.2   78.0   +12.8  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+56077    THE TAMALPAIS                                56.0   79.0   +23.0  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+56078    ALTA VIEW POST ACUTE                         40.7    0.0   -40.7  Bronze             Needs Attention    ⚠ SCORE DIFF + BAND DIFF
+56079    GLENDORA GRAND, INC                          38.9    0.0   -38.9  Not Credentialed   Needs Attention    ⚠ SCORE DIFF + BAND DIFF
+56080    THE BELLEFONTAINE HEALTHCARE CENTER          62.5   73.0   +10.5  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+56082    CANYON SPRINGS POST-ACUTE                    68.2   80.0   +11.8  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+56083    WOODS HEALTH SERVICES                        60.6    0.0   -60.6  Silver             Needs Attention    ⚠ SCORE DIFF + BAND DIFF
+56084    Astoria Healthcare Center                    41.9   57.0   +15.1  Bronze             Silver             ⚠ SCORE DIFF + BAND DIFF
+56090    BLUE OAK POST-ACUTE                          48.6   70.0   +21.4  Bronze             Gold               ⚠ SCORE DIFF + BAND DIFF
+56092    TOPANGA TERRACE                              77.1   80.0    +2.9  Gold               Gold               ~ within 5pts
+56095    DEVONSHIRE CARE CENTER                       36.5   73.0   +36.5  Not Credentialed   Gold               ⚠ SCORE DIFF + BAND DIFF
+56096    PIEDMONT GARDENS HEALTH FACILITY             84.4   79.0    -5.4  Gold               Gold               ⚠ SCORE DIFF
+56098    COTTONWOOD HEALTHCARE CENTER                 76.7   82.0    +5.3  Gold               Gold               ⚠ SCORE DIFF
+56100    CORNERSTONE CARE CENTER                      45.0   73.0   +28.0  Bronze             Gold               ⚠ SCORE DIFF + BAND DIFF
+56101    RIVER POINTE POST-ACUTE                      59.8   73.0   +13.2  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+56103    West Shore Post Acute                        43.1   75.0   +31.9  Bronze             Gold               ⚠ SCORE DIFF + BAND DIFF
+56104    ROSE VILLA HEALTH CARE CENTER                59.5   78.0   +18.5  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+56105    BALBOA NURSING & REHABILITATION CENTER       72.9   80.0    +7.1  Gold               Gold               ⚠ SCORE DIFF
+56107    COMMUNITY CONVALESCENT CENTER OF SAN BER     69.3   82.0   +12.7  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+56109    WOODLAND POST-ACUTE                          52.1   73.0   +20.9  Bronze             Gold               ⚠ SCORE DIFF + BAND DIFF
+56110    LAGUNA HILLS HEALTH AND REHABILITATION C     44.8   78.0   +33.2  Bronze             Gold               ⚠ SCORE DIFF + BAND DIFF
+56111    GRIFFITH PARK HEALTHCARE CENTER              43.5   73.0   +29.5  Bronze             Gold               ⚠ SCORE DIFF + BAND DIFF
+56113    ALEXANDRIA CARE CENTER                       53.6   75.0   +21.4  Bronze             Gold               ⚠ SCORE DIFF + BAND DIFF
+56114    EAST TERRACE REHABILITATION & WELLNESS C     20.7   61.0   +40.3  Not Credentialed   Silver             ⚠ SCORE DIFF + BAND DIFF
+56115    IMPERIAL HEALTHCARE CENTER                   67.5   80.0   +12.5  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+56116    LOS ALTOS POST-ACUTE                         72.9   79.0    +6.1  Gold               Gold               ⚠ SCORE DIFF
+56117    THE ROWLAND                                  39.8   73.0   +33.2  Not Credentialed   Gold               ⚠ SCORE DIFF + BAND DIFF
+56118    GLADSTONE SUB-ACUTE AND REHAB CENTER         39.2   72.0   +32.8  Not Credentialed   Gold               ⚠ SCORE DIFF + BAND DIFF
+56120    NORTH BAY POST ACUTE                         30.7   66.0   +35.3  Not Credentialed   Silver             ⚠ SCORE DIFF + BAND DIFF
+56121    WASHINGTON CENTER                            79.2   79.0    -0.2  Gold               Gold               ✓ exact
+56122    MILLBRAE CARE CENTER                         42.0   64.0   +22.0  Bronze             Silver             ⚠ SCORE DIFF + BAND DIFF
+56124    TARZANA HEALTH AND REHABILITATION CENTER     36.9    0.0   -36.9  Not Credentialed   Needs Attention    ⚠ SCORE DIFF + BAND DIFF
+56125    ALAMITOS BELMONT HEALTH AND REHABILITATI     67.3   73.0    +5.7  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+56127    LIVE OAK REHAB CENTER                        40.6   67.0   +26.4  Bronze             Silver             ⚠ SCORE DIFF + BAND DIFF
+56129    BURBANK HEALTHCARE & REHAB                   34.3    0.0   -34.3  Not Credentialed   Needs Attention    ⚠ SCORE DIFF + BAND DIFF
+56132    GOLDEN SAN ANDREAS CARE  CENTER              25.6    0.0   -25.6  Not Credentialed   Needs Attention    ⚠ SCORE DIFF + BAND DIFF
+56133    WEST HILLS HEALTH AND REHABILITATION  CE     40.3    0.0   -40.3  Bronze             Needs Attention    ⚠ SCORE DIFF + BAND DIFF
+56136    Villa Mesa Care Center                       64.7   80.0   +15.3  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+56137    THE MEADOWS POST ACUTE                       75.1   78.0    +2.9  Gold               Gold               ~ within 5pts
+56139    ROSEVILLE POINT HEALTH & WELLNESS CENTER     37.7   64.0   +26.3  Not Credentialed   Silver             ⚠ SCORE DIFF + BAND DIFF
+56143    OSAGE HEALTHCARE & WELLNESS CENTRE           69.4   78.0    +8.6  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+56144    HUNTINGTON PARK NURSING CENTER               48.2   78.0   +29.8  Bronze             Gold               ⚠ SCORE DIFF + BAND DIFF
+56145    GARDEN GROVE POST ACUTE                      77.8   77.0    -0.8  Gold               Gold               ~ within 5pts
+56148    CASITAS CARE CENTER                          58.2   78.0   +19.8  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+56149    CALIFORNIA HEALTHCARE AND REHABILITATION     40.9   75.0   +34.1  Bronze             Gold               ⚠ SCORE DIFF + BAND DIFF
+56150    CATERED MANOR CARE CENTER                    42.4   68.0   +25.6  Bronze             Silver             ⚠ SCORE DIFF + BAND DIFF
+56151    GREENFIELD CARE CENTER OF FULLERTON, LLC     83.5   80.0    -3.5  Gold               Gold               ~ within 5pts
+56153    NAPA POST ACUTE                              50.9   69.0   +18.1  Bronze             Silver             ⚠ SCORE DIFF + BAND DIFF
+56155    OAKDALE NURSING AND REHABILITATION CENTE     63.6   74.0   +10.4  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+56157    ALVARADO CARE CENTER                         36.1    0.0   -36.1  Not Credentialed   Needs Attention    ⚠ SCORE DIFF + BAND DIFF
+56158    COLLEGE OAK NURSING & REHABILITATION CEN     70.5   70.0    -0.5  Gold               Gold               ~ within 5pts
+56159    SHERMAN VILLAGE HCC                          31.9   60.0   +28.1  Not Credentialed   Silver             ⚠ SCORE DIFF + BAND DIFF
+56162    EXTENDED CARE HOSPITAL OF RIVERSIDE          63.1   80.0   +16.9  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+56164    PACIFIC PALMS HEALTHCARE                     58.0   73.0   +15.0  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+56166    MEADOW CREEK POST-ACUTE                      30.5    0.0   -30.5  Not Credentialed   Needs Attention    ⚠ SCORE DIFF + BAND DIFF
+56167    CENTINELA SKILLED NURSING & WELLNESS CEN     79.1   80.0    +0.9  Gold               Gold               ~ within 5pts
+56168    GRANADA HILLS CONVALESCENT                   70.3   75.0    +4.7  Gold               Gold               ~ within 5pts
+56169    ALAMITOS WEST HEALTH & REHABILITATION        63.1   78.0   +14.9  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+56170    EXCELL HEALTH CARE CENTER                    86.6   79.0    -7.6  Platinum           Gold               ⚠ SCORE DIFF + BAND DIFF
+56174    MID-WILSHIRE HEALTH CARE CNTR                48.1    0.0   -48.1  Bronze             Needs Attention    ⚠ SCORE DIFF + BAND DIFF
+56176    PACIFIC HEIGHTS TRANSITIONAL CARE CENTER     77.4   77.0    -0.4  Gold               Gold               ✓ exact
+56177    DOUBLE TREE POST ACUTE CARE CENTER           46.9   67.0   +20.1  Bronze             Silver             ⚠ SCORE DIFF + BAND DIFF
+56178    MANRESA HEALTHCARE CENTER                    63.8   79.0   +15.2  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+56180    LAKE BALBOA CARE CENTER                      64.1   82.0   +17.9  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+56182    GOLDEN HILL POST ACUTE                       59.1   80.0   +20.9  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+56183    Valley Healthcare Center                     46.2    0.0   -46.2  Bronze             Needs Attention    ⚠ SCORE DIFF + BAND DIFF
+56185    MENIFEE LAKES POST ACUTE                     69.8   77.0    +7.2  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+56186    CENTINELA GRAND INC                          83.2   79.0    -4.2  Gold               Gold               ~ within 5pts
+56188    LONG BEACH CARE CENTER, INC                  42.9    0.0   -42.9  Bronze             Needs Attention    ⚠ SCORE DIFF + BAND DIFF
+56189    San Luis Post Acute Center                   87.2   79.0    -8.2  Platinum           Gold               ⚠ SCORE DIFF + BAND DIFF
+56190    CHESTNUT RIDGE POST ACUTE LLC                39.4    0.0   -39.4  Not Credentialed   Needs Attention    ⚠ SCORE DIFF + BAND DIFF
+56192    HARBOR POST ACUTE CARE CENTER                69.3   78.0    +8.7  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+56194    WINDSOR GARDENS CONVALESCENT HOSPITAL        44.3    0.0   -44.3  Bronze             Needs Attention    ⚠ SCORE DIFF + BAND DIFF
+56195    LA BREA REHABILITATION CENTER                34.0   67.0   +33.0  Not Credentialed   Silver             ⚠ SCORE DIFF + BAND DIFF
+56198    KIT CARSON NURSING & REHABILITATION CENT     44.5   67.0   +22.5  Bronze             Silver             ⚠ SCORE DIFF + BAND DIFF
+56200    Community Memorial Continuing Care Cente     88.4   82.0    -6.4  Platinum           Gold               ⚠ SCORE DIFF + BAND DIFF
+56201    BROADWAY HEALTHCARE CENTER                   65.9   73.0    +7.1  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+56203    CITY VIEW POST ACUTE                         74.2    0.0   -74.2  Gold               Needs Attention    ⚠ SCORE DIFF + BAND DIFF
+56205    PACIFICA NURSING AND REHABILITATION CENT     70.1   79.0    +8.9  Gold               Gold               ⚠ SCORE DIFF
+56206    UNIVERSITY PARK HEALTHCARE CENTER            41.6   61.0   +19.4  Bronze             Silver             ⚠ SCORE DIFF + BAND DIFF
+56207    PACIFIC GARDENS NURSING AND REHABILITATI     51.2   70.0   +18.8  Bronze             Gold               ⚠ SCORE DIFF + BAND DIFF
+56212    THE REDWOODS POST-ACUTE                      54.7   77.0   +22.3  Bronze             Gold               ⚠ SCORE DIFF + BAND DIFF
+56213    TAMPICO HEALTHCARE CENTER                    68.1   80.0   +11.9  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+56214    RAMONA REHABILITATION AND POST ACUTE CAR     72.0   72.0    +0.0  Gold               Gold               ✓ exact
+56215    NORTHBROOK HEALTHCARE CENTER                 75.0   77.0    +2.0  Gold               Gold               ~ within 5pts
+56216    GUARDIAN CARE AND REHABILITATION CENTER      54.0   72.0   +18.0  Bronze             Gold               ⚠ SCORE DIFF + BAND DIFF
+56218    BELL CONVALESCENT HOSPITAL                   34.4    0.0   -34.4  Not Credentialed   Needs Attention    ⚠ SCORE DIFF + BAND DIFF
+56220    BRIARCREST NURSING CENTER                    35.0    0.0   -35.0  Not Credentialed   Needs Attention    ⚠ SCORE DIFF + BAND DIFF
+56222    MARQUIS CARE AT SHASTA                       59.9   78.0   +18.1  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+56225    ORCHARD POST ACUTE                           62.0   78.0   +16.0  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+56228    WEST HAVEN HEALTHCARE                        65.7   78.0   +12.3  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+56229    PALM SPRINGS HEALTHCARE & REHABILITATION     71.3   75.0    +3.7  Gold               Gold               ~ within 5pts
+56231    LASSEN NURSING & REHABILITATION CENTER       43.8   69.0   +25.2  Bronze             Silver             ⚠ SCORE DIFF + BAND DIFF
+56234    MARLORA POST ACUTE REHAB HOSP                41.1    0.0   -41.1  Bronze             Needs Attention    ⚠ SCORE DIFF + BAND DIFF
+56237    ALDEN TERRACE CONVALESCENT HOSPITAL          81.8    0.0   -81.8  Gold               Needs Attention    ⚠ SCORE DIFF + BAND DIFF
+56238    Solano Post Acute                            48.4   73.0   +24.6  Bronze             Gold               ⚠ SCORE DIFF + BAND DIFF
+56242    WESTLAKE CONVALESCENT HOSPITAL               63.1   82.0   +18.9  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+56243    WESTERN SLOPE HEALTH CENTER                  69.9   77.0    +7.1  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+56244    GRAND PARK CONVALESCENT HOSPITAL             59.6   80.0   +20.4  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+56245    CALIFORNIA PACIFIC MEDICAL CTR- DAVIES C     67.6   77.0    +9.4  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+56250    SHERMAN OAKS HEALTH & REHAB                  42.1   72.0   +29.9  Bronze             Gold               ⚠ SCORE DIFF + BAND DIFF
+56253    BERKLEY POST-ACUTE                           66.8   78.0   +11.2  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+56258    RIVER VALLEY HEALTHCARE & WELLNESS CENTR     57.5   74.0   +16.5  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+56259    NORTHVINE POSTACUTE CARE                     14.6   57.0   +42.4  Not Credentialed   Silver             ⚠ SCORE DIFF + BAND DIFF
+56260    BAYBERRY SKILLED NURSING & HEALTHCARE CE     82.8   80.0    -2.8  Gold               Gold               ~ within 5pts
+56261    ORCHARDS AT TULARE                           44.6    0.0   -44.6  Bronze             Needs Attention    ⚠ SCORE DIFF + BAND DIFF
+56266    KEYSTONE POST-ACUTE                          40.9    0.0   -40.9  Bronze             Needs Attention    ⚠ SCORE DIFF + BAND DIFF
+56267    CAMINO HEALTHCARE                            48.3   73.0   +24.7  Bronze             Gold               ⚠ SCORE DIFF + BAND DIFF
+56271    MISSION PALMS HEALTHCARE CENTER              70.8   72.0    +1.2  Gold               Gold               ~ within 5pts
+56272    SAN FRANCISCO HEALTH CARE                    40.0   66.0   +26.0  Bronze             Silver             ⚠ SCORE DIFF + BAND DIFF
+56274    RED BLUFF HEALTH CARE CENTER                 71.0   64.0    -7.0  Gold               Silver             ⚠ SCORE DIFF + BAND DIFF
+56279    SIERRA VIEW HOMES                            68.9   72.0    +3.1  Silver             Gold               ~ within 5pts
+56280    BAY MARINA POST ACUTE                        35.0   73.0   +38.0  Not Credentialed   Gold               ⚠ SCORE DIFF + BAND DIFF
+56281    COUNTRYSIDE CARE CENTER                      29.5    0.0   -29.5  Not Credentialed   Needs Attention    ⚠ SCORE DIFF + BAND DIFF
+56283    BIXBY TOWERS POST-ACUTE REHAB                45.0    0.0   -45.0  Bronze             Needs Attention    ⚠ SCORE DIFF + BAND DIFF
+56288    HANFORD POST ACUTE                           56.4   75.0   +18.6  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+56291    CASA BONITA CONVALESCENT HOSPITAL            76.6   82.0    +5.4  Gold               Gold               ⚠ SCORE DIFF
+56293    ALCOTT REHABILITATION HOSPITAL               68.8   75.0    +6.2  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+56294    SAN JOAQUIN NURSING CENTER AND REHABILIT     50.8   73.0   +22.2  Bronze             Gold               ⚠ SCORE DIFF + BAND DIFF
+56296    CRESCENT CITY CARE CENTER                    18.3    0.0   -18.3  Not Credentialed   Needs Attention    ⚠ SCORE DIFF + BAND DIFF
+56298    WE CARE SKILLED NURSING - FREMONT            63.7   72.0    +8.3  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+56300    GRANADA REHABILITATION & WELLNESS CENTER     62.1   72.0    +9.9  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+56301    GOLDEN MODESTO CARE CENTER                   37.1    0.0   -37.1  Not Credentialed   Needs Attention    ⚠ SCORE DIFF + BAND DIFF
+56304    MISSION CARMICHAEL HEALTHCARE CENTER         74.6   78.0    +3.4  Gold               Gold               ~ within 5pts
+56308    HERITAGE REHABILITATION CENTER               54.4    0.0   -54.4  Bronze             Needs Attention    ⚠ SCORE DIFF + BAND DIFF
+56311    HOLLYWOOD PRESBYTERIAN MEDICAL CENTER D/     53.9   80.0   +26.1  Bronze             Gold               ⚠ SCORE DIFF + BAND DIFF
+56313    PACIFIC VILLA, INC                           33.4    0.0   -33.4  Not Credentialed   Needs Attention    ⚠ SCORE DIFF + BAND DIFF
+56315    CITRUS GROVE POST ACUTE                      51.7   78.0   +26.3  Bronze             Gold               ⚠ SCORE DIFF + BAND DIFF
+56316    CAMELLIA GARDENS CARE CENTER                 51.3   67.0   +15.7  Bronze             Silver             ⚠ SCORE DIFF + BAND DIFF
+56317    GOLDEN HAVEN CARE CENTER                     28.0    0.0   -28.0  Not Credentialed   Needs Attention    ⚠ SCORE DIFF + BAND DIFF
+56321    Olympia Convalescent Hospital                59.5    0.0   -59.5  Silver             Needs Attention    ⚠ SCORE DIFF + BAND DIFF
+56322    MONTROSE SPRINGS SKILLED NURSING & WELLN     58.6    0.0   -58.6  Silver             Needs Attention    ⚠ SCORE DIFF + BAND DIFF
+56324    HAMPTON POST ACUTE                           23.2   67.0   +43.8  Not Credentialed   Silver             ⚠ SCORE DIFF + BAND DIFF
+56326    BURLINGTON CONVALESCENT HOSPITAL             77.7   72.0    -5.7  Gold               Gold               ⚠ SCORE DIFF
+56327    WALNUT CREEK SKILLED NURSING & REHABILIT     67.1   78.0   +10.9  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+56328    PREMIER CARE CENTER FOR PALM SPRINGS         58.0   75.0   +17.0  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+56330    REO VISTA HEALTHCARE CENTER                  65.8    0.0   -65.8  Silver             Needs Attention    ⚠ SCORE DIFF + BAND DIFF
+56331    BEACON HEALTHCARE CENTER                     84.4   82.0    -2.4  Gold               Gold               ~ within 5pts
+56333    MOUNTAIN VIEW CONV HOSP                      55.5   75.0   +19.5  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+56334    BEACHWOOD POST-ACUTE & REHAB                 38.0    0.0   -38.0  Not Credentialed   Needs Attention    ⚠ SCORE DIFF + BAND DIFF
+56337    PANORAMA GARDENS NURSING AND REHABILITAT     57.4   73.0   +15.6  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+56338    MORNING STAR POST ACUTE                      62.9   78.0   +15.1  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+56345    SAN LEANDRO HEALTHCARE CENTER                70.8   77.0    +6.2  Gold               Gold               ⚠ SCORE DIFF
+56346    BRIDGEVIEW POST ACUTE                        55.4   73.0   +17.6  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+56348    BAY VIEW REHABILITATION HOSPITAL, LLC        51.9   66.0   +14.1  Bronze             Silver             ⚠ SCORE DIFF + BAND DIFF
+56350    LAKE MERRITT HEALTHCARE CENTER LLC           55.1   72.0   +16.9  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+56351    CHATSWORTH PARK HEALTH CARE CENTER           51.3    0.0   -51.3  Bronze             Needs Attention    ⚠ SCORE DIFF + BAND DIFF
+56353    Atterdag Care Center                         78.8   78.0    -0.8  Gold               Gold               ~ within 5pts
+56359    SAN PABLO HEALTHCARE & WELLNESS CENTER       49.7   70.0   +20.3  Bronze             Gold               ⚠ SCORE DIFF + BAND DIFF
+56360    ARBOR GLEN CARE CENTER                       46.3    0.0   -46.3  Bronze             Needs Attention    ⚠ SCORE DIFF + BAND DIFF
+56361    FORTUNA REHABILITATION AND WELLNESS CENT     33.1   69.0   +35.9  Not Credentialed   Silver             ⚠ SCORE DIFF + BAND DIFF
+56362    MESA VERDE POST ACUTE CARE CENTER            65.9   73.0    +7.1  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+56363    GRAND VALLEY HEALTH CARE CENTER              41.3    0.0   -41.3  Bronze             Needs Attention    ⚠ SCORE DIFF + BAND DIFF
+56364    SUMMERFIELD HEALTH CARE CENTER               79.4   77.0    -2.4  Gold               Gold               ~ within 5pts
+56365    Yucaipa Hills Post Acute                     53.5    0.0   -53.5  Bronze             Needs Attention    ⚠ SCORE DIFF + BAND DIFF
+56367    THE REHABILITATION CENTER OF NORTH HILLS     31.9    0.0   -31.9  Not Credentialed   Needs Attention    ⚠ SCORE DIFF + BAND DIFF
+56370    BETHESDA HOME                                48.0   79.0   +31.0  Bronze             Gold               ⚠ SCORE DIFF + BAND DIFF
+56372    Brookside Healthcare Center                  67.8   75.0    +7.2  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+56376    A GRACE SUB ACUTE & SKILLED CARE             76.8   77.0    +0.2  Gold               Gold               ✓ exact
+56377    THE REHABILITATION CENTER ON PICO            33.8    0.0   -33.8  Not Credentialed   Needs Attention    ⚠ SCORE DIFF + BAND DIFF
+56378    OCEAN RIDGE POST ACUTE                       42.6    0.0   -42.6  Bronze             Needs Attention    ⚠ SCORE DIFF + BAND DIFF
+56379    Oxnard Manor Healthcare Center               77.5   80.0    +2.5  Gold               Gold               ~ within 5pts
+56380    LOS FELIZ HEALTHCARE & WELLNESS CENTER,      35.6    0.0   -35.6  Not Credentialed   Needs Attention    ⚠ SCORE DIFF + BAND DIFF
+56381    DELTA VIEW POST ACUTE                        73.8   77.0    +3.2  Gold               Gold               ~ within 5pts
+56382    THE GROVE POST-ACUTE CARE CENTER             50.1    0.0   -50.1  Bronze             Needs Attention    ⚠ SCORE DIFF + BAND DIFF
+56388    PARADISE VALLEY HEALTH CARE                  76.9   74.0    -2.9  Gold               Gold               ~ within 5pts
+56389    VALE HEALTHCARE CENTER                       73.8   78.0    +4.2  Gold               Gold               ~ within 5pts
+56391    Golden Empire                                70.2   78.0    +7.8  Gold               Gold               ⚠ SCORE DIFF
+56392    PLEASANTON NURSING AND REHABILITATION CE     83.2   82.0    -1.2  Gold               Gold               ~ within 5pts
+56394    GOLDEN PAVILION HEALTHCARE                   41.6   72.0   +30.4  Bronze             Gold               ⚠ SCORE DIFF + BAND DIFF
+56399    LA CASA VIA TRANSITIONAL CARE CENTER         83.3   82.0    -1.3  Gold               Gold               ~ within 5pts
+56401    MISSION HILLS POST ACUTE CARE                63.1   80.0   +16.9  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+56405    CERRITOS VISTA HEALTHCARE CENTER             46.8   75.0   +28.2  Bronze             Gold               ⚠ SCORE DIFF + BAND DIFF
+56407    ALL SAINTS HEALTHCARE SUBACUTE               32.8    0.0   -32.8  Not Credentialed   Needs Attention    ⚠ SCORE DIFF + BAND DIFF
+56410    WHITNEY OAKS CARE CENTER                     53.6   78.0   +24.4  Bronze             Gold               ⚠ SCORE DIFF + BAND DIFF
+56411    PARK VIEW POST ACUTE                         67.6   67.0    -0.6  Silver             Silver             ~ within 5pts
+56412    NORTHRIDGE CARE CENTER                       50.4   67.0   +16.6  Bronze             Silver             ⚠ SCORE DIFF + BAND DIFF
+56413    TEMPLE CITY HEALTHCARE                       60.9   72.0   +11.1  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+56415    LYNWOOD POST ACUTE CARE CENTER               53.4   72.0   +18.6  Bronze             Gold               ⚠ SCORE DIFF + BAND DIFF
+56416    MAYERS MEMORIAL HOSPITAL                     23.1    0.0   -23.1  Not Credentialed   Needs Attention    ⚠ SCORE DIFF + BAND DIFF
+56417    VIEW HEIGHTS CONV HOSP                       34.6   70.0   +35.4  Not Credentialed   Gold               ⚠ SCORE DIFF + BAND DIFF
+56422    FREMONT HEALTHCARE CENTER                    63.4   73.0    +9.6  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+56423    GATEWAY POST ACUTE                           53.9   70.0   +16.1  Bronze             Gold               ⚠ SCORE DIFF + BAND DIFF
+56425    STUDEBAKER HEALTHCARE CENTER                 43.0    0.0   -43.0  Bronze             Needs Attention    ⚠ SCORE DIFF + BAND DIFF
+56426    ADVENTIST HEALTH DELANO                      34.1    0.0   -34.1  Not Credentialed   Needs Attention    ⚠ SCORE DIFF + BAND DIFF
+56428    CALIFORNIA NURSING & REHABILITATION CENT     28.6    0.0   -28.6  Not Credentialed   Needs Attention    ⚠ SCORE DIFF + BAND DIFF
+56429    Laurel Convalescent Hospital                 68.1   80.0   +11.9  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+56430    NORTHGATE POSTACUTE CARE                     25.1   58.0   +32.9  Not Credentialed   Silver             ⚠ SCORE DIFF + BAND DIFF
+56431    INLAND VALLEY CARE AND REHABILITATION CE     33.0    0.0   -33.0  Not Credentialed   Needs Attention    ⚠ SCORE DIFF + BAND DIFF
+56433    VERMONT HEALTHCARE CENTER                    38.3    0.0   -38.3  Not Credentialed   Needs Attention    ⚠ SCORE DIFF + BAND DIFF
+56435    HYDE PARK HEALTHCARE CENTER                  21.9    0.0   -21.9  Not Credentialed   Needs Attention    ⚠ SCORE DIFF + BAND DIFF
+56436    Medical Center Convalescent Hospital         74.9   80.0    +5.1  Gold               Gold               ⚠ SCORE DIFF
+56437    CYPRESS RIDGE CARE CENTER                    69.4   80.0   +10.6  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+56438    FLOWER VILLA, INC                            32.2   67.0   +34.8  Not Credentialed   Silver             ⚠ SCORE DIFF + BAND DIFF
+56443    GEORGE L MEE MEMORIAL HOSPITAL D/P SNF       28.8   72.0   +43.2  Not Credentialed   Gold               ⚠ SCORE DIFF + BAND DIFF
+56444    Community Extended Care Hospital Of Mont     72.1   82.0    +9.9  Gold               Gold               ⚠ SCORE DIFF
+56446    PARAMOUNT CONVALESCENT HOSP.                 62.5   73.0   +10.5  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+56447    HAYWARD HILLS HEALTH CARE CENTER             66.2   77.0   +10.8  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+56449    SAN FRANCISCO POST ACUTE                     78.3   79.0    +0.7  Gold               Gold               ~ within 5pts
+56451    Cheviot Hills Post Acute                     37.1   73.0   +35.9  Not Credentialed   Gold               ⚠ SCORE DIFF + BAND DIFF
+56456    PALAZZO POST ACUTE                           75.5   80.0    +4.5  Gold               Gold               ~ within 5pts
+56457    GREENRIDGE POST ACUTE                        86.6   76.0   -10.6  Platinum           Gold               ⚠ SCORE DIFF + BAND DIFF
+56458    GREENFIELD CARE CENTER OF SOUTH GATE         44.2    0.0   -44.2  Bronze             Needs Attention    ⚠ SCORE DIFF + BAND DIFF
+56463    EMMANUEL POST ACUTE CARE - HAYWARD           45.0   78.0   +33.0  Bronze             Gold               ⚠ SCORE DIFF + BAND DIFF
+56466    SIERRA VIEW CARE CENTER                      74.0   77.0    +3.0  Gold               Gold               ~ within 5pts
+56471    GOLDEN HARBOR HEALTHCARE CENTER              27.4   68.0   +40.6  Not Credentialed   Silver             ⚠ SCORE DIFF + BAND DIFF
+56475    VISTA POST ACUTE                             70.0   76.0    +6.0  Gold               Gold               ⚠ SCORE DIFF
+56476    Rosewood Post Acute                          68.1   75.0    +6.9  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+56477    EASTLAND SUBACUTE AND REHABILITATION CEN     54.5   70.0   +15.5  Bronze             Gold               ⚠ SCORE DIFF + BAND DIFF
+56478    LIGHTHOUSE  HEALTHCARE CENTER                48.9    0.0   -48.9  Bronze             Needs Attention    ⚠ SCORE DIFF + BAND DIFF
+56479    ALAMEDA COUNTY MEDICAL CENTER D/P SNF        71.4   79.0    +7.6  Gold               Gold               ⚠ SCORE DIFF
+56483    SHERWOOD OAKS POST ACUTE CARE, LLC           33.3    0.0   -33.3  Not Credentialed   Needs Attention    ⚠ SCORE DIFF + BAND DIFF
+56485    ARLINGTON GARDENS CARE CENTER                50.8   73.0   +22.2  Bronze             Gold               ⚠ SCORE DIFF + BAND DIFF
+56487    RIO HONDO SUBACUTE &  NURSING CENTER         13.3    0.0   -13.3  Not Credentialed   Needs Attention    ⚠ SCORE DIFF + BAND DIFF
+56488    SUNNYSIDE NURSING CENTER                     32.0    0.0   -32.0  Not Credentialed   Needs Attention    ⚠ SCORE DIFF + BAND DIFF
+56489    HOLLYWOOD PREMIER HEALTHCARE CENTER          39.4    0.0   -39.4  Not Credentialed   Needs Attention    ⚠ SCORE DIFF + BAND DIFF
+56495    CASA COLOMA HEALTH CARE CENTER               64.3   77.0   +12.7  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+56496    CARLSBAD BY THE SEA                          87.0   79.0    -8.0  Platinum           Gold               ⚠ SCORE DIFF + BAND DIFF
+56499    PROVIDENCE LITTLE CO OF MARY TRANSITIONA     59.1   77.0   +17.9  Silver             Gold               ⚠ SCORE DIFF + BAND DIFF
+
+──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+F-score sample (first 20 facilities, for verification):
+CCN      Name                             F1  F2  F3  F4  F5  F6  Total  Band
+──────────────────────────────────────────────────────────────────────────────────────────
+05A024   CRESTWOOD MANOR                  20  23  13   7   6  10     79  Gold
+05A027   Sierra Vista                     18  23  11   7   9  10     78  Gold
+05A110   GRACE HOME INC.                  20  23  13   7   6  10     79  Gold
+05A134   LANDMARK MEDICAL CENTER          18  23  11   7   9  10     78  Gold
+05A137   LAUREL PARK BEHAVIORAL HEALTH CENTER 18  23  13   7   9  10     80  Gold
+05A147   Merced Behavioral Center         20  23  13   7   6  10     79  Gold
+05A192   THE ROYAL HOME                   18  23  13   7   9  10     80  Gold
+05A208   Shandin Hills Behavior Therapy Center 20  23  13   7   9  10     82  Gold
+05A263   RIVERSIDE BEHAVIORAL HEALTHCARE CENTER 20  23  13   7   9  10     82  Gold
+05A264   VISTA PACIFICA CENTER            20  23  13   7   9  10     82  Gold
+05A269   MEADOWBROOK BEHAVIORAL HEALTH CENTER 18  23  11   7   6  10     75  Gold
+05A277   INSPIRE BEHAVIORAL HEALTH        18  23  11   7   9  10     78  Gold
+05A290   ST. ANNE'S HOME                  20  23  13   7   3  10     76  Gold
+05A292   HELEN BERNARDY CENTER D/P SNF    20  23   5   7   6  10     71  Gold
+05A315   HAYES CONVALESCENT HOSPITAL      20  23  10   7   9  10     79  Gold
+05A340   CRESTWOOD MANOR - 104            18  23  11   7   9  10     78  Gold
+05A355   LA PAZ GEROPSYCHIATRIC CENTER    18  23  11   7   9  10     78  Gold
+05A357   DEPT OF STATE HOSPITALS - NAPA D/P SNF 20  23  13   7   9  10     82  Gold
+05A360   PENN MAR HEALTHCARE CENTER       18  18  11   7   9  10     73  Gold
+05A364   VILLA SIENA                      18  23   3   7   9  10     70  Gold

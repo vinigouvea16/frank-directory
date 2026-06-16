@@ -12,7 +12,7 @@ interface FTIBadgeProps {
 export function FTIBadge({ band, score, size = "md" }: FTIBadgeProps) {
   if (!band) return null
 
-  const config = FTI_BANDS[band]
+  const config = FTI_BANDS[band] ?? FTI_BANDS["Needs Attention"]
   const credentialed = isCredentialed(band)
 
   return (
