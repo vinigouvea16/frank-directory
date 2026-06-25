@@ -8,10 +8,10 @@ import { FTI_BANDS } from "@/lib/fti"
 interface SearchResultsProps {
   facilities: FacilityWithScore[]
   location: { city: string; state: string; zip: string } | null
-  // Passed for server-side band filter refetch
   searchZip?: string
   searchRadius?: number
   searchName?: string
+  bandCounts?: Partial<Record<FTIBand, number>>
 }
 
 const ALL_BANDS = Object.keys(FTI_BANDS) as FTIBand[]
@@ -22,6 +22,7 @@ export function SearchResults({
   searchZip,
   searchRadius,
   searchName,
+  bandCounts: serverBandCounts,
 }: SearchResultsProps) {
   const [activeBand, setActiveBand] = useState<FTIBand | null>(null)
   const [filteredFacilities, setFilteredFacilities] = useState<FacilityWithScore[] | null>(null)
@@ -40,7 +41,7 @@ export function SearchResults({
 
       // Name search — filter client-side (no location to re-query with)
       if (searchName) {
-        setFilteredFacilities(initialFacilities.filter((f) => f.fti_band === band))
+        setFilteredFacilities(initialFacilities.filter((f) => f.beta_fti_band === band))
         return
       }
 
@@ -59,7 +60,7 @@ export function SearchResults({
         setFilteredFacilities(json.facilities ?? [])
       } catch {
         // Fallback to client-side filter on network error
-        setFilteredFacilities(initialFacilities.filter((f) => f.fti_band === band))
+        setFilteredFacilities(initialFacilities.filter((f) => f.beta_fti_band === band))
       } finally {
         setLoading(false)
       }
@@ -67,14 +68,13 @@ export function SearchResults({
     [initialFacilities, searchZip, searchRadius, searchName]
   )
 
-  // Band counts from initial (unfiltered) load for the filter buttons
-  const bandCounts = ALL_BANDS.reduce<Record<FTIBand, number>>(
-    (acc, band) => {
-      acc[band] = initialFacilities.filter((f) => f.fti_band === band).length
-      return acc
-    },
-    {} as Record<FTIBand, number>
-  )
+  // For ZIP search: use server-side counts (accurate, no 50-result cap).
+  // For name search: compute from the returned results (acceptable — small result sets).
+  const bandCounts: Partial<Record<FTIBand, number>> = serverBandCounts
+    ?? ALL_BANDS.reduce((acc, band) => {
+        acc[band] = initialFacilities.filter((f) => f.beta_fti_band === band).length
+        return acc
+      }, {} as Record<FTIBand, number>)
 
   const locationLabel = location
     ? `near ${location.city}, ${location.state}`
@@ -86,7 +86,10 @@ export function SearchResults({
     <div>
       <div className="mb-4 flex items-center justify-between">
         <p className="text-sm text-muted-foreground">
-          {initialFacilities.length} facilit{initialFacilities.length !== 1 ? "ies" : "y"}{" "}
+          {activeBand
+            ? `${bandCounts[activeBand] ?? displayFacilities.length} facilit${(bandCounts[activeBand] ?? displayFacilities.length) !== 1 ? "ies" : "y"} · ${activeBand}`
+            : `${Object.values(bandCounts).reduce((a, b) => a + (b ?? 0), 0) || displayFacilities.length} facilit${displayFacilities.length !== 1 ? "ies" : "y"}`
+          }{" "}
           {locationLabel && <span>{locationLabel}</span>}
         </p>
       </div>
@@ -105,7 +108,7 @@ export function SearchResults({
           All
         </button>
         {ALL_BANDS.map((band) => {
-          const count = bandCounts[band]
+          const count = bandCounts[band] ?? 0
           if (count === 0) return null
           const isActive = activeBand === band
           return (

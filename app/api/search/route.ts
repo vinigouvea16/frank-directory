@@ -41,20 +41,32 @@ export async function GET(request: NextRequest) {
     return NextResponse.json({ error: "ZIP code not found" }, { status: 404 })
   }
 
-  const { data, error } = await supabase.rpc("search_facilities", {
-    p_lat: location.latitude,
-    p_lng: location.longitude,
-    p_radius_miles: radius,
-    p_band: band,
-  })
+  const [{ data, error }, { data: counts }] = await Promise.all([
+    supabase.rpc("search_facilities", {
+      p_lat: location.latitude,
+      p_lng: location.longitude,
+      p_radius_miles: radius,
+      p_band: band,
+    }),
+    supabase.rpc("count_facilities_by_band", {
+      p_lat: location.latitude,
+      p_lng: location.longitude,
+      p_radius_miles: radius,
+    }),
+  ])
 
   if (error) {
     console.error("search_facilities error:", error)
     return NextResponse.json({ error: "Search failed" }, { status: 500 })
   }
 
+  const bandCounts = Object.fromEntries(
+    (counts ?? []).map((row: { band: string; count: number }) => [row.band, row.count])
+  )
+
   return NextResponse.json({
     facilities: data ?? [],
     location: { city: location.city, state: location.state, zip: location.zip },
+    bandCounts,
   })
 }

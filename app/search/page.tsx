@@ -65,14 +65,24 @@ export default async function SearchPage({ searchParams }: SearchPageProps) {
     )
   }
 
-  const { data, error } = await supabase.rpc("search_facilities", {
-    p_lat: location.latitude,
-    p_lng: location.longitude,
-    p_radius_miles: radius,
-    p_band: null,
-  })
+  const [{ data, error }, { data: counts }] = await Promise.all([
+    supabase.rpc("search_facilities", {
+      p_lat: location.latitude,
+      p_lng: location.longitude,
+      p_radius_miles: radius,
+      p_band: null,
+    }),
+    supabase.rpc("count_facilities_by_band", {
+      p_lat: location.latitude,
+      p_lng: location.longitude,
+      p_radius_miles: radius,
+    }),
+  ])
 
   const facilities: FacilityWithScore[] = error ? [] : (data ?? [])
+  const bandCounts = Object.fromEntries(
+    (counts ?? []).map((row: { band: string; count: number }) => [row.band, row.count])
+  )
 
   return (
     <main className="mx-auto max-w-5xl w-full px-4 py-8">
@@ -88,6 +98,7 @@ export default async function SearchPage({ searchParams }: SearchPageProps) {
           location={{ city: location.city, state: location.state, zip: location.zip }}
           searchZip={zip}
           searchRadius={radius}
+          bandCounts={bandCounts}
         />
       )}
     </main>
