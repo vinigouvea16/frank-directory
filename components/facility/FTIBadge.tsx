@@ -1,5 +1,5 @@
 import { Badge } from "@/components/ui/badge"
-import { FTI_BANDS, isCredentialed } from "@/lib/fti"
+import { FTI_BANDS, hasPositiveBand } from "@/lib/fti"
 import type { FTIBand } from "@/types/facility"
 import { cn } from "@/lib/utils"
 
@@ -13,7 +13,7 @@ export function FTIBadge({ band, score, size = "md" }: FTIBadgeProps) {
   if (!band) return null
 
   const config = FTI_BANDS[band] ?? FTI_BANDS["Needs Attention"]
-  const credentialed = isCredentialed(band)
+  const credentialed = hasPositiveBand(band)
 
   return (
     <div className={cn("flex items-center gap-1.5", size === "sm" && "text-sm")}>

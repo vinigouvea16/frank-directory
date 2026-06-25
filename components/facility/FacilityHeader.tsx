@@ -1,5 +1,5 @@
 import type { Facility, FTIScore } from "@/types/facility"
-import { FTI_BANDS, isCredentialed } from "@/lib/fti"
+import { FTI_BANDS, hasPositiveBand } from "@/lib/fti"
 import { MapPin, Phone, Building2 } from "lucide-react"
 
 interface FacilityHeaderProps {
@@ -10,7 +10,7 @@ interface FacilityHeaderProps {
 export function FacilityHeader({ facility, score }: FacilityHeaderProps) {
   const band = score?.beta_fti_band ?? null
   const bandConfig = band ? FTI_BANDS[band] : null
-  const credentialed = band ? isCredentialed(band) : false
+  const credentialed = band ? hasPositiveBand(band) : false
 
   return (
     <div
