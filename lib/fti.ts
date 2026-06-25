@@ -7,7 +7,7 @@ export const FTI_BANDS: Record<FTIBand, { label: string; min: number; max: numbe
   "Needs Attention": { label: "Needs Attention", min: 0,  max: 54,  color: "bg-red-100 text-red-800",  hex: "#FCA5A5" },
 }
 
-// Official thresholds (Board-confirmed). Used for fti_band in the DB.
+// Target thresholds (not yet Board-confirmed). Used for fti_band in the DB. Final values depend on HCRIS import.
 export function getBandFromScore(score: number): FTIBand {
   if (score >= 90) return "Platinum"
   if (score >= 75) return "Gold"
@@ -26,7 +26,7 @@ export function getBetaBandFromScore(score: number): FTIBand {
   return "Needs Attention"
 }
 
-export function isCredentialed(band: FTIBand | null): boolean {
+export function hasPositiveBand(band: FTIBand | null): boolean {
   if (!band) return false
   return band !== "Needs Attention"
 }
@@ -39,8 +39,8 @@ export const FTI_FACTORS: Array<{
 }> = [
   { key: "f1_tenure",     label: "Sector Tenure & Track Record", max: 20 },
   { key: "f2_regulatory", label: "Regulatory Standing",          max: 25 },
-  { key: "f3_references", label: "Human-Verified References",    max: 20, provisional: true },
+  { key: "f3_references", label: "Care Quality",                 max: 20, provisional: true },
   { key: "f4_financial",  label: "Financial Transparency",       max: 15, provisional: true },
-  { key: "f5_staffing",   label: "Engagement Recency",           max: 10 },
-  { key: "f6_flags",      label: "Requalification History",      max: 10 },
+  { key: "f5_staffing",   label: "CMS Filing Recency",            max: 10 },
+  { key: "f6_flags",      label: "Requalification History",      max: 10, provisional: true },
 ]
