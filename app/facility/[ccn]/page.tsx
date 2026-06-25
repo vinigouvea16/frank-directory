@@ -7,6 +7,7 @@ import { ClaimBanner } from "@/components/facility/ClaimBanner"
 import { CareNavigatorCTA } from "@/components/facility/CareNavigatorCTA"
 import { ViewCounter } from "@/components/facility/ViewCounter"
 import { KeyMetrics } from "@/components/facility/KeyMetrics"
+import { PlatinumScorecardView } from "@/components/facility/PlatinumScorecardView"
 import { Separator } from "@/components/ui/separator"
 
 interface FacilityPageProps {
@@ -37,6 +38,10 @@ export default async function FacilityPage({ params, searchParams }: FacilityPag
   ])
 
   if (!facility) notFound()
+
+  if (score?.beta_fti_band === "Platinum") {
+    return <PlatinumScorecardView facility={facility} score={score} zipOrigin={zip} />
+  }
 
   return (
     <main className="mx-auto max-w-5xl w-full px-4 py-8 space-y-6">
