@@ -1,15 +1,27 @@
 import type { FTIBand } from "@/types/facility"
 
 export const FTI_BANDS: Record<FTIBand, { label: string; min: number; max: number; color: string; hex: string }> = {
-  Platinum:          { label: "Platinum",        min: 85, max: 100, color: "bg-slate-700 text-white",  hex: "#334155" },
-  Gold:              { label: "Gold",            min: 70, max: 84,  color: "bg-yellow-500 text-white", hex: "#EAB308" },
-  Silver:            { label: "Silver",          min: 55, max: 69,  color: "bg-slate-400 text-white",  hex: "#94A3B8" },
+  Platinum:          { label: "Platinum",        min: 90, max: 100, color: "bg-slate-700 text-white",  hex: "#334155" },
+  Gold:              { label: "Gold",            min: 75, max: 89,  color: "bg-yellow-500 text-white", hex: "#EAB308" },
+  Silver:            { label: "Silver",          min: 55, max: 74,  color: "bg-slate-400 text-white",  hex: "#94A3B8" },
   "Needs Attention": { label: "Needs Attention", min: 0,  max: 54,  color: "bg-red-100 text-red-800",  hex: "#FCA5A5" },
 }
 
+// Official thresholds (Board-confirmed). Used for fti_band in the DB.
 export function getBandFromScore(score: number): FTIBand {
-  if (score >= 85) return "Platinum"
-  if (score >= 70) return "Gold"
+  if (score >= 90) return "Platinum"
+  if (score >= 75) return "Gold"
+  if (score >= 55) return "Silver"
+  return "Needs Attention"
+}
+
+// Beta override: lower Platinum threshold so Ron has facilities to show during beta.
+// The DB stores this as beta_fti_band. Remove once HCRIS data is imported and formula is final.
+export const BETA_PLATINUM_THRESHOLD = 81
+
+export function getBetaBandFromScore(score: number): FTIBand {
+  if (score >= BETA_PLATINUM_THRESHOLD) return "Platinum"
+  if (score >= 75) return "Gold"
   if (score >= 55) return "Silver"
   return "Needs Attention"
 }

@@ -4,6 +4,7 @@
 -- Search by ZIP/radius with optional band filter.
 -- When p_band is provided, returns top 50 of that band within the radius.
 -- When p_band is null, returns top 50 overall sorted by FTI desc.
+drop function if exists search_facilities(numeric, numeric, numeric, text);
 create or replace function search_facilities(
   p_lat numeric,
   p_lng numeric,
@@ -27,6 +28,7 @@ returns table (
   longitude               numeric,
   fti_score               numeric,
   fti_band                text,
+  beta_fti_band           text,
   enforcement_flag        boolean,
   distance_miles          numeric
 ) as $$
@@ -49,6 +51,7 @@ begin
     f.longitude,
     s.fti_score,
     s.fti_band,
+    s.beta_fti_band,
     s.enforcement_flag,
     round(
       (ST_Distance(
@@ -64,14 +67,42 @@ begin
     ST_MakePoint(p_lng, p_lat)::geography,
     p_radius_miles * 1609.34
   )
-  and (p_band is null or s.fti_band = p_band)
+  and (p_band is null or s.beta_fti_band = p_band)
   order by s.fti_score desc, distance_miles asc
   limit 50;
 end;
 $$ language plpgsql;
 
+-- Returns exact facility counts per band within a radius — no 50-result cap.
+-- Used to populate filter tab counts accurately.
+drop function if exists count_facilities_by_band(numeric, numeric, numeric);
+create or replace function count_facilities_by_band(
+  p_lat numeric,
+  p_lng numeric,
+  p_radius_miles numeric
+)
+returns table (
+  band  text,
+  count bigint
+) as $$
+begin
+  return query
+  select s.beta_fti_band as band, count(*) as count
+  from facilities f
+  join fti_scores s on f.ccn = s.ccn
+  where ST_DWithin(
+    ST_MakePoint(f.longitude, f.latitude)::geography,
+    ST_MakePoint(p_lng, p_lat)::geography,
+    p_radius_miles * 1609.34
+  )
+  and s.beta_fti_band is not null
+  group by s.beta_fti_band;
+end;
+$$ language plpgsql;
+
 -- Search by facility name (case-insensitive partial match).
 -- Returns up to 50 facilities sorted by FTI score desc.
+drop function if exists search_facilities_by_name(text);
 create or replace function search_facilities_by_name(
   p_name text
 )
@@ -92,6 +123,7 @@ returns table (
   longitude               numeric,
   fti_score               numeric,
   fti_band                text,
+  beta_fti_band           text,
   enforcement_flag        boolean,
   distance_miles          numeric
 ) as $$
@@ -114,6 +146,7 @@ begin
     f.longitude,
     s.fti_score,
     s.fti_band,
+    s.beta_fti_band,
     s.enforcement_flag,
     null::numeric as distance_miles
   from facilities f

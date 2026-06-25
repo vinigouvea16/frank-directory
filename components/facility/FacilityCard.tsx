@@ -9,7 +9,7 @@ interface FacilityCardProps {
 }
 
 export function FacilityCard({ facility }: FacilityCardProps) {
-  const bandHex = facility.fti_band ? (FTI_BANDS[facility.fti_band]?.hex ?? "#E5E7EB") : "#E5E7EB"
+  const bandHex = facility.beta_fti_band ? (FTI_BANDS[facility.beta_fti_band]?.hex ?? "#E5E7EB") : "#E5E7EB"
 
   return (
     <Link href={`/facility/${facility.ccn}`} className="block group">
@@ -37,7 +37,7 @@ export function FacilityCard({ facility }: FacilityCardProps) {
           </div>
 
           <div className="shrink-0 text-right pt-0.5">
-            <FTIBadge band={facility.fti_band} score={facility.fti_score} size="sm" />
+            <FTIBadge band={facility.beta_fti_band} score={facility.fti_score} size="sm" />
             {facility.number_of_certified_beds != null && (
               <p className="text-xs text-muted-foreground mt-1.5">
                 {facility.number_of_certified_beds} beds

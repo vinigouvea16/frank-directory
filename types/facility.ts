@@ -42,6 +42,7 @@ export interface FTIScore {
   f6_flags: number | null
   fti_score: number | null
   fti_band: FTIBand | null
+  beta_fti_band: FTIBand | null
   enforcement_flag: boolean
   f3_provisional: boolean
   f4_provisional: boolean
@@ -53,6 +54,7 @@ export type FTIBand = "Platinum" | "Gold" | "Silver" | "Needs Attention"
 export interface FacilityWithScore extends Facility {
   fti_score: number | null
   fti_band: FTIBand | null
+  beta_fti_band: FTIBand | null
   enforcement_flag: boolean
   distance_miles?: number
 }

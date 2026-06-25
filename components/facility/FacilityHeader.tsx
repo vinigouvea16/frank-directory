@@ -8,7 +8,7 @@ interface FacilityHeaderProps {
 }
 
 export function FacilityHeader({ facility, score }: FacilityHeaderProps) {
-  const band = score?.fti_band ?? null
+  const band = score?.beta_fti_band ?? null
   const bandConfig = band ? FTI_BANDS[band] : null
   const credentialed = band ? isCredentialed(band) : false
 
