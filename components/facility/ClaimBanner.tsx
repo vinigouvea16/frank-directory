@@ -25,9 +25,10 @@ type FormErrors = Partial<Record<keyof z.infer<typeof schema>, string>>
 interface ClaimBannerProps {
   ccn: string
   facilityName: string
+  pitch?: boolean
 }
 
-export function ClaimBanner({ ccn, facilityName }: ClaimBannerProps) {
+export function ClaimBanner({ ccn, facilityName, pitch }: ClaimBannerProps) {
   const [open, setOpen] = useState(false)
   const [submitting, setSubmitting] = useState(false)
   const [done, setDone] = useState(false)
@@ -75,9 +76,12 @@ export function ClaimBanner({ ccn, facilityName }: ClaimBannerProps) {
     <>
       <div className="rounded-none border bg-muted/40 px-4 py-3 flex items-center justify-between gap-4">
         <p className="text-sm text-muted-foreground">
-          Are you the operator of <span className="font-medium text-foreground">{facilityName}</span>?
+          {pitch
+            ? <>Ready to respond to your score? Claim your profile and a frank. advisor will follow up within 2 business days.</>
+            : <>Are you the operator of <span className="font-medium text-foreground">{facilityName}</span>?</>
+          }
         </p>
-        <Button variant="outline" size="sm" className="rounded-none" onClick={() => setOpen(true)}>
+        <Button variant="outline" size="sm" className="rounded-none shrink-0" onClick={() => setOpen(true)}>
           Claim this profile
         </Button>
       </div>

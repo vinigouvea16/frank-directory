@@ -1,7 +1,8 @@
 import type { Facility, FTIScore } from "@/types/facility"
-import { FTI_FACTORS, FTI_BANDS } from "@/lib/fti"
+import { FTI_FACTORS, FTI_BANDS, BETA_PLATINUM_THRESHOLD } from "@/lib/fti"
 import { ViewCounter } from "./ViewCounter"
 import { ClaimBanner } from "./ClaimBanner"
+import { CareNavigatorCTA } from "./CareNavigatorCTA"
 
 interface PlatinumScorecardViewProps {
   facility: Facility
@@ -31,7 +32,7 @@ function barColor(pct: number) {
 }
 
 const SCORE_BANDS = [
-  { name: "Platinum", range: "81 – 100 (beta)", description: "Distinguished listing. Advisory Council eligible. Frank's Take included.", hex: BAND_HEX["Platinum"] },
+  { name: "Platinum", range: "81 – 100 (beta)", description: "Distinguished listing. First in line for full frank. credentialing and Frank's Take.", hex: BAND_HEX["Platinum"] },
   { name: "Gold",     range: "75 – 89",          description: "Full directory listing. Matching priority.",                           hex: BAND_HEX["Gold"] },
   { name: "Silver",   range: "55 – 74",          description: "Strong public record. Directory listing.",                            hex: BAND_HEX["Silver"] },
   { name: "Needs Attention", range: "Below 55",  description: "Significant issues visible to families.",                            hex: BAND_HEX["Needs Attention"] },
@@ -40,7 +41,7 @@ const SCORE_BANDS = [
 const FACTOR_DESCRIPTIONS: Record<string, string> = {
   f1_tenure:     "Verified years of active operation in senior care under current ownership.",
   f2_regulatory: "CMS compliance history, active enforcement status, and civil monetary penalties.",
-  f3_references: "Quality measure star rating as a proxy for care quality signals. Full reference interviews conducted during credentialing.",
+  f3_references: "Currently scored from CMS quality measure star rating. Upgraded to direct reference interviews during frank. credentialing.",
   f4_financial:  "Direct care ratio and ownership transparency. Provisional pending HCRIS cost report import.",
   f5_staffing:   "How current the facility's CMS certifications, survey filings, and Medicare/Medicaid billing are.",
   f6_flags:      "Requalification consistency within the frank. network. Full credit awarded at baseline for all non-credentialed facilities.",
@@ -65,7 +66,7 @@ export function PlatinumScorecardView({ facility, score, zipOrigin }: PlatinumSc
               className="inline-block text-xs md:text-[10px] font-semibold tracking-[0.2em] uppercase px-2 py-0.5"
               style={{ backgroundColor: bandHex + "22", color: bandHex, border: `1px solid ${bandHex}55` }}
             >
-              frank. credentialed facility
+              frank. Platinum
             </span>
             <p className="text-[10px] text-muted-foreground mt-1 tracking-wide">
               Beta · Public Data Review
@@ -88,7 +89,7 @@ export function PlatinumScorecardView({ facility, score, zipOrigin }: PlatinumSc
             <div>
               <Label>Band Designation</Label>
               <p className="font-heading font-bold text-sm mt-0.5" style={{ color: bandHex }}>
-                frank. {band} Member
+                frank. {band}
               </p>
             </div>
           </div>
@@ -143,7 +144,7 @@ export function PlatinumScorecardView({ facility, score, zipOrigin }: PlatinumSc
             <div className="text-center">
               <Label>Band Designation</Label>
               <p className="font-heading font-bold text-sm mt-0.5" style={{ color: bandHex }}>
-                frank. {band} Member
+                frank. {band}
               </p>
             </div>
           </div>
@@ -157,14 +158,14 @@ export function PlatinumScorecardView({ facility, score, zipOrigin }: PlatinumSc
           <div className="flex items-center gap-2">
             <span style={{ color: bandHex }}>◆</span>
             <p className="text-xs font-semibold tracking-[0.18em] uppercase" style={{ color: bandHex }}>
-              What it means to be frank. credentialed
+              What it means to be frank. Platinum
             </p>
           </div>
           <p className="text-sm leading-relaxed text-foreground">
-            A frank. credentialed facility has been evaluated against the Frank Trust Index™ — a six-factor scoring model built on CMS public data, regulatory history, quality measures, financial transparency, and engagement recency. Credentialed facilities represent the highest-scoring facilities in the directory and are the first to receive full human verification through frank.&apos;s reference interview and vetting process.
+            A frank. Platinum facility ranks among the highest-scoring facilities in the directory — evaluated against the Frank Trust Index™, a six-factor scoring model built on CMS public data, regulatory history, quality measures, financial transparency, and engagement recency. Platinum facilities are the first in line for full human verification through frank.&apos;s reference interview and vetting process.
           </p>
           <p className="text-sm leading-relaxed text-foreground">
-            During the beta period, credentialed status is awarded to facilities scoring 81 or above on the public baseline assessment. Full credentialing — including direct reference calls, a structured vetting interview, and financial transparency review — will be completed as frank.&apos;s verification team processes each facility.
+            During the beta period, Platinum designation is awarded to facilities scoring 81 or above on the public baseline assessment. Full frank. credentialing — including direct reference calls, a structured vetting interview, and financial transparency review — will be completed as frank.&apos;s verification team processes each facility.
           </p>
         </div>
 
@@ -256,9 +257,10 @@ export function PlatinumScorecardView({ facility, score, zipOrigin }: PlatinumSc
             {SCORE_BANDS.map((sb) => {
               const isCurrent = sb.name === band
               const totalPts = FTI_BANDS[sb.name as keyof typeof FTI_BANDS]?.max ?? 100
-              const minPts = FTI_BANDS[sb.name as keyof typeof FTI_BANDS]?.min ?? 0
+              const officialMin = FTI_BANDS[sb.name as keyof typeof FTI_BANDS]?.min ?? 0
+              const minPts = sb.name === "Platinum" ? BETA_PLATINUM_THRESHOLD : officialMin
               const bandPct = totalScore != null && isCurrent
-                ? Math.round(((totalScore - minPts) / (totalPts - minPts)) * 100)
+                ? Math.min(Math.max(Math.round(((totalScore - minPts) / (totalPts - minPts)) * 100), 0), 100)
                 : null
 
               return (
@@ -301,20 +303,23 @@ export function PlatinumScorecardView({ facility, score, zipOrigin }: PlatinumSc
             Frank.&apos;s Assessment
           </p>
           <p className="font-heading italic md:text-lg leading-relaxed opacity-60">
-            Frank.&apos;s take on this facility is being prepared. As a Platinum-ranked facility, it will receive a full frank. assessment once the verification team completes the reference call and vetting interview process.
+            Frank.&apos;s take on this facility is being prepared. Platinum-ranked facilities are first in line for a full frank. assessment — a plain-English review written in frank.&apos;s voice, based on the verification team&apos;s reference calls and the complete FTI data picture.
           </p>
           <p className="text-[10px] tracking-[0.18em] uppercase opacity-50">
             frank. Beta · Public Data Review · Assessment Pending Verification
           </p>
         </div>
 
+        {/* ── Care Navigator ──────────────────────────────────────────────── */}
+        <CareNavigatorCTA />
+
         {/* ── Claim + Footer ───────────────────────────────────────────────── */}
-        <ClaimBanner ccn={facility.ccn} facilityName={facility.facility_name} />
+        <ClaimBanner ccn={facility.ccn} facilityName={facility.facility_name} pitch />
 
         <div className="border-t border-border pt-6 flex sm:flex-row items-start sm:items-center gap-4">
           <p className="font-heading font-bold text-xl shrink-0 opacity-50">frank.</p>
           <p className="text-[11px] text-muted-foreground leading-relaxed">
-            This scorecard is based on publicly available CMS data. Credentialed status during the beta period reflects
+            This scorecard is based on publicly available CMS data. Platinum designation during the beta period reflects
             a high public baseline score. Full frank. credentialing — including reference calls and a structured vetting
             interview — will be completed before final certification. The Frank Trust Index™ is proprietary intellectual
             property of frank. · whatsfrank.com · © 2026 frank. All rights reserved.
