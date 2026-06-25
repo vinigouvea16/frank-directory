@@ -18,17 +18,20 @@ The marketing site (whatsfrank.com) is a separate repo. This directory assumes t
 
 ## Domain glossary
 
-- **CCN** — CMS Certification Number. The canonical, stable identifier for a Medicare/Medicaid-certified nursing facility. Used as the facility page slug (`/facility/[ccn]`).
+- **CCN** — CMS Certification Number. The canonical, stable identifier for a Medicare/Medicaid-certified nursing facility. Used as the facility page slug (`/facility/[ccn]`). CCNs must be zero-padded to 6 digits when constructing external CMS URLs (`ccn.padStart(6, "0")`).
 - **FTI** — Frank Trust Index. A composite 0–100 score computed from 6 weighted factors. The primary sort key for all search results.
-- **FTI Band** — Score range label. Credentialed bands (Bronze and above) carry a public badge: Platinum (85–100), Gold (70–84), Silver (55–69), Bronze (45–54, provisional — pending Board confirmation). Anything below 45 = **Needs Attention** — not Frank credentialed, no badge.
-- **Frank credentialed** — A facility that has achieved Bronze or above. The directory shows all facilities, but only credentialed ones carry a band badge.
-- **Enforcement flag** — A boolean that, when true, sets the facility's FTI to 0 and band to Needs Attention. Triggered by active CMS payment suspension or OIG LEIE exclusion.
-- **F1–F6** — The six FTI factors: Tenure (F1), Regulatory Standing (F2, CRITICAL), Quality Measure Proxy (F3, provisional), Financial Transparency Proxy (F4, provisional), Staffing (F5), Special Flags (F6).
-- **Provisional** — F3 and F4 scores are baselines until credentialing data is collected. The `f3_provisional` and `f4_provisional` flags track this.
+- **FTI Band** — Score range label. Official (Board-confirmed) thresholds: **Platinum** (90–100), **Gold** (75–89), **Silver** (55–74), **Needs Attention** (<55). No Bronze tier. Stored in `fti_band` column.
+- **beta_fti_band** — Temporary display band using a lowered Platinum threshold (81+) so Ron has Platinum facilities to show during beta. Stored separately in `beta_fti_band` column. All UI reads `beta_fti_band`; `fti_band` stays clean for when the formula is finalized. Remove `beta_fti_band` and revert to `fti_band` once HCRIS data is imported and the Board confirms final thresholds.
+- **Frank credentialed** — A facility scoring Silver or above. The directory shows all facilities, but Platinum facilities get the full scorecard view (`PlatinumScorecardView`). All others use the standard facility layout.
+- **Enforcement flag** — A boolean that, when true, sets all FTI factors to 0 and band to Needs Attention. Triggered by **CMS Special Focus Facility (SFF) designation only**. Historical payment denials do not trigger the flag — they are shown as informational context on the facility page.
+- **SFF** — Special Focus Facility. A CMS designation for facilities with a pattern of serious deficiencies. Auto-decline trigger for the FTI.
+- **F1–F6** — The six FTI factors: Tenure (F1, max 20), Regulatory Standing (F2, max 25, CRITICAL), Human-Verified References (F3, max 20, provisional), Financial Transparency (F4, max 15, provisional), Engagement Recency (F5, max 10), Requalification History (F6, max 10).
+- **Provisional** — F3 and F4 scores are baselines until credentialing data is collected. F4 is hardcoded at 7/15 pending HCRIS cost report import. The `f3_provisional` and `f4_provisional` flags track this.
+- **HCRIS** — CMS cost report data required for F4 (Direct Care Ratio). Not yet imported. Once imported, top Gold facilities are expected to move into Platinum.
 - **Discharge planner** — A hospital professional who recommends nursing facilities to patients. A key secondary audience alongside families.
 - **Founding member** — A facility operator who locks in early access at $199/mo. 50 slots available. The CTA for this appears subtly on the homepage and facility pages.
 - **Claim** — A facility operator asserting ownership of their facility profile. Submitted via a modal on the facility page; reviewed manually by Ron.
-- **Ron** — The client. Receives email notifications via Resend for claim submissions and founding member interest.
+- **Ron** — The client. Receives email notifications via Resend for claim submissions, founding member interest, and monthly FTI recalculation reports.
 
 ---
 
@@ -37,31 +40,32 @@ The marketing site (whatsfrank.com) is a separate repo. This directory assumes t
 ### Routing
 - **Google-style two-page search**: `app/page.tsx` is a minimal search entry point (logo, tagline, ZIP input, radius selector). `app/search/page.tsx` is the results page.
 - Results are server-rendered at a shareable URL: `/search?zip=90210&radius=5`.
-- `/claim` is not a standalone page — the claim form lives as a modal/drawer on the facility page. A dedicated `/claim` page is deferred (see future work).
+- `/claim` is not a standalone page — the claim form lives as a modal/drawer on the facility page.
+- Platinum facilities (`beta_fti_band === 'Platinum'`) render `PlatinumScorecardView` at `/facility/[ccn]`. All other bands render the standard layout. Same URL, conditional render.
 
 ### URLs
-- Facility pages use `/facility/[ccn]` — CCN as the slug. Stable, unambiguous, requires no deduplication. Friendly slug redirects are deferred (see future work).
+- Facility pages use `/facility/[ccn]` — CCN as the slug. Stable, unambiguous, requires no deduplication.
 
 ### Search & results
-- Sort: **FTI score descending, always.** Distance is a tiebreaker only. Proximity never overrides score — that is the product's value proposition.
-- Band filter (Platinum / Gold / Silver / Needs Attention) is **client-side** on the 50 returned results. Sufficient for the California launch; deferred to server-side for national rollout.
-- Radius options: 1, 5, 20 miles.
+- Sort: **FTI score descending, always.** Distance is a tiebreaker only.
+- Band filter is **server-side** via `search_facilities()` and `count_facilities_by_band()` Supabase functions. Filter tabs show accurate counts from the full dataset (no 50-result cap). Tabs are hidden if a band has zero facilities in the radius.
+- Radius options: 1, 5, 10, 15, 20, 25 miles.
 
 ### ZIP code resolution
-- User enters a ZIP code → resolved to lat/lng via a **bundled CA JSON file** (server-side, in the API route). No external API, no Supabase table. ~1,700 CA ZIP codes, trivially small.
+- User enters a ZIP code → resolved to lat/lng via a **bundled CA JSON file** (server-side, in the API route). No external API, no Supabase table.
 - PostGIS handles the radius query once a lat/lng pair is available.
 
 ### View counter
 - Every facility page visit logs one row to `facility_views`.
-- **Deduplication: one entry per IP per CCN per calendar day.** Raw page loads are not counted. The "X families viewed this profile this month" display must be honest.
+- **Deduplication: one entry per IP per CCN per calendar day.** Raw page loads are not counted.
 
-### Homepage content
-- Minimal: logo, tagline, ZIP input, radius selector, search button.
-- Founding member CTA: a single subtle line at the bottom of the homepage. Also appears on facility pages (small, non-intrusive).
+### FTI recalculation
+- `recalculate_all_fti()` snapshots current scores to `facility_fti_history` before recalculating.
+- Triggered via `GET /api/recalculate?secret=RECALCULATE_SECRET`. Sends a change summary email to Ron via Resend.
+- Run after every CMS data import or formula change.
 
 ### Email notifications
-- Resend is already configured on the landing page (whatsfrank.com). Use the same account/key.
-- Claim submissions and founding member interest both trigger a notification to Ron at `hello@whatsfrank.com`.
+- Resend is configured. Claim submissions, founding member interest, and monthly recalculation reports all notify `hello@whatsfrank.com`.
 
 ---
 
@@ -81,36 +85,73 @@ The marketing site (whatsfrank.com) is a separate repo. This directory assumes t
 
 1. `app/page.tsx` — search entry
 2. `app/search/page.tsx` — results
-3. `app/facility/[ccn]/page.tsx` — facility detail
+3. `app/facility/[ccn]/page.tsx` — facility detail (Platinum → `PlatinumScorecardView`, others → standard)
 4. `app/how-we-score/page.tsx` — FTI methodology explainer (static)
-5. All API routes under `app/api/`
+5. `app/disclaimer/page.tsx` — full legal disclaimer (linked from footer)
+6. All API routes under `app/api/`
 
 ---
 
 ## Data
 
-- **Source:** CMS publicly available data. All FTI scores derived from this. Legal disclaimer required on all facility pages.
-- **Import:** `reference_files/frank_FTI_CA_facilities.csv` (~1,161 CA facilities, pre-scored). Imported via `supabase/seed/import_csv.ts`.
+- **Source:** CMS publicly available data. All FTI scores derived from this.
+- **Import:** `reference_files/frank_FTI_CA_facilities.csv` (~1,161 CA facilities). Imported via `supabase/seed/import_csv.ts`.
 - **Monthly refresh:** Download new CSV from CMS → upsert into `facilities` → run `recalculate_all_fti()`.
-- **Design:** Figma/designer collaboration pending. Current UI uses standard shadcn/ui components with DM Sans + Nunito Sans. HTML references in `reference_files/` are for content/data reference only — the design will be redone.
 
 ---
 
-## Pending — needs Ron's input
+## Pending — needs Ron's input before go-live
 
-- **FTI algorithm calibration:** 833/1162 facilities diverge significantly from Ron's pre-scored CSV. Ron needs to share the real scoring formula, clarify what triggers the enforcement flag (active-only vs. historical), and explain 162 facilities missing from the CMS data. See `reference_files/fti_alignment_for_ron.md` and `reference_files/fti_comparison_report.txt`.
-- **Bronze band threshold:** Currently set to 45–54 (provisional). Pending confirmation from Ron and the Board. To update: change the CASE thresholds in `supabase/functions.sql` → `calculate_fti()` and run `recalculate_all_fti()` in the Supabase SQL editor.
-- **Legal disclaimer copy:** Footer and facility pages use placeholder text. Ron's attorney needs to provide the final approved copy before go-live.
+- **HCRIS data for F4:** Financial Transparency is hardcoded at 7/15 (provisional). Importing HCRIS cost reports will unlock real Platinum facilities (current max score is 82). Once imported, recalculate and recheck band distribution. See `supabase/functions.sql` → `calculate_fti()`.
+- **Beta Platinum threshold rollback:** `beta_fti_band` uses 81+ for display. Once HCRIS is imported and the Board confirms the formula, remove `beta_fti_band` from the DB, schema, search functions, and all frontend components — revert to reading `fti_band` everywhere.
+- **F3 human verification flow:** Ron has staff ready to conduct reference interviews. No UI built yet for submitting those results into the system. TBD.
+- **Exclusion rate:** Whether facilities below a certain score should be hidden from the directory entirely. TBD with Board.
+- **Legal entity formation:** Disclaimer and trademark language reference "frank." as a legal entity. LLC/corp formation needed before go-live.
+- **Data Dispute intake form:** Disclaimer references a formal dispute process. Currently pointing to `hello@whatsfrank.com`. A real intake form is a precondition for launch per the disclaimer document.
 
 ---
 
 ## Future work (deferred, not forgotten)
 
-- Canonical slug redirect for facility URLs (e.g. `/facility/sunrise-senior-living-los-angeles`) — facility URLs currently use CCN (e.g. `/facility/055289`); add slug redirect if client requests friendlier URLs
-- Dedicated `/claim` standalone page as alternative to the current modal on the facility page
-- Server-side band filter for national rollout when result sets outgrow client-side filtering (currently filters the 50 returned results client-side — fine for California)
-- National rollout (all 14,703 facilities) — same import script, just remove the CA filter
-- **Inspection narrative layer (Phase 3)** — ingest CMS Form 2567 PDFs per facility, run LLM summarization (deficiencies in plain English, structured flags for abuse/neglect/falls/staffing), surface on facility page alongside FTI score. Schema table `facility_inspections` already exists as a placeholder. Ron flagged this as high-priority differentiation — no competitor currently does this. Bill as Phase 3.
-- **AI-generated facility narrative content (Phase 3)** — Ron's HTML reference (`reference_files/frank_facility_page.html`) shows four blocks that require per-facility AI generation: (1) "frank.'s take" — a plain-language narrative of what the data means for families; (2) Red flags — specific bullet points citing exact deficiency codes and dates; (3) Green flags — "what's working" positives; (4) Tour questions — tailored questions to ask at each facility. These are currently hand-crafted in the demo HTML. At scale they require the Form 2567 ingestion pipeline (Phase 3). Do not build these in Phase 2. Bill as Phase 3.
-- **Side-by-side facility comparison page (Phase 3+)** — Ron's HTML reference (`reference_files/frank_fti_sacramento_comparison.html`) shows a comparison grid of 5 facilities with click-to-expand detail cards. Requires a `/compare` route, URL state for selected CCNs, and the AI narrative content above. Bill as Phase 3+.
-- All Phase 3+ features listed in `frank_phase2_scope.md`
+- **National rollout** — Remove the California filter, process all ~14,700 certified facilities. Pre-requisite: FTI formula finalized, HCRIS data imported.
+- **Frank's Take / AI assessment (Phase 3)** — Placeholder section exists on the Platinum scorecard. Requires per-facility AI generation trained on Frank's voice. Depends on CMS Form 2567 ingestion pipeline.
+- **Inspection narrative layer (Phase 3)** — Ingest CMS Form 2567 PDFs, run LLM summarization, surface deficiencies in plain English on the facility page. Schema table `facility_inspections` already exists as a placeholder.
+- **Facility portal (Phase 3)** — Operator-facing authenticated view with full consultant-grade scorecard, improvement action plan, role-based views.
+- **Side-by-side comparison page (Phase 3+)** — `/compare` route, up to 5 facilities, depends on AI narrative content.
+- **Canonical slug redirect** — Friendly URLs like `/facility/sunrise-senior-living-los-angeles` in addition to CCN slugs.
+- **Dedicated `/claim` page** — Alternative to the current modal.
+
+---
+
+## QA / Testing reference
+
+### ZIP codes for search testing
+
+| ZIP | City | What to test |
+|-----|------|-------------|
+| **90230** | Culver City | Platinum facility (Marycrest Manor, 82 pts) — verify scorecard view renders |
+| **94109** | San Francisco | Platinum facility (SF Towers, 82 pts) — urban dense area |
+| **91945** | Lemon Grove | Platinum facility (Bella Vista Health Center) — San Diego area |
+| **92503** | Riverside | Platinum facility (Alta Vista Healthcare) — IE area |
+| **95822** | Sacramento | Platinum facility (Cedarwood Post Acute) — NorCal |
+| **91361** | Westlake Village | No Platinum at 5 miles — verify Platinum tab is hidden; use 25 miles to stress-test tab counts |
+| **90210** | Beverly Hills | No Platinum at 5 miles — verify tab visibility logic |
+| **93703** | Fresno | Platinum facility (Community Subacute) — Central Valley |
+
+### CCNs for facility page testing
+
+| CCN | Facility | What to test |
+|-----|---------|-------------|
+| **55045** | — | Penalty/enforcement flags, CMS Care Compare link (zero-padded → `055045`) |
+| Any SFF facility | — | Enforcement flag renders, score = 0, Needs Attention band |
+| Any 82-pt facility | — | Platinum scorecard view, factor bars, credentialing explainer |
+
+### Scenarios to cover
+- ZIP search at 5 miles with no Platinum → Platinum tab hidden
+- ZIP search at 25 miles → all band tabs visible with accurate counts
+- Band filter: click Gold → header count matches tab count
+- Facility with `payment_denials > 0` but no SFF → shows in "Additional Context" box, not red flags
+- Facility with SFF → enforcement flag red, score 0, Needs Attention
+- Platinum facility page → `PlatinumScorecardView` renders (not standard layout)
+- Non-Platinum facility page → standard layout renders
+- CMS Care Compare link → opens correct facility (6-digit CCN)
