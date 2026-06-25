@@ -1,0 +1,276 @@
+
+<h2 class="sr-only">Frank monetization strategy: how to make money from a free public directory</h2>
+
+<style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+.tabs { display: flex; gap: 6px; flex-wrap: wrap; margin-bottom: 1.5rem; }
+.tab { background: var(--color-background-secondary); border: 0.5px solid var(--color-border-tertiary); border-radius: var(--border-radius-md); padding: 6px 14px; font-size: 13px; cursor: pointer; color: var(--color-text-secondary); }
+.tab.active { background: var(--color-background-primary); border-color: var(--color-border-primary); color: var(--color-text-primary); font-weight: 500; }
+.panel { display: none; }
+.panel.active { display: block; }
+.card { background: var(--color-background-primary); border: 0.5px solid var(--color-border-tertiary); border-radius: var(--border-radius-lg); padding: 1rem 1.25rem; margin-bottom: .875rem; }
+.card-accent { border-left: 3px solid; border-radius: 0 var(--border-radius-lg) var(--border-radius-lg) 0; }
+.label { font-size: 11px; font-weight: 500; letter-spacing: .06em; text-transform: uppercase; margin-bottom: .5rem; }
+.title { font-size: 15px; font-weight: 500; color: var(--color-text-primary); margin-bottom: .3rem; }
+.sub { font-size: 13px; color: var(--color-text-secondary); line-height: 1.5; margin-bottom: .5rem; }
+.price { font-size: 13px; font-weight: 500; }
+.tag { display: inline-block; font-size: 11px; font-weight: 500; padding: 2px 8px; border-radius: var(--border-radius-md); margin-right: 4px; margin-top: 4px; }
+.t-green { background: #EAF3DE; color: #27500A; }
+.t-amber { background: #FAEEDA; color: #633806; }
+.t-blue { background: #E6F1FB; color: #0C447C; }
+.t-purple { background: #EEEDFE; color: #3C3489; }
+.t-red { background: #FCEBEB; color: #791F1F; }
+.t-teal { background: #E1F5EE; color: #085041; }
+.row { display: flex; gap: 12px; align-items: flex-start; padding: 10px 0; border-bottom: 0.5px solid var(--color-border-tertiary); }
+.row:last-child { border-bottom: none; padding-bottom: 0; }
+.row-icon { flex-shrink: 0; width: 32px; height: 32px; border-radius: var(--border-radius-md); display: flex; align-items: center; justify-content: center; font-size: 16px; }
+.row-body { flex: 1; }
+.earn { font-size: 12px; font-weight: 500; color: var(--color-text-secondary); margin-top: 2px; }
+.warn { background: #FAEEDA; border-radius: var(--border-radius-md); padding: .75rem 1rem; font-size: 13px; color: #633806; border-left: 3px solid #EF9F27; margin-bottom: 1rem; }
+.info { background: #E6F1FB; border-radius: var(--border-radius-md); padding: .75rem 1rem; font-size: 13px; color: #0C447C; border-left: 3px solid #378ADD; margin-bottom: 1rem; }
+.grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: .875rem; }
+.stat { background: var(--color-background-secondary); border-radius: var(--border-radius-md); padding: .875rem 1rem; }
+.stat-val { font-size: 22px; font-weight: 500; color: var(--color-text-primary); }
+.stat-label { font-size: 12px; color: var(--color-text-secondary); margin-top: 2px; }
+.timeline-row { display: flex; gap: 12px; padding: 10px 0; border-bottom: 0.5px solid var(--color-border-tertiary); align-items: flex-start; }
+.timeline-row:last-child { border-bottom: none; }
+.tl-dot { width: 10px; height: 10px; border-radius: 50%; flex-shrink: 0; margin-top: 5px; }
+.rule { height: 0.5px; background: var(--color-border-tertiary); margin: 1rem 0; }
+</style>
+
+<div class="tabs">
+  <button class="tab active" onclick="show('now')">Do now</button>
+  <button class="tab" onclick="show('month3')">Month 3–6</button>
+  <button class="tab" onclick="show('month12')">Month 12+</button>
+  <button class="tab" onclick="show('never')">Never do</button>
+  <button class="tab" onclick="show('math')">The math</button>
+</div>
+
+<div id="now" class="panel active">
+  <div class="info">The free directory is the sales pitch. Every facility that sees its score has a reason to call you. Here's how to capture that intent immediately.</div>
+
+  <div class="card card-accent" style="border-left-color: #1D9E75;">
+    <div class="label" style="color: #0F6E56;">Revenue stream 1 — starts day one</div>
+    <div class="title">The Care Navigator guide — $49–$97</div>
+    <div class="sub">You already built this. A family lands on a facility page, sees the FTI score, and wants to know what to do with that information. The Care Navigator is the next click. Sell it directly from every facility page. No overhead, no inventory, instant delivery.</div>
+    <span class="tag t-green">Already built</span>
+    <span class="tag t-green">Instant revenue</span>
+    <span class="tag t-teal">Zero marginal cost</span>
+    <div class="earn" style="margin-top: 8px;">100 sales/mo × $49 = $4,900/mo. 500 families/mo × $49 = $24,500/mo</div>
+  </div>
+
+  <div class="card card-accent" style="border-left-color: #378ADD;">
+    <div class="label" style="color: #185FA5;">Revenue stream 2 — starts day one</div>
+    <div class="title">Facility data claim / "Respond to your score"</div>
+    <div class="sub">Every facility page has a banner: "Is this your facility? Claim your profile and respond to your score — free." A facility that claims their profile is a warm lead. You now have a named contact, their email, and their direct interest. That becomes your Phase 3 membership pipeline at zero acquisition cost.</div>
+    <span class="tag t-blue">Lead generation</span>
+    <span class="tag t-blue">Zero cost</span>
+    <span class="tag t-amber">Converts to membership</span>
+  </div>
+
+  <div class="card card-accent" style="border-left-color: #7F77DD;">
+    <div class="label" style="color: #534AB7;">Revenue stream 3 — within 30 days</div>
+    <div class="title">Verified badge upgrade — $199/mo per facility</div>
+    <div class="sub">Any facility can pay to add a "Verified by frank." response layer to their public profile — not a credential, not a ranking boost, just the ability to post an official operator statement alongside their public score. Think of it like a Google Business verified response. Families see the score AND the facility's context. Facilities get visibility. You get recurring revenue.</div>
+    <span class="tag t-purple">No credentialing required</span>
+    <span class="tag t-green">Recurring monthly</span>
+    <span class="tag t-amber">Scales with directory size</span>
+    <div class="earn" style="margin-top: 8px;">50 facilities × $199 = $9,950/mo. 500 × $199 = $99,500/mo</div>
+  </div>
+
+  <div class="card card-accent" style="border-left-color: #EF9F27;">
+    <div class="label" style="color: #854F0B;">Revenue stream 4 — within 60 days</div>
+    <div class="title">Discharge planner / hospital social worker subscriptions — $79/mo</div>
+    <div class="sub">Discharge planners are placing patients every single day and need a fast, trustworthy way to compare options. They're not families — they're professionals who would pay for a clean tool that saves them 2 hours per placement. A "Pro" view with export, comparison tables, and monthly data alerts is a natural professional tier.</div>
+    <span class="tag t-amber">High intent audience</span>
+    <span class="tag t-green">Recurring</span>
+    <span class="tag t-teal">Builds B2B relationships</span>
+  </div>
+</div>
+
+<div id="month3" class="panel">
+  <div class="card card-accent" style="border-left-color: #1D9E75;">
+    <div class="label" style="color: #0F6E56;">Month 3–6 opportunity</div>
+    <div class="title">Frank Intelligence Reports — $499–$2,500 per report</div>
+    <div class="sub">Once you have 14,703 facilities scored, you have a dataset no one else has. Quarterly state-level or market-level reports — "California Skilled Nursing Market: FTI Trends Q2 2026" — are immediately valuable to PE firms, investors, lenders, and operators considering acquisitions. One custom report to one PE firm covers a month of your operating costs.</div>
+    <span class="tag t-blue">High margin</span>
+    <span class="tag t-blue">No advertising conflict</span>
+    <span class="tag t-teal">Reinforces authority</span>
+    <div class="earn" style="margin-top: 8px;">4 reports/yr at $2,500 each to 20 buyers = $200,000/yr</div>
+  </div>
+
+  <div class="card card-accent" style="border-left-color: #7F77DD;">
+    <div class="label" style="color: #534AB7;">Month 3–6 opportunity</div>
+    <div class="title">API access for enterprise buyers — $500–$2,000/mo</div>
+    <div class="sub">Health systems, referral platforms, EMR companies, and insurance carriers would pay to embed frank. FTI scores directly in their own tools. You expose a read API, they integrate it. Recurring, zero marginal cost per query (within rate limits), and positions frank. as infrastructure rather than a website.</div>
+    <span class="tag t-purple">Enterprise recurring</span>
+    <span class="tag t-purple">High margin</span>
+    <span class="tag t-amber">Positions frank. as infrastructure</span>
+  </div>
+
+  <div class="card card-accent" style="border-left-color: #EF9F27;">
+    <div class="label" style="color: #854F0B;">Month 3–6 opportunity</div>
+    <div class="title">Consumer decision consult — $149 one-time</div>
+    <div class="sub">A family sees the scores, reads the Care Navigator, and still wants a human to talk them through their specific situation. Offer a 45-minute video consultation — you or a trained senior care advisor using frank.'s data. High-value to the family, scalable once you train advisors on the protocol.</div>
+    <span class="tag t-amber">High value per transaction</span>
+    <span class="tag t-teal">Builds family trust deeply</span>
+    <span class="tag t-blue">Referral-worthy experience</span>
+    <div class="earn" style="margin-top: 8px;">20 consults/mo × $149 = $2,980/mo. Scales with traffic.</div>
+  </div>
+
+  <div class="card card-accent" style="border-left-color: #D85A30;">
+    <div class="label" style="color: #993C1D;">Month 3–6 opportunity</div>
+    <div class="title">Monitoring alerts for facilities — $99/mo</div>
+    <div class="sub">A facility pays $99/month to receive an immediate email alert any time new CMS data is published that changes their FTI score, along with a plain-language explanation of why it changed and what they can do about it. Low-effort to build (Supabase triggers + email), high value to compliance-conscious operators.</div>
+    <span class="tag t-red">Compliance product</span>
+    <span class="tag t-green">Recurring</span>
+    <span class="tag t-teal">Near-zero marginal cost</span>
+  </div>
+</div>
+
+<div id="month12" class="panel">
+  <div class="card card-accent" style="border-left-color: #7F77DD;">
+    <div class="label" style="color: #534AB7;">Month 12+ — credentialing opens</div>
+    <div class="title">Frank. credentialed membership — $200–$350/mo per facility</div>
+    <div class="sub">This is the original plan. Once you have traffic, claimed profiles, and facility relationships built through the free directory, the membership ask has context. The facility already knows frank. — they've seen their score, maybe responded to it, maybe paid for the verified badge. The credential is the upgrade, not the cold ask.</div>
+    <span class="tag t-purple">Core long-term product</span>
+    <span class="tag t-purple">Warm leads only</span>
+    <span class="tag t-green">Directory-fed pipeline</span>
+  </div>
+
+  <div class="card card-accent" style="border-left-color: #1D9E75;">
+    <div class="label" style="color: #0F6E56;">Month 12+ — scales with membership</div>
+    <div class="title">Frank. vendor network — $300–$750/mo</div>
+    <div class="sub">Vendors who serve nursing homes — staffing agencies, consulting firms, software companies — pay to be in the frank. credentialed vendor directory, accessible to operators who are frank. members. This is the B2B flywheel your docs already describe. It only works once you have enough operator members to make vendor access valuable.</div>
+    <span class="tag t-teal">B2B flywheel</span>
+    <span class="tag t-amber">Requires operator base first</span>
+  </div>
+
+  <div class="card card-accent" style="border-left-color: #378ADD;">
+    <div class="label" style="color: #185FA5;">Month 12+ — high margin</div>
+    <div class="title">Executive placement retainers — $25K–$75K per engagement</div>
+    <div class="sub">The data moat eventually becomes an executive talent moat. You know which facilities are performing, which have leadership turnover, and which operators have clean regulatory records. That is exactly the intelligence a retained search for a DON, Administrator, or COO requires. No other recruiter has this.</div>
+    <span class="tag t-blue">Very high margin</span>
+    <span class="tag t-blue">Authority-dependent</span>
+  </div>
+</div>
+
+<div id="never" class="panel">
+  <div class="warn">Your own documents say it plainly: "Never introduce advertising, banner placement, or pay-to-rank features. These signals immediately destroy the institutional perception." Here's the full list of things that will kill frank. faster than no revenue will.</div>
+
+  <div class="card">
+    <div class="row">
+      <div class="row-icon" style="background: #FCEBEB;"><i class="ti ti-ad-off" style="color: #A32D2D;" aria-hidden="true"></i></div>
+      <div class="row-body">
+        <div class="title">Banner ads or display advertising</div>
+        <div class="sub">The moment a family sees an ad for a competing facility next to a score, frank.'s independence is gone. Ads are the single fastest way to become A Place for Mom.</div>
+      </div>
+    </div>
+    <div class="row">
+      <div class="row-icon" style="background: #FCEBEB;"><i class="ti ti-trending-up" style="color: #A32D2D;" aria-hidden="true"></i></div>
+      <div class="row-body">
+        <div class="title">Pay-to-rank or featured placement</div>
+        <div class="sub">Charging facilities to appear higher in search results destroys the data integrity. The score must mean what it says. The moment it can be bought, it means nothing.</div>
+      </div>
+    </div>
+    <div class="row">
+      <div class="row-icon" style="background: #FCEBEB;"><i class="ti ti-link" style="color: #A32D2D;" aria-hidden="true"></i></div>
+      <div class="row-body">
+        <div class="title">Referral fees from facilities for family placements</div>
+        <div class="sub">This is exactly the A Place for Mom model. If a family finds a facility through frank. and you collect a referral fee, every score on your site is now compromised in the family's eyes. Never.</div>
+      </div>
+    </div>
+    <div class="row">
+      <div class="row-icon" style="background: #FCEBEB;"><i class="ti ti-star" style="color: #A32D2D;" aria-hidden="true"></i></div>
+      <div class="row-body">
+        <div class="title">Selling "score improvement" consulting to facilities</div>
+        <div class="sub">You cannot score a facility and then charge them to improve their score. That's a conflict of interest that ends your credibility with families permanently.</div>
+      </div>
+    </div>
+    <div class="row">
+      <div class="row-icon" style="background: #FCEBEB;"><i class="ti ti-eye-off" style="color: #A32D2D;" aria-hidden="true"></i></div>
+      <div class="row-body">
+        <div class="title">Paywalling the public FTI scores</div>
+        <div class="sub">The free score is the product. The moment you gate it, you lose the flywheel — facilities stop seeing it, families stop trusting it, and you have nothing to sell the credential against.</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div id="math" class="panel">
+  <div class="grid2" style="margin-bottom: 1rem;">
+    <div class="stat"><div class="stat-val">$14.7K</div><div class="stat-label">Month 1 target (100 guide sales + 10 verified badges)</div></div>
+    <div class="stat"><div class="stat-val">$52K</div><div class="stat-label">Month 6 target (guide + badges + pro subs + 1 report)</div></div>
+    <div class="stat"><div class="stat-val">$190K</div><div class="stat-label">Year 1 target (your own projection, achievable)</div></div>
+    <div class="stat"><div class="stat-val">$1.05M</div><div class="stat-label">Year 2 target once credentialing is live</div></div>
+  </div>
+
+  <div class="card">
+    <div class="label" style="color: var(--color-text-secondary);">Revenue stack — ranked by when you can turn it on</div>
+    <div class="timeline-row">
+      <div class="tl-dot" style="background: #1D9E75;"></div>
+      <div>
+        <div class="title">Day 1 — Care Navigator sales</div>
+        <div class="earn">$49–$97 per family. Embed on every facility page. Already built.</div>
+      </div>
+    </div>
+    <div class="timeline-row">
+      <div class="tl-dot" style="background: #1D9E75;"></div>
+      <div>
+        <div class="title">Day 1 — Profile claim (lead gen, no charge)</div>
+        <div class="earn">Zero revenue now. Worth thousands later. Start capturing facility contacts immediately.</div>
+      </div>
+    </div>
+    <div class="timeline-row">
+      <div class="tl-dot" style="background: #378ADD;"></div>
+      <div>
+        <div class="title">Week 2–4 — Verified badge / operator response layer</div>
+        <div class="earn">$199/mo per facility. 50 facilities = $9,950/mo. Does not require credentialing.</div>
+      </div>
+    </div>
+    <div class="timeline-row">
+      <div class="tl-dot" style="background: #378ADD;"></div>
+      <div>
+        <div class="title">Month 2 — Discharge planner pro subscriptions</div>
+        <div class="earn">$79/mo. 100 planners = $7,900/mo. Direct outreach to hospital social work departments.</div>
+      </div>
+    </div>
+    <div class="timeline-row">
+      <div class="tl-dot" style="background: #EF9F27;"></div>
+      <div>
+        <div class="title">Month 3 — Monitoring alerts for facilities</div>
+        <div class="earn">$99/mo. Near-zero build cost. Email claimed facility contacts directly.</div>
+      </div>
+    </div>
+    <div class="timeline-row">
+      <div class="tl-dot" style="background: #EF9F27;"></div>
+      <div>
+        <div class="title">Month 4–6 — Intelligence reports</div>
+        <div class="earn">$499–$2,500 each. One PE firm buys one report = one month of ops covered.</div>
+      </div>
+    </div>
+    <div class="timeline-row">
+      <div class="tl-dot" style="background: #7F77DD;"></div>
+      <div>
+        <div class="title">Month 6 — API access for enterprise buyers</div>
+        <div class="earn">$500–$2,000/mo per buyer. Health systems, EMR platforms, insurance carriers.</div>
+      </div>
+    </div>
+    <div class="timeline-row">
+      <div class="tl-dot" style="background: #7F77DD;"></div>
+      <div>
+        <div class="title">Month 12+ — Full credentialed membership</div>
+        <div class="earn">$200–$350/mo. Warm leads from claimed profiles. This is the long game.</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+function show(id) {
+  document.querySelectorAll('.panel').forEach(p => p.classList.remove('active'));
+  document.querySelectorAll('.tab').forEach(t => t.classList.remove('active'));
+  document.getElementById(id).classList.add('active');
+  event.target.classList.add('active');
+}
+</script>
