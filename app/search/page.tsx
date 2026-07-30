@@ -1,12 +1,17 @@
 import { createServiceClient } from "@/lib/supabase"
 import { resolveZip, type RadiusMiles } from "@/lib/geo"
-import { SearchBar } from "@/components/search/SearchBar"
-import { SearchResults } from "@/components/search/SearchResults"
+import { SearchHeader } from "@/components/search/SearchHeader"
+import { SearchWorkspace } from "@/components/search/SearchWorkspace"
+import { PageShell } from "@/components/shared/PageShell"
 import type { FacilityWithScore } from "@/types/facility"
 
 interface SearchPageProps {
-  searchParams: Promise<{ zip?: string; radius?: string; name?: string }>
+  searchParams: Promise<{ zip?: string; radius?: string; name?: string; selected?: string }>
 }
+
+// The header spans the rail (the wordmark lives in it); everything below
+// renders through PageShell so it shares the same left edge as the footer
+// and every other left-aligned page.
 
 export default async function SearchPage({ searchParams }: SearchPageProps) {
   const { zip, radius: radiusParam, name } = await searchParams
@@ -22,19 +27,21 @@ export default async function SearchPage({ searchParams }: SearchPageProps) {
     const facilities: FacilityWithScore[] = error ? [] : (data ?? [])
 
     return (
-      <main className="mx-auto max-w-5xl w-full px-4 py-8">
-        <div className="mb-6">
-          <SearchBar defaultName={name} defaultMode="name" className="max-w-xl" />
-        </div>
-        {error ? (
-          <p className="text-sm text-destructive">Search failed. Please try again.</p>
-        ) : (
-          <SearchResults
-            facilities={facilities}
-            location={null}
-            searchName={name.trim()}
-          />
-        )}
+      <main className="py-6">
+        <PageShell rail={false} className="mb-6">
+          <SearchHeader defaultName={name} defaultMode="name" />
+        </PageShell>
+        <PageShell>
+          {error ? (
+            <p className="text-sm text-destructive">Search failed. Please try again.</p>
+          ) : (
+            <SearchWorkspace
+              facilities={facilities}
+              location={null}
+              searchName={name.trim()}
+            />
+          )}
+        </PageShell>
       </main>
     )
   }
@@ -42,11 +49,13 @@ export default async function SearchPage({ searchParams }: SearchPageProps) {
   // No query at all
   if (!zip) {
     return (
-      <main className="mx-auto max-w-5xl w-full px-4 py-10">
-        <div className="mb-8">
-          <SearchBar className="max-w-xl" />
-        </div>
-        <p className="text-muted-foreground text-sm">Enter a ZIP code or facility name to search.</p>
+      <main className="py-6">
+        <PageShell rail={false} className="mb-8">
+          <SearchHeader />
+        </PageShell>
+        <PageShell>
+          <p className="text-muted-foreground text-sm">Enter a ZIP code or facility name to search.</p>
+        </PageShell>
       </main>
     )
   }
@@ -56,11 +65,13 @@ export default async function SearchPage({ searchParams }: SearchPageProps) {
 
   if (!location) {
     return (
-      <main className="mx-auto max-w-5xl w-full px-4 py-10">
-        <div className="mb-8">
-          <SearchBar defaultZip={zip} defaultRadius={radius} className="max-w-xl" />
-        </div>
-        <p className="text-sm text-destructive">ZIP code not found. Please try another.</p>
+      <main className="py-6">
+        <PageShell rail={false} className="mb-8">
+          <SearchHeader defaultZip={zip} defaultRadius={radius} />
+        </PageShell>
+        <PageShell>
+          <p className="text-sm text-destructive">ZIP code not found. Please try another.</p>
+        </PageShell>
       </main>
     )
   }
@@ -85,22 +96,24 @@ export default async function SearchPage({ searchParams }: SearchPageProps) {
   )
 
   return (
-    <main className="mx-auto max-w-5xl w-full px-4 py-8">
-      <div className="mb-6">
-        <SearchBar defaultZip={zip} defaultRadius={radius} className="max-w-xl" />
-      </div>
+    <main className="py-4">
+      <PageShell rail={false} className="mb-6">
+        <SearchHeader defaultZip={zip} defaultRadius={radius} />
+      </PageShell>
 
-      {error ? (
-        <p className="text-sm text-destructive">Search failed. Please try again.</p>
-      ) : (
-        <SearchResults
-          facilities={facilities}
-          location={{ city: location.city, state: location.state, zip: location.zip }}
-          searchZip={zip}
-          searchRadius={radius}
-          bandCounts={bandCounts}
-        />
-      )}
+      <PageShell>
+        {error ? (
+          <p className="text-sm text-destructive">Search failed. Please try again.</p>
+        ) : (
+          <SearchWorkspace
+            facilities={facilities}
+            location={{ city: location.city, state: location.state, zip: location.zip }}
+            searchZip={zip}
+            searchRadius={radius}
+            bandCounts={bandCounts}
+          />
+        )}
+      </PageShell>
     </main>
   )
 }

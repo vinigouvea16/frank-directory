@@ -29,6 +29,9 @@
     --chart-4: oklch(0.364 0.029 323.89);
     --chart-5: oklch(0.263 0.024 320.12);
     --radius: 0.625rem;
+    /* Left-rail layout: the wordmark gutter every left-aligned page and the
+       footer indent against. Single source of truth — tune it only here. */
+    --page-rail: 12.5rem;
     --sidebar: oklch(0.985 0 0);
     --sidebar-foreground: oklch(0.145 0.008 326);
     --sidebar-primary: oklch(0.212 0.019 322.12);

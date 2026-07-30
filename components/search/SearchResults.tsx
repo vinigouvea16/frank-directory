@@ -12,6 +12,9 @@ interface SearchResultsProps {
   searchRadius?: number
   searchName?: string
   bandCounts?: Partial<Record<FTIBand, number>>
+  /** Split-pane mode: desktop clicks select into the panel instead of navigating */
+  onSelect?: (ccn: string) => void
+  selectedCcn?: string | null
 }
 
 const ALL_BANDS = Object.keys(FTI_BANDS) as FTIBand[]
@@ -23,6 +26,8 @@ export function SearchResults({
   searchRadius,
   searchName,
   bandCounts: serverBandCounts,
+  onSelect,
+  selectedCcn,
 }: SearchResultsProps) {
   const [activeBand, setActiveBand] = useState<FTIBand | null>(null)
   const [filteredFacilities, setFilteredFacilities] = useState<FacilityWithScore[] | null>(null)
@@ -135,7 +140,12 @@ export function SearchResults({
       ) : (
         <div className="flex flex-col gap-2">
           {displayFacilities.map((facility) => (
-            <FacilityCard key={facility.ccn} facility={facility} />
+            <FacilityCard
+              key={facility.ccn}
+              facility={facility}
+              onSelect={onSelect}
+              selected={facility.ccn === selectedCcn}
+            />
           ))}
         </div>
       )}

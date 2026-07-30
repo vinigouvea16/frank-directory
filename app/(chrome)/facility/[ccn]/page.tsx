@@ -8,6 +8,8 @@ import { CareNavigatorCTA } from "@/components/facility/CareNavigatorCTA"
 import { ViewCounter } from "@/components/facility/ViewCounter"
 import { KeyMetrics } from "@/components/facility/KeyMetrics"
 import { PlatinumScorecardView } from "@/components/facility/PlatinumScorecardView"
+import { FoundingMemberCTA } from "@/components/founding/FoundingMemberCTA"
+import { PageShell } from "@/components/shared/PageShell"
 import { Separator } from "@/components/ui/separator"
 
 interface FacilityPageProps {
@@ -44,38 +46,44 @@ export default async function FacilityPage({ params, searchParams }: FacilityPag
   }
 
   return (
-    <main className="mx-auto max-w-5xl w-full px-4 py-8 space-y-6">
-      <FacilityHeader facility={facility} score={score ?? null} />
+    <main className="py-8">
+      <PageShell>
+        {/* Narrative in a readable main column; scannable facts + actions in a
+            sticky sidebar. Stacks back to one column below lg. */}
+        <div className="space-y-6 lg:grid lg:grid-cols-[minmax(0,1fr)_20rem] xl:grid-cols-[minmax(0,1fr)_30rem] lg:items-start lg:gap-10 lg:space-y-0">
+          <div className="min-w-0 space-y-6">
+            <FacilityHeader facility={facility} score={score ?? null} />
 
-      <div className="flex items-center justify-between">
-        <ViewCounter ccn={ccn} zipOrigin={zip} />
-      </div>
+            <div className="flex items-center justify-between">
+              <ViewCounter ccn={ccn} zipOrigin={zip} />
+            </div>
 
-      <KeyMetrics facility={facility} />
+            <Separator />
 
-      <Separator />
+            <RedFlags facility={facility} score={score ?? null} />
 
-      <RedFlags facility={facility} score={score ?? null} />
+            {score && <FTIScoreBreakdown score={score} />}
+          </div>
 
-      <Separator />
+          <aside className="space-y-6 lg:sticky lg:top-6">
+            <KeyMetrics facility={facility} />
 
-      {score && <FTIScoreBreakdown score={score} />}
+            <CareNavigatorCTA />
 
-      <Separator />
+            <ClaimBanner ccn={ccn} facilityName={facility.facility_name} />
 
-      <CareNavigatorCTA />
+            <FoundingMemberCTA />
 
-      <Separator />
-
-      <ClaimBanner ccn={ccn} facilityName={facility.facility_name} />
-
-      <p className="text-xs text-muted-foreground">
-        Data sourced from CMS publicly available datasets. Last updated:{" "}
-        {facility.last_cms_update
-          ? new Date(facility.last_cms_update).toLocaleDateString("en-US", { month: "long", year: "numeric" })
-          : "unknown"}
-        .
-      </p>
+            <p className="text-xs text-muted-foreground">
+              Data sourced from CMS publicly available datasets. Last updated:{" "}
+              {facility.last_cms_update
+                ? new Date(facility.last_cms_update).toLocaleDateString("en-US", { month: "long", year: "numeric" })
+                : "unknown"}
+              .
+            </p>
+          </aside>
+        </div>
+      </PageShell>
     </main>
   )
 }

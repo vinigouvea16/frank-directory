@@ -16,7 +16,7 @@ function Section({ title, children }: { title: string; children: React.ReactNode
 
 export default function DisclaimerPage() {
   return (
-    <main className="mx-auto max-w-3xl w-full px-4 py-12 space-y-10">
+    <main className="mx-auto max-w-5xl px-4 py-10 space-y-10">
       <div className="space-y-2 border-b border-border pb-6">
         <p className="text-xs font-semibold tracking-widest uppercase text-muted-foreground">frank.</p>
         <h1 className="text-3xl font-bold tracking-tight">Disclaimer</h1>
@@ -51,9 +51,9 @@ export default function DisclaimerPage() {
 
         <Section title="Scores Are Analytical Opinions, Not Certifications">
           <p>
-            The Frank Trust Index (FTI) is an analytical composite score reflecting frank.'s methodology applied to
+            The Frank Trust Index (FTI) is an analytical composite score reflecting frank.&apos;s methodology applied to
             public data as of the date shown. It is an opinion derived from that data — not a license, certification,
-            accreditation, or determination by any government body. A facility's FTI score should be one input among
+            accreditation, or determination by any government body. A facility&apos;s FTI score should be one input among
             several a family or professional uses when evaluating a facility, not a substitute for independent research,
             a personal visit, or professional guidance.
           </p>
@@ -62,7 +62,7 @@ export default function DisclaimerPage() {
         <Section title="Not Medical, Legal, or Financial Advice">
           <p>
             Nothing on this site constitutes medical, legal, or financial advice. frank. does not recommend any
-            specific facility for any specific individual's care needs. Decisions about a loved one's care should be
+            specific facility for any specific individual&apos;s care needs. Decisions about a loved one&apos;s care should be
             made in consultation with qualified medical professionals, discharge planners, elder law attorneys, or
             financial advisors as appropriate.
           </p>
@@ -70,9 +70,9 @@ export default function DisclaimerPage() {
 
         <Section title="Accuracy & Currency of Data">
           <p>
-            frank. updates scores as new CMS data is published, generally on a monthly cycle aligned with CMS's own
+            frank. updates scores as new CMS data is published, generally on a monthly cycle aligned with CMS&apos;s own
             release schedule. Because the underlying data is sourced from third parties, frank. cannot guarantee that
-            it is current, complete, or free of error at every moment, and a facility's real-world status may have
+            it is current, complete, or free of error at every moment, and a facility&apos;s real-world status may have
             changed since the most recent data refresh. The date of the most recent data update is displayed on each
             facility profile.
           </p>
@@ -87,7 +87,7 @@ export default function DisclaimerPage() {
               hello@whatsfrank.com
             </a>
             . frank. reviews disputes and corrects scores only when the underlying government source record itself is
-            demonstrably wrong. frank. does not remove, alter, or suppress a facility's profile based solely on a
+            demonstrably wrong. frank. does not remove, alter, or suppress a facility&apos;s profile based solely on a
             request from that facility or its ownership; CMS-certified facilities are licensed, regulated businesses,
             and their public regulatory record is not subject to removal at their request.
           </p>
@@ -95,7 +95,7 @@ export default function DisclaimerPage() {
 
         <Section title="No Warranty">
           <p>
-            This site and its content are provided "as is" and "as available," without warranties of any kind, express
+            This site and its content are provided &ldquo;as is&ldquo; and &ldquo;as available,&ldquo; without warranties of any kind, express
             or implied, including but not limited to warranties of accuracy, merchantability, fitness for a particular
             purpose, or non-infringement.
           </p>
@@ -118,7 +118,7 @@ export default function DisclaimerPage() {
 
         <Section title="Trademarks">
           <p>
-            "frank.," "Frank Trust Index," and "FTI" are trademarks of frank. Use of these marks without permission
+            &ldquo;frank.,&ldquo; &ldquo;Frank Trust Index,&ldquo; and &ldquo;FTI&ldquo; are trademarks of frank. Use of these marks without permission
             is prohibited.
           </p>
         </Section>

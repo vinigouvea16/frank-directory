@@ -2,7 +2,6 @@ import { Geist_Mono, DM_Sans, Nunito_Sans, Cormorant_Garamond } from "next/font/
 
 import "./globals.css"
 import { ThemeProvider } from "@/components/theme-provider"
-import { Navigation } from "@/components/shared/Navigation"
 import { Footer } from "@/components/shared/Footer"
 import { cn } from "@/lib/utils";
 
@@ -35,7 +34,6 @@ export default function RootLayout({
     >
       <body className="flex min-h-screen flex-col">
         <ThemeProvider>
-          <Navigation />
           {children}
           <Footer />
         </ThemeProvider>

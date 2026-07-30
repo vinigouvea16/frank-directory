@@ -1,20 +1,46 @@
+"use client"
+
 import Link from "next/link"
 import { FTIBadge } from "./FTIBadge"
 import { FTI_BANDS } from "@/lib/fti"
 import type { FacilityWithScore } from "@/types/facility"
 import { MapPin } from "lucide-react"
+import { cn } from "@/lib/utils"
 
 interface FacilityCardProps {
   facility: FacilityWithScore
+  /** When provided, a plain left-click at desktop widths selects the facility
+   *  in the split-pane panel instead of navigating. Modifier/middle clicks and
+   *  mobile taps keep normal link behavior. */
+  onSelect?: (ccn: string) => void
+  selected?: boolean
 }
 
-export function FacilityCard({ facility }: FacilityCardProps) {
+export function FacilityCard({ facility, onSelect, selected = false }: FacilityCardProps) {
   const bandHex = facility.beta_fti_band ? (FTI_BANDS[facility.beta_fti_band]?.hex ?? "#E5E7EB") : "#E5E7EB"
 
+  function handleClick(e: React.MouseEvent) {
+    if (!onSelect) return
+    // Preserve real-link behavior for new-tab/window intents
+    if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button !== 0) return
+    // Split pane only exists at lg and up — mobile taps navigate as before
+    if (!window.matchMedia("(min-width: 1024px)").matches) return
+    e.preventDefault()
+    onSelect(facility.ccn)
+  }
+
   return (
-    <Link href={`/facility/${facility.ccn}`} className="block group">
+    <Link
+      href={`/facility/${facility.ccn}`}
+      className="block group"
+      onClick={handleClick}
+      aria-current={selected ? "true" : undefined}
+    >
       <div
-        className="bg-card rounded-none border border-border border-l-4 overflow-hidden transition-shadow hover:shadow-md"
+        className={cn(
+          "bg-card rounded-none border border-border border-l-4 overflow-hidden transition-shadow hover:shadow-md",
+          selected && "border-foreground shadow-md"
+        )}
         style={{ borderLeftColor: bandHex }}
       >
         <div className="px-4 py-4 flex items-start justify-between gap-3">
