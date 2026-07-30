@@ -44,3 +44,20 @@ export const FTI_FACTORS: Array<{
   { key: "f5_staffing",   label: "CMS Filing Recency",            max: 10 },
   { key: "f6_flags",      label: "Requalification History",      max: 10, provisional: true },
 ]
+
+// Single source of truth for factor descriptions — shared by /how-we-score,
+// the Platinum scorecard, and the standard facility page factor explainer.
+export const FTI_FACTOR_DESCRIPTIONS: Record<string, string> = {
+  f1_tenure:
+    "How long the facility has been operating under Medicare/Medicaid certification. Facilities with 15+ years score highest, with a small bonus for a strong CMS overall star rating.",
+  f2_regulatory:
+    "The most heavily weighted factor. Based on CMS penalty count and total fines, with an additional deduction for total fines over $100,000. A CMS Special Focus Facility (SFF) designation triggers automatic decline to Needs Attention, overriding all six factors.",
+  f3_references:
+    "A proxy for quality of care using the CMS quality measure star rating, with a deduction for facilities with a high count of recent deficiencies. Provisional — upgrades to direct reference interviews once frank. credentialing is built.",
+  f4_financial:
+    "A measure of financial transparency and direct care spending. Provisional — hardcoded at a baseline value for all facilities until HCRIS cost report data is imported.",
+  f5_staffing:
+    "Measures how recently CMS has surveyed the facility. Facilities with a recent inspection score highest; the score decreases as the most recent survey date ages.",
+  f6_flags:
+    "Requalification consistency within the frank. network. Provisional — every facility receives full credit at baseline until frank.'s first credentialing cycle.",
+}

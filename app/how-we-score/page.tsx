@@ -1,4 +1,4 @@
-import { FTI_BANDS, FTI_FACTORS } from "@/lib/fti"
+import { FTI_BANDS, FTI_FACTORS, FTI_FACTOR_DESCRIPTIONS } from "@/lib/fti"
 import { Separator } from "@/components/ui/separator"
 import type { FTIBand } from "@/types/facility"
 
@@ -24,8 +24,9 @@ export default function HowWeScorePage() {
       <section className="space-y-4">
         <h2 className="font-heading text-xl font-semibold">Score bands</h2>
         <p className="text-sm text-muted-foreground">
-          Facilities scoring Bronze or above are <strong>frank. credentialed</strong> — they meet a
-          minimum threshold of regulatory standing, staffing quality, and operational track record.
+          A facility&apos;s band reflects its Frank Trust Index score alone — it is not the same as being{" "}
+          <strong>frank. credentialed</strong>. Credentialing is a separate human verification process
+          (reference interviews and financial review) that any facility can complete regardless of band.
         </p>
         <div className="space-y-2">
           {(Object.entries(FTI_BANDS) as [FTIBand, (typeof FTI_BANDS)[FTIBand]][]).map(([band, config]) => (
@@ -33,16 +34,13 @@ export default function HowWeScorePage() {
               <span className={`${config.color} px-2.5 py-0.5 rounded text-xs font-semibold w-32 text-center`}>
                 {config.label}
               </span>
-              <span className="text-muted-foreground">
-                {band === "Needs Attention"
-                  ? "Below 45 — not frank. credentialed"
-                  : `${config.min}–${config.max} points`}
-              </span>
+              <span className="text-muted-foreground">{`${config.min}–${config.max} points`}</span>
             </div>
           ))}
         </div>
         <p className="text-xs text-muted-foreground">
-          Bronze threshold (45–54) is provisional and subject to Board confirmation.
+          These thresholds are targets, not yet Board-confirmed. Final values depend on the HCRIS
+          import and full formula review.
         </p>
       </section>
 
@@ -58,7 +56,7 @@ export default function HowWeScorePage() {
                 <span className="text-xs text-muted-foreground font-mono">max {factor.max} pts</span>
               </div>
               <p className="text-sm text-muted-foreground leading-relaxed">
-                {FACTOR_DESCRIPTIONS[factor.key as keyof typeof FACTOR_DESCRIPTIONS]}
+                {FTI_FACTOR_DESCRIPTIONS[factor.key]}
               </p>
               {factor.provisional && (
                 <p className="text-xs text-muted-foreground italic">
@@ -75,9 +73,11 @@ export default function HowWeScorePage() {
       <section className="space-y-3">
         <h2 className="font-heading text-xl font-semibold">Automatic declines</h2>
         <p className="text-sm text-muted-foreground leading-relaxed">
-          A facility receives a score of 0 and is marked Needs Attention if it has an active CMS
-          payment suspension or an active OIG LEIE exclusion on any owner or entity. These are
-          the most serious regulatory actions available and signal active government enforcement.
+          A facility receives a score of 0 across all six factors and is marked Needs Attention if
+          CMS designates it a <strong>Special Focus Facility (SFF)</strong> — CMS&apos;s designation for
+          facilities with a documented pattern of serious deficiencies. This is currently the only
+          automatic-decline trigger. Historical payment denials do not trigger it; they are shown
+          as informational context on the facility page instead.
         </p>
       </section>
 
@@ -94,19 +94,4 @@ export default function HowWeScorePage() {
       </section>
     </main>
   )
-}
-
-const FACTOR_DESCRIPTIONS = {
-  f1_tenure:
-    "How long the facility has been operating under Medicare/Medicaid certification, adjusted for ownership changes and overall CMS star rating trend. Facilities with a long, stable track record score higher.",
-  f2_regulatory:
-    "The most heavily weighted factor. Measures penalty history, total fines, payment denials, and Special Focus status. A single active enforcement action can significantly reduce this score.",
-  f3_references:
-    "A proxy for quality of care using CMS quality measure data. Covers long-stay and short-stay quality indicators reported to CMS. Currently uses a provisional baseline.",
-  f4_financial:
-    "A proxy for financial transparency and stability. Currently uses a provisional baseline until direct financial disclosure data is available through the credentialing process.",
-  f5_staffing:
-    "Measures RN hours and nurse aide hours per resident per day against CMS benchmarks. Adequate staffing is one of the strongest predictors of resident outcomes.",
-  f6_flags:
-    "Deductions for CMS Special Focus designation and the CMS abuse icon. These are serious flags that indicate documented harm or systemic failure.",
 }

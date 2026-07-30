@@ -1,5 +1,5 @@
 import type { Facility, FTIScore } from "@/types/facility"
-import { FTI_FACTORS, FTI_BANDS, BETA_PLATINUM_THRESHOLD } from "@/lib/fti"
+import { FTI_FACTORS, FTI_BANDS, FTI_FACTOR_DESCRIPTIONS, BETA_PLATINUM_THRESHOLD } from "@/lib/fti"
 import { ViewCounter } from "./ViewCounter"
 import { ClaimBanner } from "./ClaimBanner"
 import { CareNavigatorCTA } from "./CareNavigatorCTA"
@@ -37,15 +37,6 @@ const SCORE_BANDS = [
   { name: "Silver",   range: "55 – 74",          description: "Strong public record. Directory listing.",                            hex: BAND_HEX["Silver"] },
   { name: "Needs Attention", range: "Below 55",  description: "Significant issues visible to families.",                            hex: BAND_HEX["Needs Attention"] },
 ]
-
-const FACTOR_DESCRIPTIONS: Record<string, string> = {
-  f1_tenure:     "Verified years of active operation in senior care under current ownership.",
-  f2_regulatory: "CMS compliance history, active enforcement status, and civil monetary penalties.",
-  f3_references: "Currently scored from CMS quality measure star rating. Upgraded to direct reference interviews during frank. credentialing.",
-  f4_financial:  "Direct care ratio and ownership transparency. Provisional pending HCRIS cost report import.",
-  f5_staffing:   "How current the facility's CMS certifications, survey filings, and Medicare/Medicaid billing are.",
-  f6_flags:      "Requalification consistency within the frank. network. Full credit awarded at baseline for all non-credentialed facilities.",
-}
 
 export function PlatinumScorecardView({ facility, score, zipOrigin }: PlatinumScorecardViewProps) {
   const band = score.beta_fti_band ?? "Platinum"
@@ -204,7 +195,7 @@ export function PlatinumScorecardView({ facility, score, zipOrigin }: PlatinumSc
                     )}
                   </div>
                   <p className="text-sm text-muted-foreground leading-relaxed">
-                    {FACTOR_DESCRIPTIONS[factor.key]}
+                    {FTI_FACTOR_DESCRIPTIONS[factor.key]}
                   </p>
                 </div>
 
